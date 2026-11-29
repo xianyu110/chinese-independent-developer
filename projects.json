@@ -1,5 +1,235 @@
 [
   {
+    "name": "全局软件计时器",
+    "url": "https://github.com/Awes0meE/Global-Software-Timer",
+    "status": "online",
+    "description": "Windows 版「屏幕使用时间」，托盘常驻自动记录每个软件开了多久、真正用了多久，分清挂机和在用，数据只存本机、无账号无遥测，开源免费 - [安装包下载](https://github.com/Awes0meE/Global-Software-Timer/releases/latest)",
+    "author": "Awes0meE - [GitHub](https://github.com/Awes0meE)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "清休 Qingxiu",
+    "url": "https://qingxiu-home.pages.dev/?utm_source=github&utm_campaign=indie_projects",
+    "status": "online",
+    "description": "Windows x64 休息提醒软件，可以用番茄钟或其他预置节奏安排工作和休息。到点可轻提醒或显示全屏遮罩，夜间可预设收尾提醒，并能回看电脑使用与休息记录。基础功能长期免费，进阶功能可买断 - [设置指南](https://qingxiu-home.pages.dev/break-reminder)",
+    "author": "baizhiren - [GitHub](https://github.com/baizhiren)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "ALink RDP",
+    "url": "https://alinkgram.com/rdp/",
+    "status": "online",
+    "description": "Windows 10/11 x64 免费便携远程桌面客户端，将 Windows RDP 与 Mac 屏幕共享放在同一窗口的标签页中，连接资料和密码用本地主密码加密；公开 build 32 的 Mac 会话仅支持画面，EXE 尚未代码签名",
+    "author": "Chao Zhang（ALink Team） - [GitHub](https://github.com/alinkgram)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "ALink Pro",
+    "url": "https://alinkgram.com/pro/",
+    "status": "online",
+    "description": "TrollStore 兼容 iPhone 上的远程控制目标端，可由 ALink Remote 或受邀 HTTPS 浏览器查看与操作，支持多查看者、同一时刻一个输入控制者；需要适配设备和联网激活，不是普通 iPhone 的 App Store 版",
+    "author": "Chao Zhang（ALink Team） - [GitHub](https://github.com/alinkgram)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "IPSEE",
+    "url": "https://ipsee.cc/",
+    "status": "online",
+    "description": "免费 IP 查询与网络环境检测平台，支持 IP 纯净度检测、IP 风险评分、住宅 IP 识别、代理及 VPN 检测、ASN 查询，提供中英文界面",
+    "author": "IPSEE 开发者 - [GitHub](https://github.com/tudou8808)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "选图汪本机搜图",
+    "url": "https://assist.mingzhouyun.com/",
+    "status": "online",
+    "description": "Windows 和 Mac 本地 AI 搜图软件。支持以图搜图、语义搜图、人脸搜索、OCR 和去重；可检索 Excel 报价表内嵌图片并查看对应型号、规格、单价，企业一台主机建库即可供员工通过电脑或手机共享检索。支持 7 天免费试用",
+    "author": "sulmz - [GitHub](https://github.com/sulmz)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "租房合同避坑体检助手",
+    "url": "https://stylefuse.top/rent-guard/",
+    "status": "online",
+    "description": "面向租客与应届生，签字打款前粘贴租房合同文本（无需填真实姓名身份证，不存储合同隐私），20ms 自动标红 15 类高频霸王条款（押金不退、提前退租高额违约金、水电违规加价、二房东无书面授权、甲醛免责、租金贷等），逐条给出《民法典》法条依据与可直接复制发给房东的修改话术；免登录免费查出高危红线并展示前 3 条完整法条与谈判话术，¥9.90 解锁全部 15 项完整报告与退房防扣押金留证清单",
+    "author": "Tomsabay - [GitHub](https://github.com/Tomsabay)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "TRELLIS 2",
+    "url": "https://trellis2.com/",
+    "status": "online",
+    "description": "在线图生 3D 工具，上传一张参考图即可生成带纹理的模型，在浏览器预览并下载 GLB。提供可直接查看的样例和有使用限制的免费演示，云端生成按积分计费",
+    "author": "Canoe - [GitHub](https://github.com/hiETsang)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "千流短剧生成预算",
+    "url": "https://qianliu-api-tools.deed.page/",
+    "status": "online",
+    "description": "填入封面张数、镜头时长、生成次数和最终采用数，按千流费率估算整批开支和重拍后每个采用镜头的视频费用，免注册，可打印预算",
+    "author": "千流 API - [GitHub](https://github.com/xiaodilj-dev)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "会员比比",
+    "url": "https://vip.quova.me/",
+    "status": "online",
+    "description": "免费免登录的国内会员与海外 AI 订阅比价小站，按到手月价排序，附续费刺客雷达、联合卡计算器与到期日历（.ics）",
+    "author": "mooska - [GitHub](https://github.com/banshilinghun)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "轻档PDF",
+    "url": "https://pdfpackage.cn/",
+    "status": "online",
+    "description": "纯浏览器本地处理的免费 PDF 工具，不上传文件，支持发票拼版、证件水印、合同对比、脱敏、中文 OCR、压缩与 Office 互转 - [更多介绍](https://pdfpackage.cn/story)",
+    "author": "离线程序君",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "CSV 两表对账样例",
+    "url": "https://csv-reconcile-preview.pages.dev/",
+    "status": "online",
+    "description": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理",
+    "author": "leehkui - [GitHub](https://github.com/leehkui)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "出海汇",
+    "url": "https://tradehubkit.com",
+    "status": "online",
+    "description": "找外贸工具就来出海汇：B2B客户开发、跨境电商建站、物流报关、汇率换算、HS编码查询、外贸单证生成等实用工具与网站一站式汇总，按分类免费查询",
+    "author": "koltluo - [网站](https://tradehubkit.com)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Loftbound",
+    "url": "https://loftbound.com/",
+    "status": "online",
+    "description": "免费的信鸽航程计算器。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
+    "author": "ali-fuu - [GitHub](https://github.com/ali-fuu)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "NeoPan 网盘批量管理工具",
+    "url": "https://neopan.cn",
+    "status": "online",
+    "description": "夸克/百度/迅雷/UC 网盘的批量转存、批量重命名、批量分享、链接转换、自动同步，Windows/macOS 桌面应用，免费下载试用",
+    "author": "huzi03",
+    "authorGithub": "https://github.com/huzi03",
+    "date": "2026 年 11 月 29 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Vibe Dance AI",
+    "url": "https://vibedanceai.com/zh",
+    "status": "online",
+    "description": "AI 跳舞视频生成站。上传一张照片，选择参考舞蹈，就能生成由你出演、跟随原片动作的视频",
+    "author": "my19940202 - [GitHub](https://github.com/my19940202)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "YVD",
+    "url": "https://yvd.io/",
+    "status": "online",
+    "description": "AI 视频、图片和音乐创作工具，无需剪辑经验即可用文字或图片生成短视频，支持多种 AI 模型和创意模板，免费试用无需信用卡",
+    "author": "周伟源(纽约) - [GitHub](https://github.com/ayithub)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Paper2PPTX",
+    "url": "https://stylefuse.top/ppt/",
+    "status": "online",
+    "description": "粘贴英文或中文论文、医学文献摘要，10 秒自动拆解研究背景、方法、关键数值、局限性与 Q&A 预案，浏览器直接导出可编辑的 .pptx 并附逐页演讲稿；免登录可免费导出前 3 页试看，完整 8 页与演讲稿 ¥2.99 / 24 小时或 ¥9.9 / 7 天",
+    "author": "Tomsabay - [GitHub](https://github.com/Tomsabay)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "SnapSTL",
+    "url": "https://stylefuse.top/stl/",
+    "status": "online",
+    "description": "面向拓竹等 3D 打印玩家，不会 SolidWorks/Fusion360 也能拖滑块输入真实尺寸（桌板厚度、Gridfinity 格数、设备带壳厚度等），1 秒生成 100% 水密流形免支撑 .STL 文件，支持浏览器 360° 实时预览；免登录可调参预览并下载样本 STL，无限次自定义导出 ¥9.9 / 周或 ¥29.9 / 月",
+    "author": "Tomsabay - [GitHub](https://github.com/Tomsabay)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "FundingArb Radar",
+    "url": "https://stylefuse.top/arb/",
+    "status": "online",
+    "description": "跨所资金费率套利与 Polymarket 实时雷达，用零依赖 Python 聚合 Hyperliquid、Binance、Bybit、Gate、Bitget 上 3,900+ 永续合约的 Delta-Neutral 价差和预测市场高流动性盘口，每 45 秒自动刷新；免费开放 Top 5 套利对与 Polymarket 热点，全量 250+ 套利对、JSON API、CSV 导出与自部署源码包需订阅或买断，另附 MCP Server",
+    "author": "Tomsabay - [GitHub](https://github.com/Tomsabay)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "帧舟 FrameSkiff",
+    "url": "https://github.com/hafung/LocalVideoFactory",
+    "status": "online",
+    "description": "本地开源的 AI 短视频与口播剪辑桌面软件。输入文案自动分镜、本机配音、对齐字词级高亮字幕、补画面与 CC0 配乐并导出 MP4；也支持真人口播保留原声自动缩停顿、补提示卡和画中画。支持自定义模型盘符、国内镜像下载及接入外部本地 TTS，无需独显与付费订阅，Windows x64 开箱即用 - [安装包下载](https://github.com/hafung/LocalVideoFactory/releases/latest)",
+    "author": "hafung - [GitHub](https://github.com/hafung)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "MoveMyPhoto",
+    "url": "https://movemyphoto.com",
+    "status": "online",
+    "description": "上传一张照片，选一支热门舞（Griddy、YMCA、Gangnam Style、K-pop 等 50 支，配原曲），几分钟就出一条照片里的人跳这支舞的短视频；访客每天免费 1 条，不用注册，登录后每天 3 条",
+    "author": "Kfor - [GitHub](https://github.com/Kfor)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Ashora",
+    "url": "https://www.ashora.cn/",
+    "status": "online",
+    "description": "在 Mac 或 NAS 上整理自己的影视库。把本地或 115 网盘目录接入后，可在改名归档前逐条核对片名、年份和季集，再用兼容 Emby 的播放器观看。支持 Apple 芯片 Mac 和 Docker，Lite 授权 158 元/年或 299 元买断 - [更多介绍](https://www.ashora.cn/features.html)",
+    "author": "ashlikesky - [GitHub](https://github.com/ashlikesky)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
     "name": "慢慢 Mellow",
     "url": "https://mellow-site.mellow-app.workers.dev/zh-hant/",
     "status": "online",
@@ -90,10 +320,30 @@
     "category": "main"
   },
   {
+    "name": "双语幕 Twinsubs",
+    "url": "https://twinsubs.com/",
+    "status": "online",
+    "description": "Mac 双语字幕翻译工具，电脑里正在播的声音（网课、会议、网页视频）实时翻成「原文 + 中文」两行字幕；拖进视频得到能直接导进剪映的双语 SRT；识别和翻译都在本机，不上传、不用账号；Mac App Store 免费下载，买断 ¥128（Apple 芯片，macOS 26 或更新）",
+    "author": "Gatheon - [GitHub](https://github.com/depthsky2016/zapthen)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
     "name": "Zapthen",
     "url": "https://zapthen.com",
     "status": "online",
     "description": "Mac 菜单栏小工具，在任何地方按住右键 0.3 秒叫出面板，搜 App、算算式、跳系统设置、翻剪贴板；选中文字旁边出小条，一键翻译、问 AI、记成待办；剪贴板和笔记只存本机，没有账号，目前免费（macOS 26 或更新）",
+    "author": "Gatheon - [GitHub](https://github.com/depthsky2016/zapthen)",
+    "authorGithub": "",
+    "date": "2026 年 11 月 28 号添加",
+    "category": "main"
+  },
+  {
+    "name": "声忆",
+    "url": "https://voiceinput.app/zh/",
+    "status": "online",
+    "description": "Mac 语音输入法，按住右 Option 说话，松手文字就落在光标处；中英混说自动写成 Kimi、API 这样的大小写并补好空格，两套本地引擎可完全离线，也能填自己的 OpenAI 兼容 Key；本地和自带 Key 永久免费，Pro 开云端不限量（macOS 14 或更新）",
     "author": "Gatheon - [GitHub](https://github.com/depthsky2016/zapthen)",
     "authorGithub": "",
     "date": "2026 年 11 月 28 号添加",
@@ -3353,7 +3603,7 @@
     "name": "知周 ZhiZhou",
     "url": "https://zhizhou.app/",
     "status": "online",
-    "description": "八字和紫微斗数排盘网站，按出生地经度、均时差和各地历史夏令时自动换算真太阳时，免登录排盘；可免费生成 AI 写的命盘报告，前两节免费读，全文 US$9.90，有简繁两版 - [真太阳时换算器](https://zhizhou.app/true-solar)",
+    "description": "八字、紫微斗数、易经本命卦三套对照的排盘网站。按出生地经度、均时差和各地历史夏令时自动换算真太阳时，排盘免登录、由程序按历法计算；留邮箱即可免费生成完整报告、前两节免费读，解锁全文按次付费（价格见 [价格页](https://zhizhou.app/pricing)），首单 7 天内不满意可全额退款，有简繁两版 - [真太阳时换算器](https://zhizhou.app/true-solar)",
     "author": "goodlettdummett-alt",
     "authorGithub": "https://github.com/goodlettdummett-alt",
     "date": "2026 年 10 月 29 号添加",
@@ -15500,553 +15750,13 @@
     "category": "main"
   },
   {
-    "name": "UV Index Today",
-    "url": "https://uvindex.cc/",
-    "status": "online",
-    "description": "实时显示所在地紫外线指数的工具",
-    "author": "BC",
-    "authorGithub": "https://github.com/cwingho",
-    "date": "2026 年 1 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "ChatFlowchart",
-    "url": "https://chatflowchart.com/",
-    "status": "online",
-    "description": "通过语言描述生成图表，可编辑文案，可导出 PDF 或图片",
-    "author": "allen2peace",
-    "authorGithub": "https://github.com/allen2peace",
-    "date": "2026 年 1 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "zimageturbo",
-    "url": "https://zimageturbo.com/",
-    "status": "online",
-    "description": "通过语言描述生成图片",
-    "author": "xbaicai0",
-    "authorGithub": "https://github.com/xbaicai0",
-    "date": "2026 年 1 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "YourRizzAI",
-    "url": "https://yourizzai.com",
-    "status": "online",
-    "description": "AI 聊天分析工具，一键生成自然的约会对话和回复建议",
-    "author": "Jack",
-    "authorGithub": "",
-    "date": "2026 年 1 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "TradeSignal",
-    "url": "https://tradersignal.org/",
-    "status": "online",
-    "description": "AI 股票分析 + 专业盘后复盘工具｜价值为基、趋势为策",
-    "author": "yzqzy",
-    "authorGithub": "https://github.com/yzqzy",
-    "date": "2026 年 1 月 7 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Easydown",
-    "url": "https://www.easydown.org/en",
-    "status": "online",
-    "description": "下载 TikTok、YouTube、Twitter 视频",
-    "author": "Mr-ZhangBo",
-    "authorGithub": "https://github.com/Mr-ZhangBo",
-    "date": "2026 年 1 月 7 号添加",
-    "category": "main"
-  },
-  {
-    "name": "grok images",
-    "url": "https://grokimages.org/",
-    "status": "online",
-    "description": "AI 图片平台，将想法变成视觉作品",
-    "author": "pillow(重庆市)",
-    "authorGithub": "",
-    "date": "2026 年 1 月 7 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Collage87",
-    "url": "https://collage87.com/",
-    "status": "offline",
-    "description": "创建精美网格照片",
-    "author": "Brian Chan",
-    "authorGithub": "https://github.com/cwingho",
-    "date": "2026 年 01 月 05 号添加",
-    "category": "main"
-  },
-  {
-    "name": "SnapWrite",
-    "url": "https://snapwrite.xujingyichang.top/",
-    "status": "online",
-    "description": "专注微信公众号的 AI 自动排版工具。一键将文本转化为精美移动端布局，支持实时手机预览与富文本一键复制。",
-    "author": "WtecHtec(深圳)",
-    "authorGithub": "https://github.com/WtecHtec",
-    "date": "2026 年 01 月 05 号添加",
-    "category": "main"
-  },
-  {
-    "name": "时间转换为工具",
-    "url": "https://gorm.vicsdf.com/time.html",
-    "status": "online",
-    "description": "支持批量转换、填写备注、切换时区",
-    "author": "lizhichao",
-    "authorGithub": "https://github.com/lizhichao",
-    "date": "2026 年 01 月 05 号添加",
-    "category": "main"
-  },
-  {
-    "name": "SecTech Vis 安全能力可视化",
-    "url": "https://tipfactory.jentletao.top/",
-    "status": "offline",
-    "description": "可视化安全对抗技术平台 - [开源地址](https://github.com/Hipepper/SecTech-Vis)",
-    "author": "JentleTao",
-    "authorGithub": "https://github.com/Hipepper",
-    "date": "2026 年 01 月 04 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Sheas Frameg",
-    "url": "https://frameg.spacetimee.xyz",
-    "status": "online",
-    "description": "开源光流法在线视频插帧工具 - [更多介绍](https://github.com/SpaceTimee/Sheas-Frameg)",
-    "author": "Space Time",
-    "authorGithub": "https://github.com/SpaceTimee",
-    "date": "2026 年 01 月 03 号添加",
-    "category": "main"
-  },
-  {
-    "name": "WordMoment",
-    "url": "https://wordmoment.xujingyichang.top/",
-    "status": "online",
-    "description": "专注于背单词的纯前端 Web 应用 - [开源地址](https://github.com/WtecHtec/WordMoment)",
-    "author": "WtecHtec(深圳)",
-    "authorGithub": "",
-    "date": "2026 年 01 月 03 号添加",
-    "category": "main"
-  },
-  {
-    "name": "软著 Pro",
-    "url": "https://ruanzhu.pro",
-    "status": "online",
-    "description": "AI 软著生成器，帮助用户生成软件著作权申请文档",
-    "author": "hackun666",
-    "authorGithub": "https://github.com/hackun666",
-    "date": "2026 年 01 月 03 号添加",
-    "category": "main"
-  },
-  {
-    "name": "VoiceAILabs",
-    "url": "https://voiceailabs.com/",
-    "status": "online",
-    "description": "专业AI声音克隆平台，创建您的语音克隆角色",
-    "author": "Flicker(成都)",
-    "authorGithub": "",
-    "date": "2026 年 01 月 01 号添加",
-    "category": "main"
-  },
-  {
-    "name": "QQ相册下载器",
-    "url": "https://blog.aitoolwang.com/qq/",
-    "status": "offline",
-    "description": "三步完成QQ空间、QQ群相册照片批量下载到电脑，原图原视频下载，保留拍摄时间。",
-    "author": "zhouzhili",
-    "authorGithub": "https://github.com/zhouzhili",
-    "date": "2026 年 01 月 01 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Text Behind Image",
-    "url": "https://text-behind-image.org/",
-    "status": "online",
-    "description": "实现“字在人后”视觉深度，制作高级感海报",
-    "author": "wangxiaosu",
-    "authorGithub": "https://github.com/wangxiaosu",
-    "date": "2025 年 12 月 31 号添加",
-    "category": "main"
-  },
-  {
-    "name": "nano-banana中文站",
-    "url": "https://www.nano-banana.cn/zh",
-    "status": "online",
-    "description": "提供提示词模板，帮助用户快速生成图片",
-    "author": "xiaolige 长沙",
-    "authorGithub": "",
-    "date": "2025 年 12 月 31 号添加",
-    "category": "main"
-  },
-  {
-    "name": "authletter.com",
-    "url": "https://www.authletter.com",
-    "status": "online",
-    "description": "委托信模板站，提供各种场景委托信模板，支持 AI 一句话生成委托信、编辑和下载",
-    "author": "lingglee(武汉)",
-    "authorGithub": "https://github.com/lingglee",
-    "date": "2025 年 12 月 31 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Upscale image",
-    "url": "https://upscale-image.org/",
-    "status": "online",
-    "description": "增强和放大图像",
-    "author": "jiyifeng(重庆) -",
-    "authorGithub": "",
-    "date": "2025 年 12 月 29 号添加",
-    "category": "main"
-  },
-  {
-    "name": "FeiHub",
-    "url": "https://feihub.top",
-    "status": "online",
-    "description": "公开的飞书文档搜索，已收录包括：垂直小店、Gemini、AI产品、Claude Code、CPS、Sora、AI工作流、AI视频、AI短剧、AI漫剧、AI漫画、YouTube、小红书电商、电商选品、AI自媒体、n8n、私域运营、B站好物、外卖推客、RPA等 6000+的知识文档。",
-    "author": "StarCityBro(长沙)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 28 号添加",
-    "category": "main"
-  },
-  {
-    "name": "fuckpua",
-    "url": "https://www.saynopua.com",
-    "status": "online",
-    "description": "用 AI 帮助识别和抵抗情感操控与PUA套路、提供分析和练习工具的心理防护平台",
-    "author": "Albert-Weasker",
-    "authorGithub": "https://github.com/Albert-Weasker",
-    "date": "2025 年 12 月 28 号添加",
-    "category": "main"
-  },
-  {
-    "name": "WhatsMyName",
-    "url": "https://www.whatsmyname.cc/",
-    "status": "online",
-    "description": "OSINT 用户名搜索与可用性检查工具，可实时扫描 700+ 平台，验证账号存在与数字足迹（匿名、不记录搜索历史）。",
-    "author": "LeeYuze",
-    "authorGithub": "https://github.com/LeeYuze",
-    "date": "2025 年 12 月 26 号添加",
-    "category": "main"
-  },
-  {
-    "name": "外链管理系统",
-    "url": "https://backlink.dreamthere.cn",
-    "status": "online",
-    "description": "SEO外链管理系统",
-    "author": "菩提尘埃(厦门)",
-    "authorGithub": "https://github.com/waterlines",
-    "date": "2025 年 12 月 26 号添加",
-    "category": "main"
-  },
-  {
-    "name": "FlowSpeech",
-    "url": "https://flowspeech.io",
-    "status": "online",
-    "description": "文本转语音，声音接近人类",
-    "author": "菩提尘埃(厦门)",
-    "authorGithub": "https://github.com/waterlines",
-    "date": "2025 年 12 月 26 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Nano Banana Pro",
-    "url": "https://nanobanana.co/zh",
-    "status": "online",
-    "description": "AI 图像与视频生成平台，支持精准区域编辑、照片修复、风格转换、多图融合、角色一致性保持及视频生成",
-    "author": "nanobanana-co",
-    "authorGithub": "https://github.com/nanobanana-co",
-    "date": "2025 年 12 月 24 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Graffiti generator",
-    "url": "https://www.graffitigenerators.com/",
-    "status": "online",
-    "description": "AI 街头涂鸦艺术生成器（基于 Nano Banana Pro）",
-    "author": "Rock(上海)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 24 号添加",
-    "category": "main"
-  },
-  {
-    "name": "牛逼 Star",
-    "url": "https://www.niubistar.com",
-    "status": "online",
-    "description": "面向开源开发者的 GitHub Star 互助与项目展示平台，让用户互相为项目点 “Star”，帮助开源项目获得真实曝光和更高关注度",
-    "author": "Albert-Weasker",
-    "authorGithub": "https://github.com/Albert-Weasker",
-    "date": "2025 年 12 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Intent-Leads",
-    "url": "https://www.intent-leads.com/",
-    "status": "online",
-    "description": "帮助企业自动发现和整理“高意图潜在客户”线索，基于社交媒体和公开平台行为数据（即正在主动寻找产品/服务的人）以便联系和转化的获客工具",
-    "author": "Albert-Weasker",
-    "authorGithub": "https://github.com/Albert-Weasker",
-    "date": "2025 年 12 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "LensGo AI",
-    "url": "https://lensgoai.co/",
-    "status": "online",
-    "description": "AI 视频 & 图片创作，专注于动漫艺术风格的图片风格迁移或图片、视频制作",
-    "author": "tancky777",
-    "authorGithub": "https://github.com/tancky777",
-    "date": "2025 年 12 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Gemini Watermark Remover",
-    "url": "https://geminiwatermark.net/",
-    "status": "offline",
-    "description": "Gemini AI 图片、nano banana、nano banana pro 去水印",
-    "author": "tancky777",
-    "authorGithub": "https://github.com/tancky777",
-    "date": "2025 年 12 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "music0",
-    "url": "https://music0.org/",
-    "status": "online",
-    "description": "AI 音乐/音乐视频生成平台",
-    "author": "zhangchenchen",
-    "authorGithub": "https://github.com/zhangchenchen",
-    "date": "2025 年 12 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "UniMusic AI",
-    "url": "https://unimusic.ai",
-    "status": "online",
-    "description": "AI 音乐生成 - 根据你的描述一键生成专业完整的音乐",
-    "author": "Yiann(大连)",
-    "authorGithub": "https://github.com/taingh",
-    "date": "2025 年 12 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "nbpro.io",
-    "url": "https://nbpro.io/",
-    "status": "online",
-    "description": "AI 图像与视频生成平台，整合了当前领先的图像与视频生成模型，包括 Nano Banana、Nano Banana Pro、sora2 等。平台内置智能提示词优化器，并提供大量真实可参考的生成案例，帮助用户创作高质量内容，生成的图片和视频均不带水印，适用于多种专业与商业场景",
-    "author": "amierhan",
-    "authorGithub": "https://github.com/amierhan",
-    "date": "2025 年 12 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "颜值评分",
-    "url": "https://howattractiveami.app/zh",
-    "status": "online",
-    "description": "AI 颜值测试",
-    "author": "zhugezifang",
-    "authorGithub": "https://github.com/zhugezifang",
-    "date": "2025 年 12 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "在线眼型测试",
-    "url": "https://eyeshapedetector.app/zh",
-    "status": "online",
-    "description": "AI 眼型分析",
-    "author": "zhugezifang",
-    "authorGithub": "https://github.com/zhugezifang",
-    "date": "2025 年 12 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "面部年龄计算器",
-    "url": "https://howolddoyoulook.app/zh",
-    "status": "online",
-    "description": "AI 面部年龄检测器",
-    "author": "zhugezifang",
-    "authorGithub": "https://github.com/zhugezifang",
-    "date": "2025 年 12 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "GPT Image 1.5",
-    "url": "https://chatgptimage15.com/",
-    "status": "online",
-    "description": "AI 图片生成网站，基于 GPT Image 1.5",
-    "author": "azt1112",
-    "authorGithub": "https://github.com/azt1112",
-    "date": "2025 年 12 月 21 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Sora21",
-    "url": "https://www.sora21.com/",
-    "status": "online",
-    "description": "视频生成网站，基于 Sora2 模型，高性价比",
-    "author": "yoga666yoga888-lgtm",
-    "authorGithub": "https://github.com/yoga666yoga888-lgtm",
-    "date": "2025 年 12 月 20 号添加",
-    "category": "main"
-  },
-  {
-    "name": "palm reading online",
-    "url": "https://palm-reading.app/",
-    "status": "online",
-    "description": "AI 看手相网站",
-    "author": "hwlvipone",
-    "authorGithub": "https://github.com/hwlvipone",
-    "date": "2025 年 12 月 20 号添加",
-    "category": "main"
-  },
-  {
-    "name": "FluentDictation",
-    "url": "http://fluentdictation.com/",
-    "status": "online",
-    "description": "使用任意 YouTube 视频练习英语听写、英语跟读能力",
-    "author": "allen2peace",
-    "authorGithub": "https://github.com/allen2peace",
-    "date": "2025 年 12 月 20 号添加",
-    "category": "main"
-  },
-  {
-    "name": "AI YouTube 缩略图生成器",
-    "url": "https://aithumbnailcreator.com/",
-    "status": "online",
-    "description": "生成 Youtube 缩略图，可免费下载，支持纯色或渐变背景",
-    "author": "jankarong",
-    "authorGithub": "https://github.com/jankarong",
-    "date": "2025 年 12 月 20 号添加",
-    "category": "main"
-  },
-  {
-    "name": "ZestyGen",
-    "url": "https://zestygen.com/",
-    "status": "online",
-    "description": "基于 Nano Banana Pro 的图片视频聚合网站",
-    "author": "hwlvipone",
-    "authorGithub": "https://github.com/hwlvipone",
-    "date": "2025 年 12 月 20 号添加",
-    "category": "main"
-  },
-  {
-    "name": "BananaCanvas AI",
-    "url": "https://bananacanvas-ai.vercel.app/",
-    "status": "online",
-    "description": "前沿的创意工作区，结合了基于对话的 AI 交互和无限画布，用于多模态内容创作。",
-    "author": "jonbrown66",
-    "authorGithub": "https://github.com/jonbrown66/bananacanvas-ai",
-    "date": "2025 年 12 月 18 号添加",
-    "category": "main"
-  },
-  {
-    "name": "logo87.com",
-    "url": "https://logo87.com",
-    "status": "online",
-    "description": "几秒钟创建专业的 favicon",
-    "author": "Brian Chan",
-    "authorGithub": "",
-    "date": "2025 年 12 月 16 号添加",
-    "category": "main"
-  },
-  {
-    "name": "News In Simple",
-    "url": "https://newsinsimple.com/",
-    "status": "online",
-    "description": "基于 AI 的英语学习新闻网站，提供初、中、高三级分级新闻及配套阅读、听力、词汇和测验素材",
-    "author": "Nico",
-    "authorGithub": "https://github.com/yijianbo",
-    "date": "2025 年 12 月 16 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Word Cloud Art",
-    "url": "http://www.wordcloud.art/",
-    "status": "online",
-    "description": "词云生成器，支持AI词生成2k+模版丰富的颜色搭配方案",
-    "author": "Dakuai - [GitHub](https://github.com/YananLee?tab=repositories)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 16 号添加",
-    "category": "main"
-  },
-  {
-    "name": "LRC Generator",
-    "url": "https://www.quicklrc.com/",
-    "status": "online",
-    "description": "生成 LRC、SRT、TTML、WEBVTT 和 ASS 等字幕格式的网站，支持行级和词级时间戳。生成的字幕文件可用于音乐播放器、视频编辑器和主流流媒体播放器",
-    "author": "weiqingtangx - [GitHub](https://github.com/weiqingtangx)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 16 号添加",
-    "category": "main"
-  },
-  {
-    "name": "牛笔AI - 微信公众号排版工具_在线图文排版神器",
-    "url": "https://niubi.codecvcv.com",
-    "status": "online",
-    "description": "基于 Markdown 和所见即所得编辑模式，提供精美主题样式，一键美化公众号文章排版、导出图文卡片，只需要编写一份内容就可以得到文章内容和图文卡片，免费使用",
-    "author": "coderlei",
-    "authorGithub": "https://github.com/acmenlei",
-    "date": "2025 年 12 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Dunk Calculator",
-    "url": "https://www.dunkcalculator.online/",
-    "status": "online",
-    "description": "Dunk Calculator - How High Do You Need to Jump to Dunk?",
-    "author": "august - [github](https://github.com/august-xu)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Tbsp to Cups Converter",
-    "url": "https://tbsptocups.com/",
-    "status": "online",
-    "description": "Tablespoons to Cups Converter [Chart + Printable PDF]",
-    "author": "august - [github](https://github.com/august-xu)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "TankMate AI",
-    "url": "https://tankmate.org/?utm_source=github",
-    "status": "online",
-    "description": "查询鱼能否混养。分析攻击性、pH 值和鱼缸尺寸，帮您规避混养风险",
-    "author": "RickyLee ",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "AppScreenshots",
-    "url": "https://appscreenshots.net/",
-    "status": "online",
-    "description": "生成应用商店截图，支持 iOS、Android、Chrome、HarmonyOS 等平台，支持 3D 设备展示和 AI 驱动的 Mockup 创建工具",
-    "author": "AppScreenshots",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "极简AI生图",
-    "url": "https://image.stockai.trade",
-    "status": "online",
-    "description": "AI 生图网站，完全免费、免登录、无广告、无水印",
-    "author": "yvonuk - [推特](https://x.com/mcwangcn)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
-    "category": "main"
-  },
-  {
     "name": "AI 独立制造所",
     "url": "https://indiemaker.cn/",
     "status": "online",
     "description": "本列表的可搜索、可筛选、每日自动同步的可视化版本 - [更多介绍](https://github.com/kolbyzhu5/indie-maker-directory)",
-    "author": "yvonuk - [推特](https://x.com/mcwangcn)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
+    "author": "wo-zx",
+    "authorGithub": "https://github.com/wo-zx",
+    "date": "2026 年 1 月 9 号添加",
     "category": "main"
   },
   {
@@ -16054,9 +15764,9 @@
     "url": "https://developer.hubing.online/home",
     "status": "online",
     "description": "基于本列表数据制作的网页版，开源 - [更多介绍](https://github.com/kisslove/chinese-independent-developer-site)",
-    "author": "yvonuk - [推特](https://x.com/mcwangcn)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
+    "author": "wo-zx",
+    "authorGithub": "https://github.com/wo-zx",
+    "date": "2026 年 1 月 9 号添加",
     "category": "main"
   },
   {
@@ -16064,9 +15774,9 @@
     "url": "https://du.liuwa.xyz/",
     "status": "online",
     "description": "中国独立开发者作品集，按项目浏览与发现 - [更多介绍](https://github.com/zhulin025/chinese-independent-developer)",
-    "author": "yvonuk - [推特](https://x.com/mcwangcn)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
+    "author": "wo-zx",
+    "authorGithub": "https://github.com/wo-zx",
+    "date": "2026 年 1 月 9 号添加",
     "category": "main"
   },
   {
@@ -16074,9 +15784,9 @@
     "url": "https://lei1024.github.io/chinese-independent-developer-report/",
     "status": "online",
     "description": "把本列表整理成可搜索、可追踪更新的浏览器看板 - [更多介绍](https://github.com/lei1024/chinese-independent-developer-report)",
-    "author": "yvonuk - [推特](https://x.com/mcwangcn)",
-    "authorGithub": "",
-    "date": "2025 年 12 月 15 号添加",
+    "author": "wo-zx",
+    "authorGithub": "https://github.com/wo-zx",
+    "date": "2026 年 1 月 9 号添加",
     "category": "main"
   }
 ]
