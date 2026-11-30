@@ -16,7 +16,18 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 11 月 30 号添加
+
+#### cuihuan - [GitHub](https://github.com/cuihuan)
+* :white_check_mark: [llm-gateway-bench](https://github.com/cuihuan/llm-gateway-bench)：OpenAI 兼容 LLM 网关的黑盒评测命令行工具，测首字延迟、吞吐、成功率和相对官方价的价格倍数，并探测假流式、用量虚报、上下文截断，Node.js 实现、零依赖，MIT 开源 - [更多介绍](https://cuihuan.github.io/llm-gateway-bench/)
+
 ### 2026 年 11 月 29 号添加
+
+#### ZZray - [GitHub](https://github.com/ZZray)
+* :white_check_mark: [Windows CMake 缓存检查工具包](https://github.com/ZZray/windows-cmake-cache-toolkit)：本地检查 CMake 缓存里的源码目录、生成器和目标平台，用于排查移动源码或切换工具链后复用旧构建目录的报错。PowerShell 版 ¥49 一次购买，输出 JSON，不修改工程文件；另有免费的单文件 HTML 检查源码目录
+
+#### Anagnoraxis
+* :white_check_mark: [会话凭据转换器](https://anagnoraxis.com/tools/session-cookie/)：浏览器会话格式整理工具，把本人已授权且有效的 ChatGPT 会话 JSON 整理为 Cookie-Editor 可导入格式；按项目说明在本地处理，无需额外注册，不会恢复失效会话，跨设备、跨网络登录未验证 - [更多介绍](https://anagnoraxis.com/builds/session-cookie-converter/)
 
 #### Tomsabay - [GitHub](https://github.com/Tomsabay)
 * :white_check_mark: [DIALECTIC Agent Kit](https://github.com/Tomsabay/dialectic-agent-kit)：零依赖 Python 的多 Agent 防幻觉护栏，逐字核对 ±4 行源码真引文，多位侦察 Agent 收敛时跳过冗余辩论，另带 Git 祖先防泄露与 Prompt 规则 CI 体检 — 免费开源 - [在线自测](https://stylefuse.top/agent-audit/)
