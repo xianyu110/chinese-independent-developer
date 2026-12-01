@@ -27,7 +27,57 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 1 号添加
+
+#### Yu - [GitHub](https://github.com/IdealistYu)
+* :white_check_mark: [城市制霸](https://china.loveyou.moe)：中国城市足迹地图，标记去过的 370 座城市，生成可分享的「制霸图」和链接 - [源码（MIT）](https://github.com/IdealistYu/china-ex-city)
+
+#### gtsdragon - [GitHub](https://github.com/gtsdragon)
+* :white_check_mark: [Doodle to Art](https://doodletoart.site/zh)：AI 草图转插画工具，登录后每个账号可免费成功生成并下载一张无额外水印的原图。在网页上画好线稿、选画风就能生成，失败保留免费次数，之后按张使用预付积分
+* :white_check_mark: [TarotPause](https://tarotpause.shop/zh)：可免费体验的互动塔罗，访客可解读一次，登录后每天最多三次。自己选三张或六张牌，围绕提问逐张查看解读，供娱乐和个人反思
+
+#### 1驾考开发团队（广州）
+* :white_check_mark: [1驾考 · 科目三模拟灯光](https://www.1jiakao.cn/dengguang/)：准备科目三的学员可先在网页上试按灯光控件，再用随机语音指令练习远近光、转向灯等操作。页面可按地区查找考场对应的灯光题库，也提供常见指令和操作对照表。查看资料和试灯可直接打开，开始语音模拟需微信扫码登录
+
+#### 小码
+* :white_check_mark: [结算后退款对账](https://xmbu.net/shop/resource/2127413874070708226)：给电商小店用的 Windows 离线工具。把同一期间的结算与退款导出整理成两份 CSV，解压后双击运行。逐笔核对结算后退款、重复事件与异常，并在结果里保留原表行号
+
+#### 周伟源 - [Github](https://github.com/ayithub)
+* :white_check_mark: [imov.dev](https://imov.dev/)：AI 创作平台，几秒内生成视频、图片和音乐，支持文生图、图生图、文生视频、图生视频和 AI 音乐，提供商用授权，按量付费无需月订阅
+* :white_check_mark: [vynyo.com](https://vynyo.com/)：浏览器端 AI 创意工作台，支持虚拟发型与发色预览、AI 人像、图像生成与编辑、商品摄影、图片翻译，以及文生视频和图生视频；注册可获免费试用积分，另有付费积分包与月付/年付订阅
+
+#### SinMirror
+* :white_check_mark: [SinMirror](https://sinmirror.com/)：免费网页情境测验，在 14 或 21 道日常两难题中作出选择，用得分最高的两项倾向生成一张可保存的角色卡。共 42 种组合，支持中文，无需注册
+
+#### vicmini - [GitHub](https://github.com/vicmini)
+* :white_check_mark: [Image to Image AI - PictCraft](https://pictcraft.com)：AI 图生图工具，上传一张照片、用一句话说要改哪里，只改这一处、人物和构图保持原样；能换背景、换衣服、换画风、修老照片，最多 5 张图一起参考，输出 1K/2K/4K，图片无水印 - [图生图 Prompt 合集](https://github.com/vicmini/awesome-image-to-image-prompts)
+
+#### Firn
+* :white_check_mark: [绘影 HuiYing](https://screen-annotato.sooolink.cn/)：Windows 和 macOS 录屏与截图工具，录教程时能直接画箭头、加文字和序号，标记随画面录进成片。支持滚动长截图、本地 OCR 和截图翻译，基础功能免费且无需注册
+
+#### jimmysenior - [GitHub](https://github.com/jimmysenior)
+* :white_check_mark: [LobbyClip](https://www.lobbyclip.com/)：双人 AI 短视频工具，上传两张照片生成 Hotel Lobby 主题视频；每日开放时段内提供终身一次的 3 秒 480p 免费预览，付费积分包 4.99 美元起，无需订阅
+* :white_check_mark: [FreeAI Go](https://www.freeaigo.com/)：免费 AI 工具导航与比较网站，按任务和免费使用方式筛选 30 款工具，覆盖 10 类任务；最多同时比较 3 款并下载候选清单，基础浏览和比较无需注册
+
+#### yongzhang525433 - [GitHub](https://github.com/yongzhang525433)
+* :white_check_mark: [SearchVitals](https://searchvitals.com/)：面向站长与独立开发者的免费网站性能与技术 SEO 诊断工具箱，免登录一键检测 Core Web Vitals (INP/LCP/CLS)、验证 robots.txt 对 AI 爬虫的拦截规则并生成 llms.txt 标准文件
+
+#### Face Rating Test Team - [GitHub](https://github.com/yining365)
+* :white_check_mark: [Face Rating Test](https://faceratingtest.com/)：AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)
+
 ### 2026 年 11 月 30 号添加
+
+#### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
+* :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
+
+#### Common Room 团队（香港） - [GitHub](https://github.com/yingyeung575)
+* :white_check_mark: [Common Room 預約平台](https://www.common-room.hk)：在香港搜索派对房、活动场地、酒店、游船和私人餐饮空间，可在线预订支持即时确认的酒店或联系场地经营者
+
+#### Yinevg(广州)
+* :white_check_mark: [LifeBadges](https://www.lifebadges.online/)：人生成就收藏网站，把旅行、学习、关系与成长中的重要时刻，变成专属勋章。浏览人生图鉴、收藏成就，生成并分享专属海报
+
+#### JJ - [GitHub](https://github.com/JJsAIhub)
+* :white_check_mark: [Find Remote Jobs](https://findremote.online/)：全球纯远程职位聚合与降噪平台。整合国内外数十个招聘渠道与数百家企业官网信源，前置剔除伪远程、中介代招及限制海外属地的无效职位，提供英文职位中文精译与重点速览，免注册直达雇主官方投递入口
 
 #### zenoven(杭州) - [GitHub](https://github.com/zenoven)
 * :white_check_mark: [PDF Fan](https://pdf.fan/)：免注册在线 PDF 工具箱，可合并、拆分、压缩 PDF，也能预览缩略图，在指定位置插入漏扫的页面，再检查页序后下载；插页和排序在浏览器处理原 PDF
@@ -1012,7 +1062,7 @@
 * :white_check_mark: [AIVIZENS](https://aivizens.com/?utm_source=chinese_independent_developer&utm_medium=submission)：中文 AI 日报，每天 5 分钟读完，固定拆解两个一人公司（OPC）案例，附当天 AI 要闻与热门开源工具；免费，邮箱订阅，每期也有独立网页可直接读
 
 #### cena(深圳) - [Github](https://github.com/cena001plus)
-* :white_check_mark: [Pixsolo](https://www.pixsolo.com/)：为 iOS / Android 开发者设计应用商店上架截图的网页工具，打开浏览器即用、无需安装 - [更多介绍](https://www.pixsolo.com/)
+* :white_check_mark: [Pixsolo](https://www.pixsolo.com/)：在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录 - [更多介绍](https://www.pixsolo.com/)
 
 #### zimjin - [Github](https://github.com/zimjin)
 * :white_check_mark: [HD Image Enhancer](https://hdimageenhancer.com/)：免费 AI 图片画质增强工具，放大并锐化模糊照片，无需注册即可使用
@@ -4538,101 +4588,6 @@
 
 #### wangerblog - [Github](https://github.com/wangerblog)
 * :white_check_mark: [家电耗电量计算器](https://www.energycalculator.online/)：帮助用户分析家庭电器耗电情况，并使用 AI 给出省电建议
-
-### 2026 年 1 月 30 号添加
-
-#### Ivanvolt(武汉) - [博客](https://ivanvolt.com)
-* :white_check_mark: [US Address Generator](https://usaddressgenerator.net)：美国随机地址生成工具，支持一键生成包含街道、城市、州和邮编的真实格式地址，适合开发者进行系统测试或跨境业务模拟注册。
-#### Mickey - [Github](https://github.com/mymickey)
-* :white_check_mark: [TakeScreen](https://takescreen.com/)：在浏览器中编辑各大平台的聊天软件的 App 聊天截图,如 WhatsApp, Telegram, Instagram 等等,并导出成高清截图
-
-#### Ivanvolt(武汉) - [博客](https://ivanvolt.com)
-* :white_check_mark: [US Address Generator](https://usaddressgenerator.net)：美国随机地址生成工具，支持一键生成包含街道、城市、州和邮编的真实格式地址，非常适合开发者进行系统测试或跨境业务模拟注册。
-
-### 2026 年 1 月 29 号添加
-#### Sunny(深圳) - [Github](https://github.com/Sunny-by3)
-* :white_check_mark: [Moyea Streaming Video Recorder](https://www.moyeasoft.com/downloader/streaming-video-recorder/)：录制并保存主流网站流媒体视频以离线观看的工具 - [更多介绍](https://www.moyeasoft.com/downloader/)
-
-#### 超能刚哥
-* :x: [PictureKit](https://picturekit.app/)：在浏览器中批量进行各种图片处理任务，不经过服务器，可构建为自动化工作流
-
-#### yvonuk - [推特](https://x.com/mcwangcn)
-* :white_check_mark: [TranslateGemmaBot](https://t.me/TranslateGemmaBot)：基于Google AI翻译模型TranslateGemma构建的Telegram翻译机器人，支持多语言互译
-
-#### Poiybro
-* :white_check_mark: [OSINT Tools](http://osinttools.me/)：The comprehensive OSINT tools list for professionals. Explore our directory of best free resources for email OSINT, technical research, and data analysis. - [More](https://osinttools.me/about)
-
-#### ventupx
-* :white_check_mark: [upx-cli](https://github.com/ventupx/upx-cli)：通过 cli 生成 AI Coding 通用规则。
-
-
-### 2026 年 1 月 26 号添加
-
-#### qqhaosao(广州)
-* :white_check_mark: [Heic To Png](https://heic-to-png.online/)：免费将heic/heif格式的图片转换为png
-
-#### Shawn(北京) - [Github](https://github.com/ShawnHacks)
-* :white_check_mark: [CuteWallpaper.site](https://cutewallpaper.site/)：支持裁剪下载的可爱壁纸网站
-
-#### ZizheRuan - [Github](https://github.com/ZizheRuan), [博客](https://deepcreates.com/)
-* :white_check_mark: [AI Just Better](https://aijustbetter.com/)：AI 产品发布、宣传、推广平台，可免费提交产品，对同类产品进行横向对比
-
-#### QingJ(西安) - [Github](https://github.com/QingJ01/), [博客](https://blog.byebug.cn/)
-* :white_check_mark: [OneLook](https://onelook.byebug.cn/)：Web 端思维导图工具。它摒弃了繁杂的 UI 干扰，结合了 Markdown 的流畅输入与 SVG 的高性能渲染，为您提供所见即所得的思考空间。数据完全存储于本地，隐私无忧。
-
-### 2026 年 1 月 25 号添加
-
-#### lshimin(武汉) - [Github](https://github.com/lshimin188)
-* :white_check_mark: [SAM 3D](https://sam3d.org)：基于 Meta 开源的 SAM 3D 模型，在线将图片中的对象分割转换为高精度 3D 模型
-
-### 2026 年 1 月 24 号添加
-#### suxiaoshuang2020-arch - [Github](https://github.com/suxiaoshuang2020-arch)
-* :white_check_mark: [2d & 3d 文件格式转换器](https://www.3dpea.com/)：2D&3D 文件格式转换器，支持包含：png to stl, obj to stl， webp to png 等
-* :white_check_mark: [dicom to stl](https://dicom2stl.io/)：将 dicom 医学扫描文件转为可打印的 3d stl 文件的工具
-
-#### Justin3go(北京) - [博客](https://justin3go.com)
-* :white_check_mark: [HUNT0 - Ship Early. Hunt Early](https://hunt0.com)：产品发布平台，类似 ProductHunt，欢迎提交～
-
-
-### 2026 年 1 月 21 号添加
-
-#### lixiaofei162-code - [Github](https://github.com/lixiaofei162-code)
-* :white_check_mark: [Agent – Claude Code skills 精选导航站](https://agent-skills.cc/)：从收集的 6w+ agnet-skills 中精选出 1000+ 实用/有趣的 Claude Code Skills，持续更新中
-
-#### KevinKaul
-* :white_check_mark: [FastScribe](https://fastscribe.org)：Convert MP3, MP4, WAV to text online. Audio transcription and video to text converter with 240 minutes free credit.
-
-### 2026 年 1 月 20 号添加
-
-#### monsoonw
-* :white_check_mark: [MP3 to Text, TXT & SRT Converter](https://mp3totext.net)：MP3 转文本工具，可将 MP3 转为 TXT 或 SRT（字幕）
-
-### 2026 年 1 月 19 号添加
-
-#### peekaboo(重庆)
-* :white_check_mark: [音频转文字](https://transcribetotext.org/)：即时将音频转换为文字
-
-#### JoyX(深圳)
-* :white_check_mark: [Image To STL](https://imagetostl.io)：将图像转换为 STL 文件以进行3D打印
-
-#### Johnson Zou(武汉)
-* :white_check_mark: [Cowork Skills](https://www.cowork-skills.com/)：收集 Claude Cowork Prompt 模板
-* :white_check_mark: [Figma 打印工具落地页](https://www.printery.app/)：导出 CMYK 色彩模式、出血位、300 DPI 的可直接用于印刷的 PDF 文件
-* :white_check_mark: [Square Face Icon Generator](https://www.squarefaceicongenerator.co/)：生成方形脸图标工具
-
-#### catscai - [Github](https://github.com/catscai)
-* :x: [picfittool.com](https://picfittool.com/)：图片处理网站，支持 App Store、Google Play 上架截图批量处理，证件照处理，通用裁剪、抠图、压缩、水印等功能
-
-### 2026 年 1 月 17 号添加
-
-#### James zhou - [Github](https://github.com/nanobanana-co)
-* :white_check_mark: [sotavideoai.com](https://sotavideoai.com/)：最新的 AI 视频生成模型，创建具有同步音频、对话和效果的逼真且物理准确的视频。
-
-#### wufuliang561 - [Github](https://github.com/wufuliang561)
-* :white_check_mark: [Img2Img.net](https://img-2-img.net/)：AI 图像到图像生成器，支持多种艺术风格转换，如吉卜力、赛博朋克、油画等。
-
-#### Hugh - [博客](https://pixsprout.com/posts)
-* :white_check_mark: [pixsprout.com](https://pixsprout.com/text-to-stamp)：专注于生成复古橡皮印章效果的 AI 工具，支持文字生成印章、图片转印章及自动去底 - [更多介绍](https://pixsprout.com/image-to-stamp)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

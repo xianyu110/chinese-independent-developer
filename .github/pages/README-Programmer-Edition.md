@@ -16,7 +16,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 1 号添加
+
+#### hanzili - [GitHub](https://github.com/hanzili)
+* :white_check_mark: [ca-cra-gst34-hst-qst-quick-method-cli](https://github.com/hanzili/ca-cra-gst34-hst-qst-quick-method-cli)：加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源 - [在线工作台](https://canadagst.hanzilla.co)
+
 ### 2026 年 11 月 30 号添加
+
+#### 微澜 Latentide 团队 - [GitHub](https://github.com/latentide)
+* :white_check_mark: [微澜 Latentide](https://latentide.com/?utm_source=gh-cn-indie&utm_medium=directory&utm_campaign=presence-2026-12)：多模型 API 网关，一个 Key 同时兼容 OpenAI Chat Completions、Responses 与 Anthropic Messages 协议，按量付费无月费，价目公开、每次调用可逐笔对账 - [公开横评](https://github.com/latentide/claude-api-relay-compare)
 
 #### cuihuan - [GitHub](https://github.com/cuihuan)
 * :white_check_mark: [llm-gateway-bench](https://github.com/cuihuan/llm-gateway-bench)：OpenAI 兼容 LLM 网关的黑盒评测命令行工具，测首字延迟、吞吐、成功率和相对官方价的价格倍数，并探测假流式、用量虚报、上下文截断，Node.js 实现、零依赖，MIT 开源 - [更多介绍](https://cuihuan.github.io/llm-gateway-bench/)
