@@ -1,5 +1,255 @@
 [
   {
+    "name": "magi-2",
+    "url": "https://magi-2.to/",
+    "status": "online",
+    "description": "主打 Magi-2 模型的 AI 视频生成网站",
+    "author": "Ryan",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "意扣 Equalang",
+    "url": "https://equalang.com/zh-CN",
+    "status": "online",
+    "description": "多模态双语对照翻译工具，保留原版表格、公式与多栏排版翻译 PDF/Word/PPT/Excel/EPUB 文档，支持网页与 YouTube/B站等 36 个视频平台双语字幕、Zotero 7/8 文献翻译插件及会议通话实时同传；注册赠 200 积分免费体验，按一次性积分包付费永不过期 - [Zotero 插件（开源）](https://github.com/equalang/equalang-zotero-plugin)",
+    "author": "Equalang 团队",
+    "authorGithub": "https://github.com/equalang-ai",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "youres.im",
+    "url": "https://youres.im/",
+    "status": "online",
+    "description": "中文 eSIM 选购导航，按用途、网络出口和号码归属筛选流量卡和号码卡，收录一百多张，价格和接码情况注明出处，免费无需注册",
+    "author": "guyun",
+    "authorGithub": "https://github.com/guyunsay",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "BotsTest",
+    "url": "https://botstest.com/",
+    "status": "online",
+    "description": "机器人与具身智能资源网站，浏览人形、四足和机械臂的机型及带来源链接的规格，也可按任务查找模型、数据集和评测基准。浏览目录无需注册",
+    "author": "fendouai - [GitHub](https://github.com/fendouai)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "小豆实战蓝皮书",
+    "url": "https://xiaodouji.com/",
+    "status": "online",
+    "description": "豆包小豆的非官方图解教程，照着手机截图发出第一条消息，再练习设提醒、盯商品价格或整理周报。在线免费阅读，无需注册",
+    "author": "AI有两下子",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "气泡AI音乐工作台",
+    "url": "https://music.qipaoai.com",
+    "status": "online",
+    "description": "在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离 - [场景指南](https://music.qipaoai.com/guides)",
+    "author": "气泡AI - [GitHub](https://github.com/heyu17625-glitch)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "气泡排版",
+    "url": "https://paiban.qipaoai.com",
+    "status": "online",
+    "description": "GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF",
+    "author": "气泡AI - [GitHub](https://github.com/heyu17625-glitch)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Settlement Split",
+    "url": "https://settlement-split.netlify.app/",
+    "status": "online",
+    "description": "给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元",
+    "author": "deanjo - [GitHub](https://github.com/deanjo)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "My Photo Slide Puzzle",
+    "url": "https://myphotoslidepuzzle.com",
+    "status": "online",
+    "description": "上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费",
+    "author": "Wujie Li",
+    "authorGithub": "https://github.com/wujieli0207",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Taskstick",
+    "url": "https://taskstick.com",
+    "status": "online",
+    "description": "Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [ ]` 写回原文件；不需要另开一个待办应用，也不用迁移数据；macOS 13 及以上，Apple 芯片与 Intel 通用；本地功能永久免费，无需注册账号（界面为英文） - [下载与说明](https://taskstick.com/download)",
+    "author": "saralaaga - [GitHub](https://github.com/saralaaga)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Uyo",
+    "url": "https://uyo.io/",
+    "status": "online",
+    "description": "浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）",
+    "author": "周伟源",
+    "authorGithub": "https://github.com/ayithub",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "arc-next",
+    "url": "https://talkwithkeyboard.github.io/arc-next/",
+    "status": "online",
+    "description": "Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册 - [源码（MIT）](https://github.com/TalkWIthKeyboard/arc-next)",
+    "author": "TalkWIthKeyboard - [GitHub](https://github.com/TalkWIthKeyboard)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Ego Space Switcher",
+    "url": "https://github.com/xiaomingio/ego-space-switcher/releases/latest",
+    "status": "online",
+    "description": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)",
+    "author": "小明",
+    "authorGithub": "https://github.com/xiaomingio",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "铁板神数公开研究知识库",
+    "url": "https://docs.tiebanshenshuapp.com/",
+    "status": "online",
+    "description": "传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+    "author": "铁板神数研究社区 - [GitHub](https://github.com/tiebanshenshuapp-bot/tiebanshenshu)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "AmzDL",
+    "url": "https://amzdl.com/",
+    "status": "online",
+    "description": "浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel",
+    "author": "Daniel Gross",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Save Gmail Emails as PDF in Bulk",
+    "url": "https://save-email-as-pdf.com/",
+    "status": "online",
+    "description": "Chrome和Edge浏览器扩展，在Gmail工具栏添加PDF和打印按钮，可批量将邮件保存为独立PDF并保留附件，或将最多50封邮件合并为一个PDF，全程在浏览器本地生成，不上传任何邮件",
+    "author": "Daniel Gross",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "ShopEDown",
+    "url": "https://shopedown.com/",
+    "status": "online",
+    "description": "Chrome扩展，一键保存Shopee商品视频、全部图片和评论到按商品分好的文件夹，视频无水印、图片原尺寸、评论可导出Excel并带AI情感标签",
+    "author": "Daniel Gross",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Traductor Total",
+    "url": "https://traductortotal.com/",
+    "status": "online",
+    "description": "免费在线AI翻译工具，无需注册即可把图片、PDF、音频和视频翻译成西班牙语，图片翻译保留原设计，PDF保留排版，音视频可转文字并生成字幕",
+    "author": "Daniel Gross",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "年迹 YearBento",
+    "url": "https://yearbento.pages.dev/",
+    "status": "online",
+    "description": "无需注册与上传云端，10 秒把零散工作日志生成 Apple Bento 风 16:9 三页述职幻灯片与 3:4 年度战报长图，支持高清 PNG 与离线 HTML5 演示包导出 - [源码（MIT）](https://github.com/hzy2009999/yearbento)",
+    "author": "hzy2009999 - [GitHub](https://github.com/hzy2009999)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "批量 Word 通知单",
+    "url": "https://xmbu.net/shop/resource/2127521255148544001",
+    "status": "online",
+    "description": "给需要反复发通知或确认单的行政和运营用。把名单导成 UTF-8 CSV，选一份 DOCX 模板，每行生成一份可编辑 Word，并用生成清单把文件名对应回原始记录",
+    "author": "小码",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "造物 ZaoWu",
+    "url": "https://github.com/wqe1212/zaowu",
+    "status": "online",
+    "description": "开源本地桌面端 AI 视频与内容工作台（Windows x64 · Apache-2.0 · BYOK/Ollama），默认极简对话开工并可展开为明文 .sop.json 节点画布（支持人工审校驳回）、3D 机位预演与本机 FFmpeg 直出 1080P；当前 v0.0.04 早期公测捉虫中，诚邀体验与提 Issue 挑刺 - [早鸟测试与问题反馈区](https://github.com/wqe1212/zaowu/discussions/1)",
+    "author": "wqe1212(杭州)",
+    "authorGithub": "https://github.com/wqe1212",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Santa Drawer",
+    "url": "https://santadrawer.com/",
+    "status": "online",
+    "description": "Secret Santa 礼物交换抽签工具，支持 2–100 人、单向或双向排除规则，并为每位参与者生成单独的分配链接；组织者可跟踪邀请发送状态、保存抽签备份。免费，无需账号或收集参与者邮箱",
+    "author": "MakermingOne - [GitHub](https://github.com/MakermingOne)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Advent Calendar for Friends",
+    "url": "https://adventcalendarforfriends.app/",
+    "status": "online",
+    "description": "免费的朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装",
+    "author": "MakermingOne - [GitHub](https://github.com/MakermingOne)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Minimax H3 Image",
+    "url": "https://minimaxh3image.dev/",
+    "status": "online",
+    "description": "主打 MiniMax H3 Image 模型生成的 AI 图片站",
+    "author": "Ryan",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
+    "name": "InsFonts",
+    "url": "https://insfonts.com/",
+    "status": "online",
+    "description": "面向普通用户的免费网页工具，可为 Instagram 简介、显示名称和文案预览并复制 Unicode 文字样式，也可自行替换字符并分享配置，无需注册",
+    "author": "InsFonts 开发团队",
+    "authorGithub": "",
+    "date": "2026 年 12 月 2 号添加",
+    "category": "main"
+  },
+  {
     "name": "城市制霸",
     "url": "https://china.loveyou.moe",
     "status": "online",
@@ -403,7 +653,7 @@
     "name": "CSV 两表对账样例",
     "url": "https://csv-reconcile-preview.pages.dev/",
     "status": "online",
-    "description": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理",
+    "description": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 Windows 便携版（解压即可使用）或 Python 3.10+ 版，两版均为 ¥39 一次性授权，购买入口见演示页，文件在本机处理",
     "author": "leehkui - [GitHub](https://github.com/leehkui)",
     "authorGithub": "",
     "date": "2026 年 11 月 29 号添加",
@@ -2003,7 +2253,7 @@
     "name": "资料星球",
     "url": "https://resources.packscena.com/",
     "status": "online",
-    "description": "中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转夸克网盘免费领取，浏览无需注册",
+    "description": "中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转对应网盘免费领取，浏览无需注册",
     "author": "JonathanOwenTJ - [GitHub](https://github.com/JonathanOwenTJ)",
     "authorGithub": "",
     "date": "2026 年 11 月 17 号添加",
@@ -2231,7 +2481,7 @@
   },
   {
     "name": "灵犀 Lyncis",
-    "url": "https://lyncis.app",
+    "url": "https://lyncis.app/?g=ming&s=gh",
     "status": "online",
     "description": "国学版 MBTI，输入生日，测出你在《周易》64 卦里的本命卦、身份名和本命神，还能拉朋友合一卦，看你们是什么组合；不算命、不断吉凶，每一句都有古籍出处，支持中英文，网页直接用",
     "author": "Lorraine（新加坡）",
@@ -15320,283 +15570,13 @@
     "category": "main"
   },
   {
-    "name": "FloatMemo 状态栏小本本",
-    "url": "https://apps.apple.com/cn/app/FloatMemo/id6749236800",
-    "status": "online",
-    "description": "沉浸式速记与剪贴板管理工具（面向 Mac 平台），通过“不切屏”交互解决多任务场景下的注意力切换成本。支持全局悬浮速记、图文混排、快捷键调出剪贴板历史并一键粘贴或保存至笔记。",
-    "author": "Leochens",
-    "authorGithub": "https://github.com/Leochens",
-    "date": "2026 年 2 月 17 号添加",
-    "category": "main"
-  },
-  {
-    "name": "NovaImage",
-    "url": "https://novaimage.ai",
-    "status": "online",
-    "description": "AI 图像与视频生成平台（以 Nano Banana Pro 为核心创意引擎），整合视觉设计与影视级视频制作 AI 模型于统一工作空间",
-    "author": "nanobanana-co",
-    "authorGithub": "https://github.com/nanobanana-co",
-    "date": "2026 年 2 月 17 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Seedance 2.0",
-    "url": "https://www.seedance2.today",
-    "status": "online",
-    "description": "创作电影级 AI 视频，支持多个模型的图片视频生成网站",
-    "author": "hanshs474",
-    "authorGithub": "https://github.com/hanshs474",
-    "date": "2026 年 2 月 16 号添加",
-    "category": "main"
-  },
-  {
-    "name": "steamvai",
-    "url": "https://steamvai.com/",
-    "status": "online",
-    "description": "文案转视频，根据文案内容生产处优质的视频资源，叙事镜头、1080P 视频音频视频效果都不错",
-    "author": "Lucian(Guangzhou)",
-    "authorGithub": "https://github.com/lucianLY",
-    "date": "2026 年 2 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "OmniConvert",
-    "url": "https://tools.sagasu.art/?utm_source=github&utm_medium=awesome-list&utm_campaign=chinese-independent-developer",
-    "status": "online",
-    "description": "文件格式和单位转换工具，浏览器本地处理，支持94种文件格式互转与345种单位换算，8种语言",
-    "author": "sagasu(上海)",
-    "authorGithub": "https://github.com/s87343472",
-    "date": "2026 年 2 月 15 号添加",
-    "category": "main"
-  },
-  {
-    "name": "GroAsk",
-    "url": "https://groask.com/",
-    "status": "online",
-    "description": "macOS 菜单栏 AI 启动器，⌥Space 直达多个 AI（快捷键可自定义）",
-    "author": "Jack",
-    "authorGithub": "https://github.com/ThinkerJack",
-    "date": "2026 年 2 月 14 号添加",
-    "category": "main"
-  },
-  {
-    "name": "steamvai",
-    "url": "https://steamvai.com/",
-    "status": "online",
-    "description": "专注文案转视频，根据文案内容生产处优质的视频资源，叙事镜头、1080P视频音频视频效果都不错。",
-    "author": "Lucian(广州)",
-    "authorGithub": "https://github.com/lucianLY",
-    "date": "2026 年 2 月 13 号添加",
-    "category": "main"
-  },
-  {
-    "name": "CookLLM",
-    "url": "https://cookllm.com/",
-    "status": "online",
-    "description": "中文大模型训练课程，带你从零训练一个 3.07 亿参数的中英双语小模型（会员付费）；另有免费的 AI 岗位看板，收录 1,400 多家 AI 公司官网上的岗位",
-    "author": "Yuzu-Peel(上海)",
-    "authorGithub": "https://github.com/Yuzu-Peel",
-    "date": "2026 年 2 月 13 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Seedance 2.0 Video",
-    "url": "https://seedance2.video",
-    "status": "online",
-    "description": "基于 Seedance 2.0 的 AI 视频生成和编辑平台",
-    "author": "托马(杭州)",
-    "authorGithub": "",
-    "date": "2026 年 2 月 12 号添加",
-    "category": "main"
-  },
-  {
-    "name": "ImageDescriber",
-    "url": "https://imagedescriber.dev/?utm_source=github",
-    "status": "online",
-    "description": "使用 AI 图像描述工具在几秒钟内描述图像内容。生成描述、提示词和 Alt 文本。免费试用——无需登录。",
-    "author": "Toolina(成都)",
-    "authorGithub": "",
-    "date": "2026 年 2 月 10 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Seedance 2.0",
-    "url": "https://www.seedance2-video.com",
-    "status": "online",
-    "description": "创作电影级 AI 视频，Seedance 2.0 是字节跳动推出的革命性 AI 视频生成器（常见拼写 seeddance 2.0），支持多镜头叙事、1080p 电影级画质与音画同步",
-    "author": "yoga666996",
-    "authorGithub": "https://github.com/yoga666996",
-    "date": "2026 年 2 月 9 号添加",
-    "category": "main"
-  },
-  {
-    "name": "visionchat.app",
-    "url": "https://visionchat.app/",
-    "status": "online",
-    "description": "聊天辅助器，聊天时将对话文本转换成动态的表情和气泡，让聊天更精彩！",
-    "author": "waiwaixzz",
-    "authorGithub": "https://github.com/waiwaixzz",
-    "date": "2026 年 2 月 9 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Print PDF Tool",
-    "url": "https://print-for-figma.com",
-    "status": "offline",
-    "description": "Figma 打印插件，Figma 中导出的PDF本身不适合印刷场景，色彩空间是RGB的，这个工具主要是导出能够直接用于印刷CMYK颜色格式的PDF - [更多介绍](https://print-for-figma.com/features/pdf-print)",
-    "author": "JohnsonZou(武汉)",
-    "authorGithub": "https://github.com/coodersio",
-    "date": "2026 年 2 月 9 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Storyship",
-    "url": "https://storyship.app/",
-    "status": "online",
-    "description": "将屏幕录像转为专业演示视频",
-    "author": "JohnsonZou(武汉)",
-    "authorGithub": "",
-    "date": "2026 年 2 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Video watermark remover",
-    "url": "https://videowatermarkremover.co/",
-    "status": "offline",
-    "description": "视频水印移除工具",
-    "author": "JohnsonZou(武汉)",
-    "authorGithub": "",
-    "date": "2026 年 2 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Create a Caricature of Me",
-    "url": "http://create-a-caricature-of-me.com/",
-    "status": "online",
-    "description": "上传图片，生成GPT风格动漫头像",
-    "author": "hwlvipone",
-    "authorGithub": "https://github.com/hwlvipone",
-    "date": "2026 年 2 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "seedance2.0",
-    "url": "https://seedance2.so",
-    "status": "online",
-    "description": "seedance 2.0 AI 视频生成工具",
-    "author": "xbaicai0",
-    "authorGithub": "https://github.com/xbaicai0",
-    "date": "2026 年 2 月 8 号添加",
-    "category": "main"
-  },
-  {
-    "name": "OpenClaw Skills",
-    "url": "https://openclawskills.co/",
-    "status": "online",
-    "description": "OpenClaw 官方注册表目前托管了 3000+ 个社区构建的智能体技能（Skills），但内容较为杂乱。OpenClaw Skills 是一个经过精选和分类的第三方目录，旨在为开发者提供更干净、高效的检索体验。基于数据清洗从原始注册表中保留了 1705+ 个技能，主要特点包括：精选收录：剔除了加密货币/Web3/DeFi 内容、批量生成的垃圾条目以及重复项。安全筛选：尽可能过滤了涉及滥用、欺诈等潜在有害的技能（我们仍建议安装前审查代码）。专注质量：移除了非英语描述的条目，确保信息的可用性。对于正在寻找 OpenClaw 技能的开发者来说，这里是一个更易于发现和比较工具的入口。",
-    "author": "我是欧阳",
-    "authorGithub": "https://github.com/iamouyang21",
-    "date": "2026 年 2 月 7 号添加",
-    "category": "main"
-  },
-  {
-    "name": "HEIC转JPG",
-    "url": "http://www.heic2img.top",
-    "status": "offline",
-    "description": "注重隐私的 HEIC 转换器。将 iPhone 照片转换为 JPG 格式。所有处理都在浏览器本地进行",
-    "author": "xphoenix(山西)",
-    "authorGithub": "https://github.com/hell0w0rld-litx",
-    "date": "2026 年 2 月 7 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Hide Reader (微软商店链接)",
-    "url": "https://apps.microsoft.com/detail/9NWGDGRFKGG1?hl=zh-cn&gl=CN&ocid=pdpshare",
-    "status": "online",
-    "description": "可以隐藏和仿真翻页的小说阅读器，支持txt, pdf, epub, mobi, azw, azw3, cbz等格式。也上架了 [苹果商店](https://apps.apple.com/cn/app/hide-reader/id6757635630?mt=12)",
-    "author": "gellmoonly - [Twitter](https://x.com/gell_moon)",
-    "authorGithub": "",
-    "date": "2026 年 2 月 5 号添加",
-    "category": "main"
-  },
-  {
-    "name": "YT2Sub - YouTube 字幕提取下载工具",
-    "url": "https://chromewebstore.google.com/detail/yt2sub-youtube-%E5%AD%97%E5%B9%95%E6%8F%90%E5%8F%96%E4%B8%8B%E8%BD%BD%E5%B7%A5%E5%85%B7/ekhefpommdifipkhbnjjegpimckjbami?hl=zh-CN&utm_source=ext_sidebar",
-    "status": "online",
-    "description": "下载 YouTube 视频字幕（支持 TXT/SRT/VTT）",
-    "author": "xphoenix(山西)",
-    "authorGithub": "https://github.com/hell0w0rld-litx",
-    "date": "2026 年 2 月 5 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Owl 猫头鹰",
-    "url": "https://owl.hanshutx.com/",
-    "status": "online",
-    "description": "小红书公众号在线敏感词检测工具。我做了半年自媒体之后才发现需要规避平台敏感词，但是之前用的工具停服了，市面上其他的需要登录或者关注他们的公众号才可以使用，于是我 vibe coding 了一个敏感词检测工具，词库是根据网上找的，精简下来有 6 万多个。用了 cloudflare 的开发者穷鬼套餐，所以每人每天限制 10 次，主要是防止第三方调接口把额度耗完大家都没得用，应该对于大多数创作者都是足够使用的了",
-    "author": "韩数",
-    "authorGithub": "https://github.com/hanshuaikang",
-    "date": "2026 年 2 月 5 号添加",
-    "category": "main"
-  },
-  {
-    "name": "fluxchat",
-    "url": "https://fluxchat.org/",
-    "status": "online",
-    "description": "AI 功能聚合网站，包含 AI Image、AI Music、AI Video、AI chatbot 等功能",
-    "author": "wang1309",
-    "authorGithub": "https://github.com/wang1309",
-    "date": "2026 年 2 月 5 号添加",
-    "category": "main"
-  },
-  {
-    "name": "AI人生系统",
-    "url": "https://life-system-lyart.vercel.app",
-    "status": "online",
-    "description": "受网文\"系统流\"启发的 AI 游戏化个人成长平台，AI 自动派任务、经验值等级体系、六维属性雷达图 - [更多介绍](https://github.com/FrankLiBao/life-system)",
-    "author": "FrankLiBao",
-    "authorGithub": "https://github.com/FrankLiBao",
-    "date": "2026 年 2 月 5 号添加",
-    "category": "main"
-  },
-  {
-    "name": "NNG",
-    "url": "https://nicknamegeneratorforgames.top/",
-    "status": "online",
-    "description": "输入想法，AI 生成各种类型昵称",
-    "author": "WRCoding",
-    "authorGithub": "https://github.com/WRCoding",
-    "date": "2026 年 2 月 3 号添加",
-    "category": "main"
-  },
-  {
-    "name": "AppIconKitchen",
-    "url": "https://www.appiconkitchen.com/?utm_source=github",
-    "status": "online",
-    "description": "最好用的免费 AI 应用图标生成器，专为开发者设计。一键导出 iOS、Android（支持自适应图标）和 Web/PWA 全平台资源，完美符合 App Store 和 Google Play 规范。",
-    "author": "Ricky Lee(深圳) ",
-    "authorGithub": "",
-    "date": "2026 年 2 月 2 号添加",
-    "category": "main"
-  },
-  {
-    "name": "家电耗电量计算器",
-    "url": "https://www.energycalculator.online/",
-    "status": "online",
-    "description": "帮助用户分析家庭电器耗电情况，并使用 AI 给出省电建议",
-    "author": "wangerblog",
-    "authorGithub": "https://github.com/wangerblog",
-    "date": "2026 年 2 月 2 号添加",
-    "category": "main"
-  },
-  {
     "name": "AI 独立制造所",
     "url": "https://indiemaker.cn/",
     "status": "online",
     "description": "本列表的可搜索、可筛选、每日自动同步的可视化版本 - [更多介绍](https://github.com/kolbyzhu5/indie-maker-directory)",
-    "author": "wangerblog",
-    "authorGithub": "https://github.com/wangerblog",
-    "date": "2026 年 2 月 2 号添加",
+    "author": "iamouyang21",
+    "authorGithub": "",
+    "date": "2026 年 2 月 19 号添加",
     "category": "main"
   },
   {
@@ -15604,9 +15584,9 @@
     "url": "https://developer.hubing.online/home",
     "status": "online",
     "description": "基于本列表数据制作的网页版，开源 - [更多介绍](https://github.com/kisslove/chinese-independent-developer-site)",
-    "author": "wangerblog",
-    "authorGithub": "https://github.com/wangerblog",
-    "date": "2026 年 2 月 2 号添加",
+    "author": "iamouyang21",
+    "authorGithub": "",
+    "date": "2026 年 2 月 19 号添加",
     "category": "main"
   },
   {
@@ -15614,9 +15594,9 @@
     "url": "https://du.liuwa.xyz/",
     "status": "online",
     "description": "中国独立开发者作品集，按项目浏览与发现 - [更多介绍](https://github.com/zhulin025/chinese-independent-developer)",
-    "author": "wangerblog",
-    "authorGithub": "https://github.com/wangerblog",
-    "date": "2026 年 2 月 2 号添加",
+    "author": "iamouyang21",
+    "authorGithub": "",
+    "date": "2026 年 2 月 19 号添加",
     "category": "main"
   },
   {
@@ -15624,9 +15604,9 @@
     "url": "https://lei1024.github.io/chinese-independent-developer-report/",
     "status": "online",
     "description": "把本列表整理成可搜索、可追踪更新的浏览器看板 - [更多介绍](https://github.com/lei1024/chinese-independent-developer-report)",
-    "author": "wangerblog",
-    "authorGithub": "https://github.com/wangerblog",
-    "date": "2026 年 2 月 2 号添加",
+    "author": "iamouyang21",
+    "authorGithub": "",
+    "date": "2026 年 2 月 19 号添加",
     "category": "main"
   }
 ]
