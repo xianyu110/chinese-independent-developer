@@ -16,6 +16,30 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 5 号添加
+
+#### XingLingQAQ - [Github](https://github.com/XingLingQAQ)
+* :white_check_mark: [Uptime Polaris](https://github.com/XingLingQAQ/UptimePolaris)：开源的多合一监控面板与状态页，把网站/服务监控（15+ 协议、多节点共识）、主机探针（CPU/GPU/Docker/月度流量账单）、AI 接口流式测速和公开状态页订阅整合在一个面板里，可 Docker 或 Go 单文件自建，也能部署到 Cloudflare Workers + D1 免费托管，MIT 开源 - [在线演示](https://xinglingqaq.github.io/UptimePolaris/)
+
+#### 李冠翰（台湾） - [Github](https://github.com/guanhanli37-del)
+* :white_check_mark: [云起 Claude Code 远程开发电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_1c7)：浏览器打开即用的 Linux 云桌面，预装 Claude Code、VS Code、Chrome 和拼音输入法，Claude 账号需自备，每人独立账号、文件和 ~/.claude 记忆不丢，出口为台湾家庭宽带 IP；电脑、手机、平板浏览器接着用同一个桌面，免费试用 3 小时，¥20/月起
+
+#### alisen39 - [Github](https://github.com/alisen39)
+* :white_check_mark: [WhatsHot](https://github.com/alisen39/whatshot)：开源热榜聚合服务（Python），把 400 多个网站的热搜、快讯和金价整理成同一种格式，可用命令行、JSON 接口和 RSS 读取，也能接入 AI 助手（MCP），可自行部署
+
+### 2026 年 12 月 4 号添加
+
+#### GHSaiMo - [GitHub](https://github.com/GHSaiMo)
+* :white_check_mark: [Multigravity](https://multigravity.app/zh.html)：Google Antigravity 开源原生移动伴侣，电脑端运行单文件 Go 网关 `mgy` 经本地 ConnectRPC 直连与零知识端到端加密中继，手机端支持 iOS 灵动岛一键审批、APNs 推送、Swarm 蜂群拓扑与 5h/每周配额看板，内置免配对离线演示模式（iOS 仅海外区 App Store，另有 TestFlight 与 Android Releases APK） - [GitHub](https://github.com/GHSaiMo/antigravity-mobile)
+
+#### Horace Maxwell - [GitHub](https://github.com/Horace-Maxwell)
+* :white_check_mark: [FactPack](https://github.com/Horace-Maxwell/factpack)：自托管的每日新闻简报 Agent，每晚读约 400 个信息来源，由大模型筛选并写成一份短简报，发送前用 Python 代码逐条核对数字和引语、删掉没有依据的内容；可推送到飞书、企业微信、钉钉、Telegram、Discord，也能用 GitHub Actions 免服务器每天运行，Apache-2.0 开源 - [在线演示](https://horace-maxwell.github.io/factpack/)
+
+#### Tsonglew(杭州) - [GitHub](https://github.com/tsonglew)
+* :white_check_mark: [dutis](https://github.com/tsonglew/dutis)：macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)
+* :white_check_mark: [adhd-md](https://github.com/tsonglew/adhd-md)：Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)
+* :white_check_mark: [git-repo-chronicle](https://github.com/tsonglew/git-repo-chronicle)：把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书
+
 ### 2026 年 12 月 3 号添加
 
 #### lixiaoyao8088 - [GitHub](https://github.com/lixiaoyao8088)
@@ -262,7 +286,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [gh-pull](https://github.com/shiqicao/gh-pull)：免费、MIT 开源的 GitHub CLI 扩展，在本地浏览器中集中查看多个仓库的 PR，保存搜索与分组，查看堆叠 PR 依赖、CI 状态和已解决／总评审线程数 - [演示视频](https://youtu.be/4LBga5H5Wwk)
 
 #### YKLovePython - [GitHub](https://github.com/YKLovePython)
-* :white_check_mark: [halfsize](https://github.com/YKLovePython/halfsize)：开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 20 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)
+* :white_check_mark: [halfsize](https://github.com/YKLovePython/halfsize)：开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 18 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)
 
 #### 王乐
 * :white_check_mark: [小羊Plus](https://xiaoyangplus.com/)：国内 ChatGPT 代充平台，支持使用 Account ID 充值，无需账号密码，无需验证码，可开正规公司发票，充值失败全额退款
