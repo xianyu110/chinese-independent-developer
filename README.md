@@ -27,7 +27,30 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 9 号添加
+
+#### Nano Banana 3 项目组 - [GitHub](https://github.com/ryantryor)
+* :white_check_mark: [Nano Banana 3](https://banananano3.com/)：在线 AI 生图与图片编辑工具，输入文字生成图片，或上传照片用自然语言修改内容；支持多图参考、图片放大、物体提取、图层拆分、分层 SVG、深度与表面法线图，还能把短视频转成静图，并附可复制的提示词示例；新用户通过 Google 登录赠送 10 积分，可体验一次默认设置的标准 1K 生图或改图，后续按积分订阅
+
+#### mouheng2024 - [GitHub](https://github.com/mouheng2024)
+* :white_check_mark: [跨境汇选 RealCNY](https://realcny.com)：海外收款汇率与手续费计算器，输入收到的美元金额，按参考中间价自动扣掉汇率点差、非美卡附加费和提现保底费，算出进国内银行卡或支付宝的真实到手人民币，也能反算对外报价；支持手动改银行牌价，纯浏览器本地计算、免登录不上传账单，另附 14 家收款渠道的实测费率与开户条件对比（免费、无广告）
+
+#### Joe - [GitHub](https://github.com/JoeWorkspace)
+* :white_check_mark: [拾序待办](https://meta.appinn.net/t/topic/91567)：在微信里记下怕忘的小事，点「任务 → 新建」就能保存；还能开一轮 15 分钟专注，到点后由自己确认是否完成，记录只存在当前设备，帖子里有小程序码
+
+#### lin113311221 - [GitHub](https://github.com/lin113311221)
+* :white_check_mark: [收藏搭子](https://product.aiprice.store/savault/)：Windows 和 macOS 收藏整理工具，把选中的小红书、B 站收藏导出为带原帖链接的 Markdown 笔记，配图保存在电脑里
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [表格拆分/合并小工具](https://ka-ggg.github.io/table-split-merge/)：把一张 CSV/XLSX 按行数或按班级、部门等列值拆成多份打包下载，或把多张表按表头对齐合并成一张；纯浏览器本地处理、文件不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/table-split-merge)
+
+#### 穆超 - [Github](https://github.com/Markmu)
+* :white_check_mark: [Describe This Image](https://describethisimage.com/)：AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张
+
 ### 2026 年 12 月 8 号添加
+
+#### Bo Huang - [GitHub](https://github.com/boh5)
+* :white_check_mark: [Seat Viewpoint](https://seatvp.com/)：免费免登录的 3D 场馆与演唱会座位视野预览对比工具，覆盖全球 271 座体育场馆与演艺场馆，支持 12 种语言、交互式 2D/3D 选座、演唱会舞台与多项目赛事布局切换、身高与站姿调节及双座位同屏视野对比 - [开源 MCP 仓库](https://github.com/boh5/seatvp-mcp)
 
 #### pwu2775-dev - [GitHub](https://github.com/pwu2775-dev)
 * :white_check_mark: [GGIP](https://ggip.dpdns.org/)：全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在[微软商店](https://apps.microsoft.com/detail/9N6HH77N1RQT)免费下载，GPLv3 开源 - [开源仓库](https://github.com/pwu2775-dev/Global-Geospatial-Intelligence-Platform)
@@ -45,7 +68,7 @@
 * :white_check_mark: [MakeMemeVideo](https://makememevideo.com/)：在线 AI 梗视频制作网站，挑选现成热门梗模板并加入 1–3 张照片，就能生成适配 TikTok、Instagram Reels 和 YouTube Shorts 的竖版梗视频，也能把照片变成 AI 视频内容
 
 #### 晴梢项目方
-* :clock8: [晴梢](https://solo.xin/product/1961)：面向吃喝玩乐的 AI 应用，目前从餐饮做起，可以用店名或关键词找餐馆、筛选候选并查看店铺详情；产品形态为微信小程序，链接是微信扫码访问引导页
+* :clock8: [晴梢](https://solo.xin/product/1961)：面向吃喝玩乐的 AI 应用，目前从餐饮做起，可以用店名或关键词找餐馆、筛选候选并查看店铺详情；产品形态为微信小程序，链接为公开产品介绍页
 
 #### 阅册（Yuece） - [GitHub](https://github.com/x3251991094-eng)
 * :white_check_mark: [阅册](https://yuecereview.top/)：把企业 PDF 产品画册变成可印在名片、传单和包装上的二维码，微信和电脑扫码即看仿真 3D 翻页电子画册；支持跨页与三折页自动拆分、改版替换 PDF 保留原短链和原二维码免重印，首页免登录可直接试翻样册，免费版含 1 本画册额度
@@ -106,6 +129,7 @@
 
 #### Yuchuan - [GitHub](https://github.com/15564412316-blip)
 * :white_check_mark: [CitePeel](https://citepeel.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)：AI 搜索可见性体检与 50 站实测拆解库，粘贴网址 2 秒检测无 JS 价格盲区、10 类 AI 爬虫权限、`/llms.txt` 规范与 AI-404 死链，免登录开放 PostHog 与 Peec AI 完整 6 维图表拆解报告，另提供免配第三方 API Key 的远程 MCP - [2026 实测基准报告](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)
+* :white_check_mark: [BrollBase](https://brollbase.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=brollbase_launch)：面向口播创作者与 AI 视频工作流的语义 4K/1080p 空镜库（346 条实拍剪辑素材 + 9:16 安全区预览 + 剧本自动配空镜）与 100 款纯浏览器可改字/改数据的透明底动效贴片（免登录导出 Alpha WebM / 4K MP4 / 透明 PNG 序列），支持 7 工具远程 MCP 直连 Claude Code / Cursor / Remotion - [100 款免费透明底动效库](https://brollbase.com/motion/?utm_source=github&utm_medium=1c7_indie&utm_campaign=brollbase_launch)
 
 #### easoninb402 - [GitHub](https://github.com/easoninb402)
 * :white_check_mark: [根策 CenseRoot 出海算账工具箱](https://censeroot.com/zh/tools/)：为一人公司与独立开发者打造的 6 个免登录纯前端跨境算账工具，可测算美国 Wyoming/Delaware LLC 三年成本、Stripe/Paddle/Wise 实收净利（含 Lemon Squeezy 2027 停服提示）、Steam/App Store 抽成与 W-8BEN 预扣税、美元回流汇损及海外 AI 付款排查，支持 URL 参数回填与一键导出 1200×675 PNG 算账卡片，核心零依赖 ESM 计算引擎 MIT 开源免费 - [English](https://censeroot.com/tools/) - [源码](https://github.com/easoninb402/cross-border-fee-math)
@@ -160,7 +184,7 @@
 * :white_check_mark: [EmoteMaker](https://emotemaker.app/)：面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）
 
 #### Levin - [GitHub](https://github.com/levindong2026)
-* :white_check_mark: [Klakk](https://tryklakk.com/zh/windows/)：在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）
+* :white_check_mark: [Klakk](https://tryklakk.com/zh/windows/)：在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）；另有[官网 Mac 版（DMG）](https://tryklakk.com/zh/download/#website-mac)，支持 macOS 14 或更新版本（Apple 芯片和 Intel），与 Windows 版分别购买
 
 #### 许新里 - [GitHub](https://github.com/xxlbigbrother)
 * :white_check_mark: [番薯翻译](https://apps.apple.com/cn/app/id6775927019)：在 iPhone 上看没有中文字幕的日语视频，切回 B 站后仍能听原声、看逐句更新的中文浮窗字幕，语音识别和翻译都在本机完成 - [实机录屏](https://weibo.com/3740429455/RtIG0A6Ei)
@@ -4255,56 +4279,6 @@
 
 #### zongguowu - [Github](https://github.com/zongguowu)
 * :white_check_mark: [Wan AI](https://wanai.dev/)：AI 视频生成器，可将文本或图像转换为视频
-
-### 2026 年 4 月 16 号添加
-
-#### Sun(山东) -
-* :white_check_mark: [IndieCN](https://indiecn.app)：中文独立开发者简讯，每周精选 20~30 张核心资讯卡片
-
-#### Ivanvolt(WH)
-* :white_check_mark: [Epochal](https://epochal.app)：解决 AI 视频生成不一致和流程割裂问题的一站式创作工具。
-
-#### WRCoding - [Github](https://github.com/WRCoding), [X](https://x.com/seazon000)
-* :white_check_mark: [imgpilot](https://imgpilot.app/)：对话生图，与以往的 prompt 生图不同，能够像聊天一样多轮迭代，逐步打磨出理想画面，支持上传参考图编辑或将 prompt 生成好的图片继续迭代，同时持续更新 prompts 库
-
-#### labflying - [Github](https://github.com/labflying)
-* :white_check_mark: [SongFromShort](https://songfromshort.org)：识别 YouTube Shorts 视频中播放的歌曲的网站
-
-#### businesszh - [Github](https://github.com/businesszh)
-* :white_check_mark: [gptimage2.art](https://gptimage2.art/)：基于浏览器的图像生成、编辑、放大与视觉转换一体化工作流，适用于快速创意生产、轻量实验和便捷访问常用工具。
-
-#### eileendai0505-boop - [Github](https://github.com/eileendai0505-boop)
-* :white_check_mark: [Best HEIC to PNG Converter](https://heictopng.org/)：将苹果 HEIC 格式图片转换为 PNG 格式，解决兼容性问题
-
-#### xinhuokeji - [Github](https://github.com/xinhuokeji)
-* :white_check_mark: [audjust.ai](https://audjust.ai/)：智能音频编辑与 AI 音乐生成工具，帮助处理音频文件（智能缩短歌曲、延长音频、寻找完美无缝循环）并从文字描述、歌词或图片生成完整音乐轨道。支持多种风格，内置 MIDI 编辑器、音轨分离、Lo-fi 转换等专业工具。
-
-####  MaynorAI (深圳) AI快讯助手
-* :white_check_mark: [AI快讯助手](https://nav.chatgpt-plus.top/)：每日 AI 资讯，实时更新
-
-#### Chaoc2624 - [Github](https://github.com/Chaoc2624)
-* :white_check_mark: [Frame.Extractor](https://frame-extractor.app)：多样化隐私安全的 Web 提取视频帧工具
-
-#### Gierry - [Github](https://github.com/Gierry)
-* :white_check_mark: [SpokenType](https://spokentype.com)：AI 智能语音协作工具，支持实时翻译、语音转文字、口语优化、上下文理解与智能回复、个性化词典及多语言切换
-
-#### Frankenjoy123 - [Github](https://github.com/Frankenjoy123)
-* :white_check_mark: [imagepromptify.com](https://imagepromptify.com)：图片转描述提示工具
-
-#### hebrewbear - [Github](https://github.com/hebrewbear)
-* :white_check_mark: [LTX 2 AI Video Generator](https://ltxvideo.org/)：AI 视频生成器，可将创意提示即时转换为高质量视频
-
-#### hebrewbear - [Github](https://github.com/hebrewbear)
-* :white_check_mark: [Grok Video](https://grokvideo.pro/)：将想象转化为视频的 AI 视频生成网站
-
-#### Listing诊断器团队 - [GitHub](https://github.com/yifanyifan897645)
-* :white_check_mark: [Listing诊断器](https://yifanyifan897645.github.io/listing-analyzer/)：免费在线跨境电商 Listing 质量分析工具，支持亚马逊/速卖通/Shopify，检测标题长度、关键词密度、卖点结构，给出优化建议。纯浏览器端处理，无需注册，数据不上传。
-
-#### Joey - [Github](https://github.com/Frankenjoy123)
-* :white_check_mark: [ImagePromptify](https://imagepromptify.com/)：最好用的图片转描述提示工具
-
-#### largepuma - [Github](https://github.com/largepuma)
-* :white_check_mark: [思畅 AI](https://sichang.xyz/)：私密、无审查、本地优先的中文AI对话
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

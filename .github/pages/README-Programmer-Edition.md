@@ -16,6 +16,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 9 号添加
+
+#### slamancn - [GitHub](https://github.com/slamancn)
+* :white_check_mark: [New API](https://newapi.slaman.cn/)：OpenAI 兼容的大模型接口，目前只提供 Qwen4（模型 id：qwen4-35b-a3b-ud-q4_k_xl），登录后创建令牌，把接口地址填成 https://newapi.slaman.cn/v1 即可调用；免费提供，自愿捐赠，服务资源有限，效果可能不稳定
+
+#### jjjjjjjjnnjnn - [GitHub](https://github.com/jjjjjjjjnnjnn)
+* :white_check_mark: [AI-Terminal-Pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet)：AI 编码终端桌面状态浮窗工具，在屏幕右上角 56 px 置顶展示 DeepSeek Harness、Claude Code、OpenCode 和 Antigravity 会话的运行、等待与异常状态，免登录、零遥测，Windows 便携包约 4.58 MiB（支持 Scoop 安装，另提供 Linux/macOS 构建与 MIT 源码） - [安装包与发布页](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet/releases/tag/pet-v1.0.24)
+
 ### 2026 年 12 月 8 号添加
 
 #### 北洛API 团队 - [GitHub](https://github.com/feng2026-3)
@@ -263,7 +271,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [SourceWeft](https://sourceweft.com/zh-CN)：开源 AI 工作站，多智能体、技能库、MCP 和带引用的知识库放在一起，可自托管并使用自己的模型 Key，提供 Web 端与 macOS/Windows/Linux 桌面端 - [更多介绍](https://github.com/SourceWeft/SourceWeft)
 
 #### 王文 - [Github](https://github.com/Conn-Ho)
-* :white_check_mark: [okdata](https://okdata.online/zh/)：给 AI 智能体和开发者用的社媒数据 API 和 MCP，覆盖抖音、小红书、公众号、视频号、B站、微博、快手、TikTok、X、YouTube 等 17 个平台约 200 个接口；按次付费，失败不扣费，新账号送 0.1 美元试用额度 - [源码与 SDK](https://github.com/okdataapi/okdata)
+* :white_check_mark: [okdata](https://okdata.online/zh/)：给 AI 智能体和开发者用的社媒数据 API 和 MCP，覆盖抖音、小红书、公众号、视频号、B站、微博、快手、TikTok、X、YouTube 等 69 个平台 510 个接口；一个 key 调用，按次付费，不用登录平台账号，新 key 自带 $0.20 试用额度 - [源码与 SDK](https://github.com/okdataapi/okdata)
 
 ### 2026 年 11 月 13 号添加
 
