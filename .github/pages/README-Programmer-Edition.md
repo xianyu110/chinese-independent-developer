@@ -16,7 +16,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 11 号添加
+
+#### BosAgent 团队 - [GitHub](https://github.com/secure-typex)
+* :white_check_mark: [BosAgent](https://bosagent.ai/)：运行在自己电脑上的本地 AI 编程与工作流智能体工作台（macOS / Windows + iOS / Android），直接读写本地 Git 仓库、跑测试并在内置浏览器核验页面，接入自有 Claude、GPT、DeepSeek API Key（零加价）或本地免费 Ollama；离开工位时用端到端加密配对的手机随时语音派单、逐字审批越界终端命令并查看 50 轮文件级 Diff 回执，个人免费版永久免费（本地桌面执行核心 MIT 开源） - [中文官网](https://bosagent.cn/) · [开源仓库](https://github.com/secure-typex/bos-agent-ai)
+
 ### 2026 年 12 月 10 号添加
+
+#### hejiaz - [GitHub](https://github.com/hejiaz)
+* :white_check_mark: [Native AI Coordinator](https://github.com/hejiaz/native-ai-coordinator)：Mac 多 AI 协作应用，选一个 AI 当 planner，把任务的各步整段交给 ChatGPT、Claude、Gemini、Kimi、DeepSeek 等网页会话（含 Deep Research、Claude Cowork）和 Claude Code、Codex，读回结果再定下一步，省去在各家 AI 之间来回复制粘贴；用已有订阅，无需 API key，开源免费
 
 #### Super Agent 团队
 * :white_check_mark: [Super Agent](https://super-agent.team/)：常驻 AI 助手，把任务交给你自己电脑上已登录的 Claude Code 或 Codex 去完成，在浏览器（含手机）里聊天、审批改动和命令，文件留在本机；免费版可连接电脑使用，Pro 版 $14.90/月 增加 24 小时助手、微信和 Telegram 控制及定时任务

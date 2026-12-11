@@ -27,6 +27,43 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 11 号添加
+
+#### 陈陈
+* :white_check_mark: [订单表合并器](https://mbd.pub/o/bread/YZaXk55vag==)：Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [证件照换底色小工具](https://ka-ggg.github.io/id-photo-bg/)：把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/id-photo-bg)
+
+#### GPT Image 2 团队 - [Github](https://github.com/andywang201212-design)
+* :white_check_mark: [GPT Image 2](https://gpt-image2.net)：AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG
+
+#### 丁俊凯(杭州) - [GitHub](https://github.com/JackieJLZW)
+* :white_check_mark: [兰桥远控](https://lanbridge.com.cn/)：跨平台远程桌面与挂机看守工具，被控 Win10+（x64）或 Apple 芯片 Mac（macOS 14+）安装客户端在线后，另一台电脑、平板或手机打开浏览器即可 WebRTC 直控，支持 1 GiB 文件传输与需本人点击批准才执行的小兰 AI 排障；免费版无弹窗广告、不误判商用踢线（公网 1080p/30FPS + 1 条进程退出告警），VIP 首发 ¥12.90/月（含公网 2K、2×2 四机监控墙、本地只读 OCR 邮件告警与 Windows 无显示器虚拟桌面） - [更多介绍](https://lanbridge.com.cn/web-remote.html) · [国际站](https://lanbridge.cc/)
+
+#### Yueve-Wu - [Github](https://github.com/Yueve-Wu)
+* :white_check_mark: [ChatVault](https://yueve-tools.pages.dev)：AI 对话整理与导出工具，纯本地解析 ChatGPT/Claude/DeepSeek 导出记录并转成 Obsidian Markdown 或知识卡片长图，免注册不上传 - [开源仓库](https://github.com/Yueve-Wu/chatvault)
+* :white_check_mark: [MarkCard 墨卡](https://yueve-tools.pages.dev/markcard/)：Markdown 公众号排版与小红书 3:4 多页卡片生成器，写一遍文章同时产出富文本排版与多页滑动配图，纯本地渲染免注册 - [开源仓库](https://github.com/Yueve-Wu/markcard)
+
+#### Wujie Li - [Github](https://github.com/wujieli0207)
+* :white_check_mark: [DepthMapAI](https://depthmapai.com)：AI 深度图生成器，把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅
+
+#### 梁晨 - [Github](https://github.com/mrliang-github)
+* :white_check_mark: [CutPlan Studio](https://cuttinglistoptimizer.com)：浏览器里用的胶合板 2D 与线性料 1D 开料优化器，按锯缝和封边算可下锯的开料顺序，免费可用到 2 张板 / 6 根料
+* :white_check_mark: [SlideBeaver](https://html-to-pptx.com)：把 Claude/ChatGPT 或手写的 HTML 幻灯片在浏览器里预览微调后导出静态 PPTX，免注册、文件不上传
+* :white_check_mark: [PetMorph](https://www.petmorph.app/)：用宠物清晰照片生成 AI 肖像、拟人角色演绎、证件风格照片和节日贺卡图，登录后免费 2 次，后续按次买积分无订阅
+
+#### Quincy(Canada) - [GitHub](https://github.com/Quincy515)
+* :white_check_mark: [FreeTCF](https://freetcf.com/)：TCF Canada 法语考试备考网站，提供听力和阅读模考、AI 写作批改及口语反馈
+
+#### JohnUncle - [GitHub](https://github.com/JohnUncle)
+* :white_check_mark: [MakeGridfinity](https://makegridfinity.cc/)：给 3D 打印玩家用的 Gridfinity 收纳设计工具，可按抽屉尺寸生成底板和盒子，导出 STL 或 3MF
+* :white_check_mark: [STL to STEP Converter](https://stltostepconverter.org/)：在浏览器里把 STL 网格转换成 STEP，适合需要把 3D 打印模型导入 CAD 的用户
+* :white_check_mark: [The Colour Edit](https://wardrobehues.site/)：可查看柔夏和柔秋色板、参考穿搭示例，也可在线比较这两种个人色彩季型
+
+#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
+* :white_check_mark: [YHZ.IO](https://yhz.io)：输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验 - [更多介绍](https://yhz.io/blog/future-of-ai-in-music-creation)
+
 ### 2026 年 12 月 10 号添加
 
 #### Bill Chan(香港) - [Github](https://github.com/billpwchan)
@@ -1640,7 +1677,7 @@
 * :white_check_mark: [UUScribe](https://scribe.uustudio.cc/)：在线音视频转文字工具，上传录音或粘贴 YouTube 链接，在线校对并导出 TXT、DOCX、PDF、CSV、SRT/VTT；支持说话人区分、翻译和 AI 摘要，免费账号每月 120 分钟，另有按量付费及订阅方案
 
 #### 2EU55 - [Github](https://github.com/2EU55)
-* :white_check_mark: [巨浪 AI](https://jvlangai.com/)：AI 模型/API 报价查询网站（免费），无需登录，可按模型查服务商报价、计费单位和原始来源，区分账户余额与实际费用
+* :white_check_mark: [巨浪 AI](https://jvlangai.com/)：AI 模型/API 报价查询网站，可按模型对比各家中转站的报价、计费单位和原始来源，区分账户余额与实际费用；每天自动探测这些站点的官网连通性与公开报价，列出连续正常天数与报价条数，并对连续多日失联的站点给出跑路预警，免费、无需登录
 
 #### Wenxi闻西 - [Github](https://github.com/wenxiuncle/)
 * :white_check_mark: [趣站博物馆](https://sitopia.youquhome.com/)：英文 Sitopia 取自复合词 Site+Utopia，意为网站乌托邦，在浪漫温馨的游戏世界里沉浸式浏览趣站 - [更多介绍](https://youquhome.com/12870/)
@@ -4183,69 +4220,6 @@
 #### yvonuk - [推特](https://x.com/mcwangcn)
 * :white_check_mark: [Moono AI 帮你写歌](https://music.stockai.trade)：AI 音乐生成器
 
-### 2026 年 4 月 28 号添加
-
-#### yuhoayu-arch - [Github](https://github.com/yuhoayu-arch)
-* :white_check_mark: [ZOOOP](https://zooop.ai/)：AI 原生创作平台，支持在浏览器端无限画布上生成图像、视频和音频，提供去背景、高清化等专项任务及即用型 AI 模板，支持发布模板赚取积分，并具备团队共享积分模式。
-
-#### michael0127 - [Github](https://github.com/michael0127)
-* :white_check_mark: [Scanned.to](https://scanned.to)：AI 驱动的 OCR 文档识别与翻译平台，将扫描 PDF/图片转为可编辑 Word/Text，保留原始排版，支持 50+ 语言翻译
-
-#### pandaupup(广州) - [Github](https://github.com/pandaupup)
-* :white_check_mark: [Schulte Table](https://schulte-table.org/)：舒尔特方格训练工具，用于训练注意力、视觉扫描能力和阅读速度。
-
-#### 刀刀 - [Github](https://github.com/sfss5362)
-* :white_check_mark: [Chrome插件VidGet](https://100apps.dev/2026/04/26/5-%e5%88%86%e9%92%9f%e8%a3%85%e5%a5%bd%e5%97%85%e5%97%85-vidget-%e5%90%ab-youtube.html)：一键嗅探下载网页视频 — YouTube / Bilibili / iyf.tv
-
-#### jankarong - [Github](https://github.com/jankarong)
-* :white_check_mark: [Create Fillable PDFs](https://createfillablepdfs.com/)：PDF 表单生成器，支持从零开始或上传现有PDF，添加交互式文本框、复选框和签名，通过拖放字段和自定义属性创建可填写的PDF文档。
-
-#### tancky - [Github](https://github.com/tancky777)
-* :white_check_mark: [GPT Image 2](https://gptimg-2.org/)：AI 图片生成网站，输入画面描述，选择结果，将日常想法转为真实图片、产品照片、海报、头像、广告图和社媒配图。
-
-#### dexterdeng - [Github](https://github.com/dexterdeng)
-* :white_check_mark: [WithoutAD](https://withoutad.com/?locale=zh-CN)：面向孩子的学习与益智游戏平台，通过游戏化方式帮助孩子掌握知识，涵盖背单词、成语接龙、口算练习、函数曲线、凑24等学习工具，以及数独、推箱子、俄罗斯方块等经典益智游戏，全站无广告、无付费门槛
-
-#### lumian2015 - [Github](https://github.com/lumian2015)
-* :white_check_mark: [GPT Image 2](https://gptimage2.design)：AI 图片生成器，支持文生图、图生图、4K 图片、图中文字生成与 Prompt 示例库，适合制作产品图、海报、广告图和社媒配图
-
-#### daxia-dong - [Github](https://github.com/daxia-dong)
-* :white_check_mark: [SENTHUB](https://senthub.vercel.app)：Markdown 转 PDF 工具，纯前端、无需上传，支持实时编辑与预览、原生中文排版、一键导出 PDF、暗色模式，开源免费
-
-#### Epochal - [主站点](https://epochal.app/)
-* :white_check_mark: [FreeGPT2](https://freegpt2.com)：GPT Image 2 生成器网站，即时创建 AI 图像，无需登录
-
-#### pandaupup(广州) - [Github](https://github.com/pandaupup)
-* :white_check_mark: [GPU性能测试](https://volumeshaderpro.org)：通过实时毒蘑菇渲染测试持续压测 GPU，在浏览器中直接输出 FPS、帧时间等性能指标
-
-#### futurearrived - [Github](https://github.com/futurearrived)
-* :white_check_mark: [PhotoRestore.ai](https://photorestore.ai)：AI 照片修复工具，支持老照片修复、划痕去除、黑白照片上色与图像增强，上传即可自动修复，无需注册
-
-### 2026 年 4 月 25 号添加
-
-#### eryajf(杭州) - [Github](https://github.com/eryajf), [博客](https://wiki.eryajf.net)
-* :white_check_mark: [kite-desktop](https://github.com/eryajf/kite-desktop)：基于 Wails v3 打造的桌面端 K8S 多集群管理工具，支持 Mac 与 Windows 平台
-
-#### yowang - [Github](https://github.com/yowang)
-* :white_check_mark: [gptimager.com](https://gptimager.com)：输入一句提示词，10 秒生成可商用的营销海报、电商产品图和品牌视觉
-
-### 2026 年 4 月 24 号添加
-
-#### BC - [Github](https://github.com/cwingho)
-* :white_check_mark: [ListPitch](https://listpitch.com)：导航站快速收录产品，帮助独立开发者推广业务
-
-#### fayecat - [Github](https://github.com/fayecat)
-* :white_check_mark: [Floaty](https://floatytool.com/)：在 macOS 上实现窗口置顶，让任意应用始终保持在最上层
-* :white_check_mark: [Cloaky](https://apps.apple.com/app/id6761397324)：通过在屏幕上添加可调节的遮罩来隐藏敏感信息，适用于办公、演示或公共环境中的隐私保护
-
-#### GoDiao - [Github](https://github.com/GoDiao)
-* :white_check_mark: [Free Way](https://github.com/GoDiao/Free-Way)：收纳全球 API Provider 免费额度，支持 Anthropic/OpenAI API格式的通用网关
-
-### 2026 年 4 月 23 号添加
-
-#### anyfly8 - [Github](https://github.com/anyfly8)
-* :white_check_mark: [xinsight智创汇](https://www.aiext.co/)：发现机会、跟踪变化，提供一站式情报决策支持
-
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
 
@@ -4253,7 +4227,7 @@
 
 以下产品由第三方开发者基于本列表的公开数据制作，属于特殊类型的收录：它们和本仓库没有合作关系，由各自的作者独立开发和维护。本列表本身永久以 GitHub 仓库形式存在。
 
-* :white_check_mark: [AI 独立制造所](https://indiemaker.cn/)：本列表的可搜索、可筛选、每日自动同步的可视化版本 - [更多介绍](https://github.com/kolbyzhu5/indie-maker-directory)
+* :white_check_mark: [AI 独立制造所](https://indiemaker.cn/)：indiemaker.cn 是免费、无竞价排名的独立开发者作品目录站，本列表的可搜索、可筛选、每日自动同步的可视化版本，支持按分类与任务检索 - [更多介绍](https://github.com/kolbyzhu5/indie-maker-directory)
 * :white_check_mark: [中国独立开发者项目列表（网页版）](https://developer.hubing.online/home)：基于本列表数据制作的网页版，开源 - [更多介绍](https://github.com/kisslove/chinese-independent-developer-site)
 * :white_check_mark: [独立星球](https://du.liuwa.xyz/)：中国独立开发者作品集，按项目浏览与发现 - [更多介绍](https://github.com/zhulin025/chinese-independent-developer)
 * :white_check_mark: [独立观察](https://lei1024.github.io/chinese-independent-developer-report/)：把本列表整理成可搜索、可追踪更新的浏览器看板 - [更多介绍](https://github.com/lei1024/chinese-independent-developer-report)
