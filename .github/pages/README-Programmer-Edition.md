@@ -16,6 +16,19 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 13 号添加
+
+#### mcncarl - [GitHub](https://github.com/mcncarl)
+* :white_check_mark: [SocialBatchAPI](https://socialbatchapi.com/zh)：覆盖 X、YouTube、TikTok、抖音、小红书等 16 个平台的公开社媒数据平台，通过 REST API 或 MCP 批量获取帖子、账号资料、评论和搜索结果，支持视频转写；一次可提交最多 1,000 条帖子链接，先估价，失败项不扣费
+
+#### AutoHorse - [GitHub](https://github.com/autohorsetoplab/autohorse)
+* :white_check_mark: [AutoHorse](https://autohorse.top/)：开发者免费本地速查工作台与 GitHub README 动态 SVG 卡片生成器，提供 4 主题个人/仓库规格卡（1 行替代 github-readme-stats）及 Cron、cURL 转 fetch、chmod、JWT 解码、JSON 转 TypeScript 等 9 款免注册浏览器离线小工具，零广告开源免费 - [更多介绍](https://autohorse.top/guides/github-readme-stats-alternative)
+
+### 2026 年 12 月 12 号添加
+
+#### TokenAPIX 团队 - [GitHub](https://github.com/tiebanshenshuapp-bot)
+* :white_check_mark: [TokenAPIX](https://tokenapix.com)：把 108 款大模型统一成一套接口，改一行 base_url 就能换模型，兼容 OpenAI、Claude、Gemini 协议；人民币计价、支付宝充值，余额不足时直接拒绝请求不会调着调着欠费，定价接口免登录可查 - [定价](https://tokenapix.com/api/pricing)
+
 ### 2026 年 12 月 11 号添加
 
 #### BosAgent 团队 - [GitHub](https://github.com/secure-typex)
