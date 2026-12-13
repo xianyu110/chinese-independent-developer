@@ -6,6 +6,101 @@
 
 ---
 
+### 2026 年 5 月 24 号添加
+
+#### XFSeven7 - [Github](https://github.com/XFSeven7)
+* :white_check_mark: [novel-helper](https://github.com/XFSeven7/novel-helper)：网文小说助手，适合长篇连载作者，想自己掌控稿件与设定文件的写作者，希望用 AI 辅助校对与分析、但不想把书稿交给云平台的人。
+
+### 2026 年 5 月 23 号添加
+
+#### HaMuh - [GitHub](https://github.com/HarryMuh)
+* :white_check_mark: [Gemini Omni](https://omni-gemini.ai/)：AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑
+
+### 2026 年 5 月 22 号添加
+
+#### asui(泉州) - [Github](https://github.com/xingxingc),
+* :white_check_mark: [随机头像](https://appgallery.huawei.com/app/detail?id=com.xing.suijitouxiang)：鸿蒙App，支持鸿蒙5.0以上系统，一键生成风格多样的搞怪头像，支持下载
+
+#### morvanzhou
+* :white_check_mark: [MeTool](https://metool.online)：纯前端在线工具箱，86+ 工具覆盖图片、视频、3D、文档、开发等六大分类，全程浏览器本地处理，文件不上传、无需注册
+
+#### SnowPeakMa - [GitHub](https://github.com/SnowPeakMa)
+* :white_check_mark: [isCompress](https://www.iscompress.com/)：隐私安全的在线图片压缩工具，完全在浏览器本地处理，支持批量压缩与ZIP打包下载
+
+### 2026 年 5 月 20 号添加
+
+#### fayecat - [GitHub](https://github.com/fayecat)
+* :white_check_mark: [Floaty](https://www.floatytool.com/)：让 Mac 任意窗口一键置顶悬浮，专注看视频、写代码、对照文档时无需频繁切换窗口
+* :white_check_mark: [Cloaky](https://www.cloakyapp.com/)：在 Mac 上创建遮挡层，遮住指定区域或敏感内容，适合录屏、演示、线下办公等隐私场景
+* :white_check_mark: [Remindy](https://remindytool.com/)：Mac 上的 Spotlight 风格极简提醒工具，键盘优先，输入自然语言快速创建提醒与待办事项
+
+#### 2569658930(东莞) - [Github](https://github.com/2569658930)
+* :white_check_mark: [Suno Funnel](https://2569658930.github.io/tan/)：AI 音乐翻唱/Remix 提示词一键生成工具，选艺人+填想法+选风格 → 3 秒生成 Suno prompt，内置汽水音乐上传过审攻略、100 条精选 Prompt 模板、15 位艺人风格参数库。零依赖，开箱即用，网页版/命令行双模式。
+
+### 2026 年 5 月 19 号添加
+
+#### Paul Peng（深圳）
+* :white_check_mark: [憩连](https://www.qliann.com)：项目整理工具，按「空间→项目→时刻→事件→子事件」结构管理事件、文件和讨论，可按时间、主题或重要性灵活排列
+
+#### yv1ing(合肥) - [Github](https://github.com/yv1ing)
+* :white_check_mark: [Z3r0](https://z3r0.fans/)：基于多Agent协同的红队协作平台，内置安全领域专家团队和可控沙盒环境，自动化完成情报、渗透、逆向等工作
+
+### 2026 年 5 月 18 号添加
+
+#### worminone - [Github](https://github.com/worminone)
+* :white_check_mark: [Where Is This Place](https://whereisthisplace.app)：基于人工智能的定位查找应用，能够从照片、截图和旅行图片中识别出地点，上传图片即可利用AI图像识别技术发现所在国家、城市、地标、旅游景点或确切位置
+
+#### worminone - [Github](https://github.com/worminone)
+* :white_check_mark: [WhatsMyName App](https://whatsmynameapp.app/)：在 700 多个社交媒体平台、游戏网站、论坛和网站上查找用户名，搜索社交资料并检查账户可用性。
+
+#### godfengliang - [Github](https://github.com/godfengliang)
+* :white_check_mark: [Leakscope](https://leakscope.surge.sh/)：浏览器指纹检测工具，单 HTML 文件，零依赖，可离线使用
+* :white_check_mark: [Pixelsqueeze](https://pixelsqueeze.surge.sh/)：图片压缩工具，支持精确尺寸，单HTML文件，零依赖，可离线使用
+* :white_check_mark: [Envguard](https://envguard.surge.sh/)：代码秘密扫描工具，单HTML文件，零依赖，支持离线使用 - [GitHub 仓库](https://github.com/godfengliang/envguard)
+* :white_check_mark: [Screencap Studio](https://screencap-studio.surge.sh/)：截图注释工具，单个 HTML 文件，零依赖，可离线使用
+* :white_check_mark: [Billcraft](https://github.com/godfengliang/billcraft)：单 HTML 文件的发票生成工具，零依赖，支持离线使用
+
+### 2026 年 5 月 17 号添加
+
+#### lucy(上海)
+* :white_check_mark: [Nano Banana Pro](https://nanobananagen.org)：编辑并精修图像，由先进模型驱动，兼顾稳定的人物一致性和更强的编辑控制力
+
+#### jankarong - [Github](https://github.com/jankarong)
+* :white_check_mark: [Color Palette Hub](https://colorpalettehub.com/)：调色板百科全书，收录数千种命名颜色和数百个精选调色板，提供完整技术参数（Hex、RGB、CMYK、HSL）及颜色文化与历史含义，支持按名称或Hex值搜索、按情绪分类浏览，另有渐变库和色彩转换工具
+
+#### fly63(成都) - [博客](https://web.fly63.com)
+* :white_check_mark: [AI工具大全](https://ai.fly63.com)：AI 工具导航站，收集和整理常用 AI 工具
+
+#### xueboyang1985 - [Github](https://github.com/xueboyang1985)
+* :white_check_mark: [Kindle Highlights Exporter](https://xueboyang1985.github.io/kindle-exporter/)：Kindle 标注导出为Markdown/CSV/JSON，浏览器本地处理，无需上传
+* :white_check_mark: [Subtitle Converter](https://xueboyang1985.github.io/subtitle-converter/)：字幕格式转换(SRT/VTT/ASS)，支持导出为TXT/MD/CSV/JSON
+* :white_check_mark: [WhatsApp Chat Formatter](https://xueboyang1985.github.io/whatsapp-chat-formatter/)：WhatsApp 聊天记录格式化为 Markdown/HTML/CSV/JSON
+
+#### peter - [Github](https://github.com/peter1234503)
+* :white_check_mark:  [Fancy Font Generator](https://cursivegeneratorai.com/)：花体字体生成工具，输入文字即可生成多种精美字体样式，支持一键复制，适合用于社交昵称、个人简介、签名和装饰文本，无需注册即可使用。
+
+### 2026 年 5 月 15 号添加
+
+#### Wen - [Github](https://github.com/coderWenzi)
+* :white_check_mark: [GPT Image 2 AI](https://gptimage2app.com/)：AI 图像与视频创作平台
+
+#### zjg678 - [Github](https://github.com/zjg678)
+* :white_check_mark: [超能文献（Suppr）](http://suppr.wilddata.cn/)：医学文献检索工具，支持中文自然语言搜索PubMed、AI文档翻译、25分钟生成文献综述 - [更多介绍](https://github.com/1c7/chinese-independent-developer/issues/920)
+
+### 2026 年 5 月 14 号添加
+
+#### Corey Chiu(深圳) - [Github](https://github.com/iamcorey), [博客](https://coreychiu.com)
+* :white_check_mark: [Kooky](https://github.com/iAmCorey/kooky)：专为 AI coding 设计的 terminal，支持一键启动 Claude Code/Codex 等各种 agent，Vertical tabs + split pane，多 Workspace 管理+分屏并行，Agent 状态展示，Git 分支/变化，Node/Python/Proxy 等各环境展示以及一键切换，本地运行，无云服务和功能，基于 libghostty GPU 渲染，丝滑使用
+
+#### 刀刀 - [Github](https://github.com/sfss5362)
+* :white_check_mark: [EazySend](https://eazysend.app/download.html)：跨平台文件传输，支持 Android/iOS/Win/Mac/Linux
+
+#### zhugezifang - [Github](https://github.com/zhugezifang)
+* :white_check_mark: [在线云朵识别](https://whatisthiscloud.org/zh)：上传天空照片，用 AI 即时完成云识别与云分类，了解积云、层云、卷云等常见云型及典型天气、出现高度与形成过程，适合学生、摄影爱好者与天气科普学习。
+
+#### 风逝
+* :white_check_mark: [全屏守门员](https://chromewebstore.google.com/detail/screen-break-keeper/mnmaobcpbjhbheefbgkomgflmgphbfne)：浏览器休息提醒插件，全屏沉浸式宠物互动定时提醒休息可自定义视频图片，免费无广告、无注册、零AI
+
 ### 2026 年 5 月 12 号添加
 
 #### ZengLiangYi
