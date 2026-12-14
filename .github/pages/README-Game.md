@@ -2,6 +2,19 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 15 号添加
+
+#### haley-park - [GitHub](https://github.com/haley-park)
+* :white_check_mark: [MiniGameGPT](https://minigamegpt.com/zh-cn/)：网页小游戏合集，40 多款打开即玩，免下载免注册，五子棋、斗地主、快艇骰子等可和朋友联机，还有线上山寺、自习室和桌游咖啡馆等 3D 实时空间，支持中文等 16 种语言（游戏免费，寺庙里的求签、祈愿灯笼等少量项目付费可选）
+
+### 2026 年 12 月 14 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Grapes With Me](https://grapeswith.me/)：2027 跨年「桌下吃 12 颗葡萄」互动许愿盘与 12 声钟声节奏小游戏（英文/西语双轨），支持好友匿名贴愿望、0.95 秒节拍互动、2027 命运特调与 9:16 跨年海报免费导出，纯网页免注册即开即玩 - [西语版](https://grapeswith.me/es)
+
+#### hongcsd - [GitHub](https://github.com/hongcsd)
+* :white_check_mark: [PetThisCat](https://petthiscat.com/)：在手机或电脑上给猫挠下巴、梳毛，听着呼噜声调雨声和炉火声，还能分享猫窝让朋友挂礼物、留定时揭晓的纸条（英文网页游戏，基础玩法免费免登录，定制画像等另付费）
+
 ### 2026 年 12 月 13 号添加
 
 #### rwv - [GitHub](https://github.com/rwv)

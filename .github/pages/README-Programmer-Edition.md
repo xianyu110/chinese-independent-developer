@@ -16,6 +16,23 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 14 号添加
+
+#### Flapflops3 - [GitHub](https://github.com/Flapflops3)
+* :white_check_mark: [Paperfold](https://github.com/Flapflops3/Paperfold)：在 Codex 里用产品截图和更新日志制作折页说明书，每个主题占两页，一页看图，一页看操作步骤，可导出 PDF 或单个 HTML 文件，读者用浏览器就能离线翻页、双击铺开、点击折痕收起 - [更多介绍](https://github.com/Flapflops3/Paperfold/releases/tag/v1.0.0)
+
+#### YujxZJCN - [GitHub](https://github.com/YujxZJCN)
+* :white_check_mark: [HiDesign](https://github.com/YujxZJCN/HiDesign)：给产品、设计和前端团队用的产品原型工作台，把「梳理需求方向 → 内置 Excalidraw 画多页线框图 → 生成可交互 HTML 原型并直接拖拽改 DOM 或圈选批注改稿」放在同一套本地环境里；支持接入自有大模型 API、多人协作评论与版本树视觉对比，Node.js 或 Docker 一行命令即可本地自托管（Apache-2.0 开源）
+
+#### opusnewbee-pixel - [GitHub](https://github.com/opusnewbee-pixel)
+* :white_check_mark: [UseFlowAPI MCP & n8n 节点](https://useflowapi.com/mcp)：把 Nano Banana 3、FLUX 3.1、Seedance 2.5、Kling 4.0、Veo 3.1、HappyWan 等 26 款 AI 图片与视频模型统一成单套接口与按次/按秒固定美元计价，生成失败或超时自动全额退费；提供免安装远程 Streamable HTTP MCP、开源本地包 `npx -y @useflowapi/mcp` 与 n8n 社区节点 `n8n-nodes-useflowapi`，附 $0 测试 Key 可先跑通全部工具 - [MCP 源码](https://github.com/opusnewbee-pixel/useflowapi-mcp) / [n8n 节点源码](https://github.com/opusnewbee-pixel/n8n-nodes-useflowapi)
+
+#### Anagnoraxis
+* :white_check_mark: [Anagnoraxis Shop](https://shop.anagnoraxis.com/)：基于现有商城框架定制和运营的中文订阅商城，提供适合本人账号的 ChatGPT 付费订阅，购买前可对照各套餐的适用条件、办理方式和售后说明
+
+#### ztxtech - [GitHub](https://github.com/ztxtech)
+* :white_check_mark: [ztxexp](https://github.com/ztxtech/ztxexp)：Python 实验管理工具，把每组参数、运行状态和指标存到本地，扩充参数网格时可跳过已成功的组合，再用 pandas 比较新旧结果 - [更多介绍](https://ztxtech.github.io/ztxexp/)
+
 ### 2026 年 12 月 13 号添加
 
 #### zhexusun10 - [GitHub](https://github.com/zhexusun10)
