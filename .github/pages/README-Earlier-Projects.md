@@ -6,6 +6,118 @@
 
 ---
 
+### 2026 年 6 月 18 号添加
+
+#### Ezreal(武汉) - [Github](https://github.com/ezrealyi126)
+* :white_check_mark: [YiTools](https://yitools.top)：工具箱，JSON 格式化/Base64/图片压缩/PDF 合并等 34 个工具，纯本地处理数据不上传，免费无广告
+
+#### lilyli-crypto - [Github](https://github.com/lilyli-crypto)
+* :white_check_mark: [PortWise](https://portwise.io)：AI 投资顾问，将市场数据、公司公告、新闻资讯和交易信号转化为关于股票、ETF 和投资组合的通俗易懂的回答
+
+#### Harries - [Github](https://github.com/Harries)
+* :white_check_mark: [Skills.lc](https://skills.lc/)：AI 技能、Prompt、工作流和 Agent 分享平台，帮助发现和沉淀 AI 使用经验
+
+#### 刀刀 - [Github](https://github.com/sfss5362)
+* :white_check_mark: [Sync Anything](https://apps.apple.com/us/app/sync-anything/id6776331289)：在 iPhone 上实现的 Syncthing 客户端，兼容官方 Syncthing 协议（仅美区/台区上架）
+* :white_check_mark: [基金自选对比](https://chromewebstore.google.com/detail/papgphnjilajajlfognfbmooabamcnoh)：Chrome 扩展，把自选的多只基金拉到一起对比涨跌走势，一屏看全
+
+#### Ayden(广州) - [Github](https://github.com/Ayden-123)
+* :white_check_mark: [Video to Prompt](https://video2prompt.io/)：将视频内容转换为可用于 AI 创作的提示词
+
+#### Linden(深圳) - [Github](https://github.com/IIterm)
+* :white_check_mark: [Seamless Canvas](https://seamlesscanvas.com)：AI 无缝纹理生成器，通过文字描述或上传图像生成可平铺纹理 - [更多介绍](https://seamlesscanvas.com)
+
+#### gg896877825-star - [Github](https://github.com/gg896877825-star)
+* :white_check_mark: [LaunchAlways](https://launchalways.com)：集成 SEO 检测优化、自动外链提交、网站 icon 设计和邮箱验证的网站上线与增长工作台
+
+### 2026 年 6 月 16 号添加
+
+#### Leo(广州) - [Github](https://github.com/huangyoudong30-lab)
+* :white_check_mark: [Pokecut](https://www.pokecut.com/)：免费使用的 AI 图像编辑/生成器
+
+#### Iven Wang(天津) - [Github](https://github.com/IVENWG), [博客](https://chartmini.com/blog)
+* :white_check_mark: [ChartMini](https://chartmini.com)：面向交易者的 K 线复盘、纸上交易和刻意练习工具，帮助用户在真实历史行情中训练交易判断。 - [更多介绍](https://chartmini.com)
+
+#### Tom - [GitHub](https://github.com/ykphdzz)
+* :white_check_mark: [TarotYet](https://tarotyet.com/)：免费 AI 塔罗牌占卜平台。提供情境感知的 Yes/No 塔罗占卜和深度爱情塔罗解读，帮助做出清晰可行的决策
+#### Vin - [Github](https://github.com/vinxu)
+* :white_check_mark: [CastReader](https://castreader.com)：把网页、Kindle、微信读书、PDF 读给你听,还能边读边讲解,支持 40+ 语言(Chrome 插件)
+
+### 2026 年 6 月 15 号添加
+
+#### Lessur(广州) - [Github](https://github.com/lessurlx)
+* :white_check_mark: [StoryIntoVideo](https://storyintovideo.com/)：AI 故事转视频 | 小说一键生成短剧视频
+
+#### Jixer(成都) - [Github](https://github.com/jixer666), [博客](https://vuepress.jixer.top/)
+* :white_check_mark: [Omni](http://omni.jixer.top)：专属于个人的知识库，支持Notion风格富文本编辑器，无限制创建文档
+
+### 2026 年 6 月 14 号添加
+
+#### Ronnie - [Github](https://github.com/Ronnie2025)
+* :white_check_mark: [AI 工作流模板生成器](https://ronnie2025.github.io/ai-agent-workbench-starter-pack/template-generator.html)：免费 AI 工作流生成工具，输入重复任务、角色和输出格式，自动生成任务边界、处理步骤、提示词和质检清单。
+* :white_check_mark: [闲鱼虚拟资料网盘发货检查器](https://ronnie2025.github.io/xianyu-netdisk-delivery-checker/)：面向闲鱼虚拟资料卖家的发货前自查工具，检查网盘链接、提取码、无实物说明、补发规则和退款边界，浏览器本地生成买家说明、售后边界和订单记录 CSV。 - [更多介绍](https://github.com/Ronnie2025/xianyu-netdisk-delivery-checker)
+
+#### pang3fan-creator - [Github](https://github.com/pang3fan-creator)
+* :white_check_mark: [HEICPDF](https://heicpdf.to)：免费将 HEIC/HEIF 图片转换为 PDF，支持批量转换，无需注册，隐私安全
+* :white_check_mark: [TrySchedule](https://tryschedule.com)：免费在线日程规划，拖拽式时间管理，支持多种模板，无需注册
+
+### 2026 年 6 月 13 号添加
+
+#### pang3fan-creator - [Github](https://github.com/pang3fan-creator)
+* :white_check_mark: [ExtractKeywords](https://extractkeywords.com)：AI 驱动的关键词提取工具，支持中英文，免费使用，无需注册，纯前端实现，隐私安全
+
+### 2026 年 6 月 12 号添加
+
+#### biboom(广州)
+* :white_check_mark: [快捷跳转-随处选中](https://chromewebstore.google.com/detail/leximixer-%E5%BF%AB%E6%8D%B7%E8%B7%B3%E8%BD%AC-%E9%9A%8F%E5%A4%84%E9%80%89%E4%B8%AD%EF%BC%8C%E5%8D%B3%E5%88%BB%E6%90%9C%E7%B4%A2/mddlokbokgdcfcdabimfhjmbplokgkif?hl=zh-CN&utm_source=ext_sidebar)：选中任意网页文本，一键发送到 LexiMixer、google、chatgpt 等工具。
+
+#### zxcHolmes - [Github](https://github.com/zxcHolmes)
+* :white_check_mark: [JustOpenFile](https://justopenfile.com/zh)：在浏览器中打开任何文件，无需安装或账户，支持 PDF、Word、Excel、ZIP、视频等数十种格式。
+
+#### Jimmy - [Github](https://github.com/jimmy0256)
+* :white_check_mark: [PhotoEditorAI](https://photoeditorai.online/)：AI 图片编辑工具，一句话将图片变为自己想要的样子，支持 NanoBanano 2, GPT images 2 模型，支持无限画布。
+
+### 2026 年 6 月 10 号添加
+
+#### Yansoul - [Github](https://github.com/Yansoul)
+* :white_check_mark: [FlowPrompter](https://flowprompter.app/)：屏幕共享和录屏时不可见的透明提词器，支持自定义字体、滚动速度、镜像翻转，适合直播、视频录制和在线演讲
+
+#### 江辰(杭州) - [Github](https://github.com/xuya227939)
+* :white_check_mark: [SnapVee Studio](https://snapvee.com/)：社媒创作工具，支持 50+ 社媒平台内容获取、字幕、视频内容总结、生图、生视频等
+
+#### xmm(杭州) - [Github](https://github.com/xmm852003204)
+* :white_check_mark: [vocal range test](https://vocalrangetest.org)：可视化的音乐网站，提供音域测试、音准测试、音感测试、音色测试等，具有音乐氛围的工具网站
+
+#### yvonuk - [推特](https://x.com/mcwangcn)
+* :white_check_mark: [just talk english](https://talk.babel.town)：完全免费的实时 AI 语音聊天服务，无需登录，无广告，可随时打断
+
+### 2026 年 6 月 9 号添加
+
+#### Narcooo - [Github](https://github.com/Narcooo)
+* :white_check_mark: [InkOS](https://github.com/Narcooo/inkos)：AI 内容创作 Agent，自主创作长短篇小说、剧作与文字开放世界。持久状态、记忆、上下文管理，持续保证人物、世界、线索稳定
+
+#### 杨庭毅(成都) - [Github](https://github.com/BND-1), [博客](https://yangsir.net)
+* :white_check_mark: [SkillForge](https://skills.yangsir.net)：Claude Skill 发现与分发平台，按职业场景组织 5700+ skill 覆盖 30 个垂直领域，一行命令装到 Claude Code / Cursor，登录后可留存自己的工具集
+* :white_check_mark: [LearnAgent Wiki](https://learnagent.wiki)：AI Agent 中文学习站，Agent / MCP / Skills / CLI 四套独立 wiki + 224 张卡片统一搜索，给真想动手做的人一个干净入口，不卖课不卖会员
+* :white_check_mark: [HorseMD](https://horsemd.yangsir.net)：免费开源的 Typora 平替 Markdown 编辑器，单窗口装下整个文件夹 + 标签页切换 + 文件树 + 所见即所得，Windows / macOS 双平台 MIT 开源
+* :white_check_mark: [AI Daily](https://ai.daily.yangsir.net)：AI 日报站，每日精选 AI 资讯（来自个人收集 + Karpathy 推荐源），由 Agent 端到端跑完抓取 / 摘要 / 入库 / 发布，本地全链路无需人工
+* :white_check_mark: [PMTI](https://pmti.live)：产品经理风格迷你测验，受 MBTI / SBTI / CBTI 启发的几道题判断你的 PM 风格，免费无需注册，团队对齐协作风格的轻量小工具
+
+#### Chesten - [Github](https://github.com/Chesten223)
+* :white_check_mark: [Developer Tools Hub](https://devtools-site-cos.pages.dev)：35+ 免费在线开发者工具合集，包含 JSON→TypeScript 转换、CSS 渐变生成、正则测试、Diff 对比等，无需注册，浏览器即开即用
+* :white_check_mark: [ResellBuddy](https://resellbuddy.pages.dev)：Poshmark 自动化 Chrome 扩展，一键自动分享/点赞/关注，内置定时任务和分析面板，每月 $9 起
+
+### 2026 年 6 月 8 号添加
+
+#### Osgilias - [X](https://x.com/HobbitSoccer)
+* :white_check_mark: [Hobbit](https://hobbit.football)：青少年足球教练 AI 智能体。核心目标是培养小球员的"球商"。教案设计、战术图绘制、球队管理、球员肖像卡、海报、比赛报告一站搞定。免费起步，聊天免费，支持 8 种语言
+
+#### Kai - [Github](https://github.com/kaomojikan)
+* :white_check_mark: [顔文字館](https://www.kaomojikan.com/)：日文颜文字复制站，特色是会跟随鼠标、眨眼、按分类切换表情的「看板娘」吉祥物，整体风格就像在逛一家精致的日式小店，轻松又好玩；1700+ 颜文字按心情分类，一键复制（(=^･ω･^=) (｡♥‿♥｡) 这类），数据集 MIT 开源
+
+#### jankarong(温哥华) - [GitHub](https://github.com/jankarong)
+* :white_check_mark: [AIInLink](https://aiinlink.com)：AI 工具、SaaS 产品和独立开发者项目发现目录，收录适合创作者、开发者和团队使用的 AI 产品，支持分类浏览、工具详情、收藏、评论和提交入口。
+
 ### 2026 年 6 月 6 号添加
 
 #### wang1309 - [Github](https://github.com/wang1309)
