@@ -1,5 +1,105 @@
 [
   {
+    "name": "慢识",
+    "url": "https://meta.appinn.net/t/topic/98529",
+    "status": "online",
+    "description": "微信小程序，答 30 道生活题看自己的六维雷达图，双方同意后还能把两个人的相处习惯画在同一张图上对照，文末有小程序码",
+    "author": "制伴科技",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "碳基生存指南",
+    "url": "https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/",
+    "status": "online",
+    "description": "免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)",
+    "author": "pkuhanchao-lgtm",
+    "authorGithub": "https://github.com/pkuhanchao-lgtm",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Weekend 周末",
+    "url": "https://weekend.my-ai.club/",
+    "status": "online",
+    "description": "不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览",
+    "author": "Weekend 项目 - [GitHub](https://github.com/zhangwen9229)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Story Loom",
+    "url": "https://hannes-software.com/story-loom/",
+    "status": "online",
+    "description": "离线剧本写作和围读工具，可给角色分配 12 种英美英语声音，听对白时逐行跟读，修改后再试听",
+    "author": "Hannes Wan - [GitHub](https://github.com/hannes-wan)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Mardo",
+    "url": "https://mardoapp.com/",
+    "status": "online",
+    "description": "在 iPhone 或 iPad 上打开聊天里收到的 .md 文件，按标题跳转、查看排版后的表格，保存在本地的文档无需登录就能离线阅读（仅美区 App Store 上架） - [App Store（美区）](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)",
+    "author": "Yating Zhao - [GitHub](https://github.com/yatingzhaoo)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "NOVIP 大学生免费工具箱",
+    "url": "https://novip.site",
+    "status": "online",
+    "description": "期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传 - [开源仓库](https://github.com/stevengongqwe-code/novip-open)",
+    "author": "龚锐恺 Steven Gong - [GitHub](https://github.com/stevengongqwe-code)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "TERRA · 境壁",
+    "url": "https://meloza.app",
+    "status": "online",
+    "description": "全球自然奇观 3D GIS 手机壁纸站，在基于 MapLibre GL v5 真实地形高程的三维卫星地球上探索 23 个国家 112 处自然奇观与 624 张 9:19.5 竖屏 4K 壁纸，支持实时手机锁屏/主屏预览与多分辨率导出，中英双语免注册浏览，单景点全套 4K 解锁 $2.99 - [开源仓库](https://github.com/zhanghucheng/terrawall)",
+    "author": "zhanghucheng - [GitHub](https://github.com/zhanghucheng)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "KeyboardTest.dev",
+    "url": "https://keyboardtest.dev/zh-cn/",
+    "status": "online",
+    "description": "逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册",
+    "author": "Lessmedium",
+    "authorGithub": "https://github.com/Lessmedium",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "羊毛堆",
+    "url": "https://yangmaodui.com/",
+    "status": "online",
+    "description": "购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)",
+    "author": "羊毛堆团队",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
+    "name": "她形 FORMA",
+    "url": "https://formacoach.top/?utm_source=indie_cn",
+    "status": "online",
+    "description": "面向成年女性的运动计划网站，按自己的空闲时间安排下一次训练，练完记下感受，下次调整计划时再翻回来看 - [项目源码与自托管说明](https://github.com/corrie0871-commits/forma)",
+    "author": "Corrie Nova - [GitHub](https://github.com/corrie0871-commits)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 16 号添加",
+    "category": "main"
+  },
+  {
     "name": "信号早报",
     "url": "https://signal-brief-e8i.pages.dev/?utm_source=indie_cn",
     "status": "online",
@@ -974,6 +1074,16 @@
     "url": "https://aimg.imufeng.cn/",
     "status": "online",
     "description": "中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版",
+    "author": "i-mufeng - [GitHub](https://github.com/i-mufeng)",
+    "authorGithub": "",
+    "date": "2026 年 12 月 12 号添加",
+    "category": "main"
+  },
+  {
+    "name": "Swoop",
+    "url": "https://swoop.muffin.xin/",
+    "status": "online",
+    "description": "开源桌面下载器，可以把大文件排到夜间下载，暂停后继续，更新同名文件时先保留旧版，支持 Windows x64 和 Apple 芯片 Mac（免费） - [更多介绍](https://github.com/i-mufeng/muffin-swoop/blob/main/README.zh-CN.md)",
     "author": "i-mufeng - [GitHub](https://github.com/i-mufeng)",
     "authorGithub": "",
     "date": "2026 年 12 月 12 号添加",
@@ -14340,173 +14450,13 @@
     "category": "main"
   },
   {
-    "name": "Markclip",
-    "url": "https://chromewebstore.google.com/detail/markclip-copy-any-part-of/hibnhmfncpddjendfainhipkbnblpdee",
-    "status": "online",
-    "description": "一键复制 Claude 回复的任意片段为干净 Markdown，表格/代码/公式/mermaid 全保留",
-    "author": "刀刀",
-    "authorGithub": "https://github.com/sfss5362",
-    "date": "2026 年 6 月 24 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Kepo",
-    "url": "https://kepo.ai",
-    "status": "online",
-    "description": "AI Mac 桌面组件工具，把网页、RSS 和社交媒体更新变成可一键唤起的桌面组件",
-    "author": "Levine",
-    "authorGithub": "https://github.com/Enivel",
-    "date": "2026 年 6 月 24 号添加",
-    "category": "main"
-  },
-  {
-    "name": "X 评论护盾",
-    "url": "https://www.cloxapps.com/x-comment-shield",
-    "status": "online",
-    "description": "本地采集 X 帖子评论及识别风险评论并支持单条批量屏蔽、举报等",
-    "author": "biboom(广州)",
-    "authorGithub": "https://github.com/li150",
-    "date": "2026 年 6 月 24 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Before After Photo Maker",
-    "url": "https://beforeafterphotomaker.com/",
-    "status": "online",
-    "description": "免费在线制作前后对比照片，支持并排、滑块、分割等多种布局，适合健身、装修、美妆等场景",
-    "author": "jankarong",
-    "authorGithub": "https://github.com/jankarong",
-    "date": "2026 年 6 月 24 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Show Me the Codes",
-    "url": "https://showmethe.codes/",
-    "status": "online",
-    "description": "给独立开发者、Builder、一人公司做的 link-in-bio 产品，展示你的产品",
-    "author": "Corey Chiu(深圳)",
-    "authorGithub": "https://github.com/iAmCorey",
-    "date": "2026 年 6 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "SaaSHunt",
-    "url": "https://saashunt.net/",
-    "status": "online",
-    "description": "精选 SaaS 工具导航网站，发现和探索各类优质的免费与付费 SaaS 产品",
-    "author": "Austin",
-    "authorGithub": "https://github.com/haywang",
-    "date": "2026 年 6 月 23 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Audio Compressor",
-    "url": "https://audio-compressor.org/",
-    "status": "online",
-    "description": "音频压缩工具，支持 MP3、WAV、M4A、AAC、OGG 等格式在浏览器本地压缩，减小文件大小",
-    "author": "pandaupup",
-    "authorGithub": "https://github.com/pandaupup",
-    "date": "2026 年 6 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "YouTube Playlist Length",
-    "url": "https://ytplaylistlengthpro.org/",
-    "status": "online",
-    "description": "YouTube 播放列表时长计算器，可计算总播放时长、倍速观看时间和学习计划",
-    "author": "pandaupup",
-    "authorGithub": "https://github.com/pandaupup",
-    "date": "2026 年 6 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Overtime Calculator",
-    "url": "https://overtimecalculatorpro.org/",
-    "status": "online",
-    "description": "加班工资计算器，支持 overtime pay、time and a half、double time、time card 等工时估算",
-    "author": "pandaupup",
-    "authorGithub": "https://github.com/pandaupup",
-    "date": "2026 年 6 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Schulte Table",
-    "url": "https://schulte-table.org/",
-    "status": "online",
-    "description": "舒尔特方格训练，视觉注意力训练工具，支持不同尺寸表格和计时练习",
-    "author": "pandaupup",
-    "authorGithub": "https://github.com/pandaupup",
-    "date": "2026 年 6 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "DigiCakey",
-    "url": "https://digicakey.com/",
-    "status": "online",
-    "description": "免费制作个性化数字蛋糕，自定义糖霜、水果、蜡烛和卡片，通过一个链接将礼物送给朋友",
-    "author": "jankarong",
-    "authorGithub": "https://github.com/jankarong",
-    "date": "2026 年 6 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Toolaunch",
-    "url": "https://toolaunch.app/",
-    "status": "online",
-    "description": "AI、SaaS 和工具项目导航站，助力独立开发者和创业者展示自己的产品获得曝光",
-    "author": "HaydenBi - [博客](https://haydenbi.com/)",
-    "authorGithub": "",
-    "date": "2026 年 6 月 22 号添加",
-    "category": "main"
-  },
-  {
-    "name": "CreateYourMusic AI",
-    "url": "https://createyourmusic.ai",
-    "status": "online",
-    "description": "AI 音乐生成器，把文字描述、歌词或诗句变成带人声、旋律和编曲的完整歌曲，支持多风格生成和 MP3/WAV 下载",
-    "author": "JaxonZhou",
-    "authorGithub": "https://github.com/yuzhou6",
-    "date": "2026 年 6 月 21 号添加",
-    "category": "main"
-  },
-  {
-    "name": "MacroAI",
-    "url": "https://sowe.com/",
-    "status": "online",
-    "description": "Windows 桌面宏自动化工具，支持图像识别、OCR、界面变化检测、Lua 脚本和可视化节点编排，无广告 - [更多介绍](https://github.com/batecn/MacroAI)",
-    "author": "batecn(北京)",
-    "authorGithub": "https://github.com/batecn",
-    "date": "2026 年 6 月 21 号添加",
-    "category": "main"
-  },
-  {
-    "name": "BiliTV",
-    "url": "https://github.com/asdf17128/bili-webos",
-    "status": "online",
-    "description": "LG webOS 电视的开源哔哩哔哩客户端，遥控器操作，支持弹幕、番剧和直播，纯本地运行免代理",
-    "author": "asdf17128",
-    "authorGithub": "https://github.com/asdf17128",
-    "date": "2026 年 6 月 20 号添加",
-    "category": "main"
-  },
-  {
-    "name": "Speakora",
-    "url": "https://speakora.io/",
-    "status": "online",
-    "description": "AI voice generator for creators",
-    "author": "Leo(上海) ",
-    "authorGithub": "",
-    "date": "2026 年 6 月 20 号添加",
-    "category": "main"
-  },
-  {
     "name": "AI 独立制造所",
     "url": "https://indiemaker.cn/",
     "status": "online",
     "description": "indiemaker.cn 是免费、无竞价排名的独立开发者作品目录站，本列表的可搜索、可筛选、每日自动同步的可视化版本，支持按分类与任务检索 - [更多介绍](https://github.com/kolbyzhu5/indie-maker-directory)",
-    "author": "Leo(上海) ",
-    "authorGithub": "",
-    "date": "2026 年 6 月 20 号添加",
+    "author": "junwei000",
+    "authorGithub": "https://github.com/junwei000",
+    "date": "2026 年 6 月 25 号添加",
     "category": "main"
   },
   {
@@ -14514,9 +14464,9 @@
     "url": "https://developer.hubing.online/home",
     "status": "online",
     "description": "基于本列表数据制作的网页版，开源 - [更多介绍](https://github.com/kisslove/chinese-independent-developer-site)",
-    "author": "Leo(上海) ",
-    "authorGithub": "",
-    "date": "2026 年 6 月 20 号添加",
+    "author": "junwei000",
+    "authorGithub": "https://github.com/junwei000",
+    "date": "2026 年 6 月 25 号添加",
     "category": "main"
   },
   {
@@ -14524,9 +14474,9 @@
     "url": "https://du.liuwa.xyz/",
     "status": "online",
     "description": "中国独立开发者作品集，按项目浏览与发现 - [更多介绍](https://github.com/zhulin025/chinese-independent-developer)",
-    "author": "Leo(上海) ",
-    "authorGithub": "",
-    "date": "2026 年 6 月 20 号添加",
+    "author": "junwei000",
+    "authorGithub": "https://github.com/junwei000",
+    "date": "2026 年 6 月 25 号添加",
     "category": "main"
   },
   {
@@ -14534,9 +14484,9 @@
     "url": "https://lei1024.github.io/chinese-independent-developer-report/",
     "status": "online",
     "description": "把本列表整理成可搜索、可追踪更新的浏览器看板 - [更多介绍](https://github.com/lei1024/chinese-independent-developer-report)",
-    "author": "Leo(上海) ",
-    "authorGithub": "",
-    "date": "2026 年 6 月 20 号添加",
+    "author": "junwei000",
+    "authorGithub": "https://github.com/junwei000",
+    "date": "2026 年 6 月 25 号添加",
     "category": "main"
   }
 ]
