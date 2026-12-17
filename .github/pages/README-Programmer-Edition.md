@@ -16,7 +16,21 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 17 号添加
+
+#### Gold VM Manager - [GitHub](https://github.com/wbw20000)
+* :white_check_mark: [Gold VM Manager](https://goldvmmanager.com)：把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排 - [开源仓库](https://github.com/wbw20000/gold-vm-manager)
+
+#### Alex - [GitHub](https://github.com/alexechoi)
+* :white_check_mark: [Concord](https://getconcord.ai)：开源 MCP 服务器，让 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编程 Agent 跨工具互发消息、在编辑前认领工作，并附带证据交接任务 - [开源仓库](https://github.com/Get-Concord-AI/concord-mcp)
+
+#### EveryInfra（万有引擎） - [GitHub](https://github.com/everyinfra)
+* :white_check_mark: [EveryInfra](https://everyinfra.com/zh)：面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）888 项数据能力、17 个全网搜索工具和 52 种验证码识别，按次计费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)
+
 ### 2026 年 12 月 16 号添加
+
+#### Moordeck - [GitHub](https://github.com/moordeck)
+* :white_check_mark: [Moordeck](https://moordeck.com/zh)：本地优先的隔离浏览器工作区与 Zero-CDP AI 运行时，提供签名 macOS 桌面端（Moordeck.app）、Linux 无头守护（mdkd）、12 工具本地 MCP 与标准 Local API，支持独立代理隔离与团队加密同步（本地免费 5 个工作区免登录使用） - [更多介绍](https://moordeck.com/zh/ai)
 
 #### ztxtech - [GitHub](https://github.com/ztxtech)
 * :white_check_mark: [Light RSI](https://github.com/ztxtech/light-rsi)：面向编程智能体的 Agent Skill，把目标和可复现的验收条件写进项目，由另一个空白会话的智能体独立运行检查，没通过就把失败带进下一轮 - [更多介绍](https://ztxtech.github.io/light-rsi/)
