@@ -6,6 +6,101 @@
 
 ---
 
+### 2026 年 7 月 18 号添加
+
+#### wnma3mz - [Github](https://github.com/wnma3mz)
+* :white_check_mark: [余薪 Yuxin](https://wnma3mz.github.io/yuxin/)：实时计算今日入账、下班和节假日倒计时，无需账号，离线运行且数据只存本地
+
+#### 猫弟(上海) - [Github](https://github.com/maundytime)
+* :white_check_mark: [Await (iOS)](https://apps.apple.com/cn/app/id6755678187)：小组件工坊，可以 DIY 任何小组件 - [更多介绍](https://awaitwidget.com)
+
+#### MattCraftsCode - [Github](https://github.com/MattCraftsCode)
+* :white_check_mark: [Fullmira](https://fullmira.com/)：AI 创作平台，整合 GPT、Claude、Gemini 等多个模型，同一界面完成文本、图像、视频和音频生成，内置 100+ 专用工具覆盖写作、图像编辑与视频制作
+
+#### Yana Li - [Github](https://github.com/woshiliyana)
+* :white_check_mark: [CreateFaceless](https://createfaceless.com/en)：AI 不出镜 YouTube Shorts 一键生成工具，从脚本、画面、配音、字幕到封面和成片自动完成，无需剪辑经验
+* :white_check_mark: [PawsLullaby](https://pawslullaby.com/en)：AI 宠物纪念创作工具，把宠物的故事和照片变成专属纪念歌、纪念视频和可以继续回复的信，可私密保存，也可分享给亲友
+* :white_check_mark: [Jung Room](https://www.jungroom.com)：不是聊完即忘的 AI 聊天，基于荣格分析心理学，从一个梦、一种情绪或一段关系困惑开始，把反复出现的内在模式沉淀为会谈笔记和一张持续生长、由用户掌控的内在地图
+
+#### EthanYoQ - [Github](https://github.com/EthanYoQ)
+* :white_check_mark: [AgentHive](https://github.com/EthanYoQ/AgentHive/releases/latest)：Windows 桌面版 AI 圆桌工作台，把业务问题丢给可配置的产品、市场、反方、总结 Agent 同场推演，自动输出结论、风险点和待验证假设，用于决策压测和证据整理（默认角色需自行安装并登录 Codex CLI / Claude Code CLI） - [查看仓库](https://github.com/EthanYoQ/AgentHive)
+
+#### Jerry - [Github](https://github.com/jerrycodelife)
+* :white_check_mark: [CraftVis AI Photo Editor](https://craftvis.com)：AI 图片工具，用简单文字生成图片、修改图片、优化产品图、制作广告素材和社媒视觉内容
+
+#### ctan0(成都)
+* :white_check_mark: [寇泰凌工具站](https://www.ctan0.top/)：常用工具一站打包，持续更新中
+
+#### Voor AI
+* :white_check_mark: [ImageToSTL.online](https://imagetostl.online/)：免费 PNG/JPG 转 STL 在线工具，浏览器本地生成可 3D 打印模型，支持 logo 挤出、浮雕、lithophane 与钥匙扣，无需注册
+
+### 2026 年 7 月 17 号添加
+
+#### chuo0817
+* :white_check_mark: [XPhotos](https://apps.apple.com/cn/app/xphotos-%E7%85%A7%E7%89%87%E6%95%B4%E7%90%86%E4%B8%8E%E6%B8%85%E7%90%86/id6748490278)：iOS 相册整理工具，按月或随机清理照片、截图和视频，记录整理进度与释放空间，处理完全在本地
+
+#### 晨笙Cearl(北京) - [Github](https://github.com/chess99), [网站](https://cearl.cc)
+* :white_check_mark: [晨笙阅读](https://read.cearl.cc)：书籍解读平台，AI 辅助+人工校审，提炼经典书籍的核心问题、论证框架与实践洞见，支持分类浏览、全文搜索和主题阅读
+
+#### Phaeris - [Github](https://github.com/PhaerisWakfu)
+* :white_check_mark: [太玄OS](https://xuan.phaeris.xyz/)：赛博算命、占卜
+
+#### Terenzzzz(广州) - [Github](https://github.com/terenzzzz), [网站](https://www.terenzzzz.cn/)
+* :white_check_mark: [Stub Lab](https://stub-lab.terenzzzz.cn/)：票根生成工具，上传照片配上标题、日期和编号即可做出可导出的纪念票根
+* :white_check_mark: [AFTERSHOT](https://aftershot.terenzzzz.cn/)：复盘照片的技术与审美表现，含直方图、EXIF、美学评分、视觉显著性与 HDR 模拟
+* :white_check_mark: [Fork & Pour](https://fork-and-pour.terenzzzz.cn/)：把鸡尾酒配方当作代码协作的开源项目，用 JSON 管理配方、用 PR 贡献内容、前端自动展示结果
+
+#### chl(深圳)
+* :white_check_mark: [大字白板](https://bigfont.dnskill.cn/)：跟听障老人交流的小程序，将输入文字放大展示方便老人阅读，支持横竖屏、语音输入和交流历史记录，内容不离开本地
+
+#### chuweixuan2-afk - [Github](https://github.com/chuweixuan2-afk)
+* :white_check_mark: [澄镜塔罗](https://chengjingtarot.xyz/)：沉浸式在线塔罗占卜网站，按问题类型进入 Silver、Flower、Cathedral、Aurora 四套完整视觉场域，支持多牌阵 AI 解读、每日单牌「今日一镜」、镜札回望与隐私分享图，无需注册
+
+#### Mutx163 - [Github](https://github.com/Mutx163)
+* :white_check_mark: [轻屿课表](https://mutx.ccwu.cc)：Android 校园课表 App，深度对接 HyperOS 超级岛与焦点通知，支持 100+ 高校教务导入、情侣课表、WebDAV 云同步与桌面小组件，免费开源无广告 - [查看仓库](https://github.com/Mutx163/mikcb)
+
+#### Fangyuan025 - [Github](https://github.com/Fangyuan025)
+* :white_check_mark: [Chaty](https://chaty.ca)：本地 AI 助手桌面应用（Windows / macOS），大模型在自己电脑上运行，无需 API Key、数据不联网；内置模型商店一键下载开源模型，聊天、识图、语音通话、文档知识库、编程智能体全部离线可用 - [查看仓库](https://github.com/Fangyuan025/Chaty)
+
+#### Byper(西安) - [Github](https://github.com/b-yp)
+* :white_check_mark: [Onin](https://github.com/b-yp/Onin)：macOS 应用启动器，支持应用启动、文件搜索和命令执行，全程无需离开键盘 - [更多介绍](https://onin-app.github.io/Onin/)
+
+#### alphadamn(北京) - [Github](https://github.com/alphadamn)
+* :white_check_mark: [谷物OJ](http://guwu.camluni.cn:3001)：在线评测平台，支持多语言自动评测和竞赛功能
+
+#### Jw(深圳) - [Github](https://github.com/zjwshisb)
+* :white_check_mark: [咖啡奶茶喝什么](https://nckfhsm.com/)：收录国内主流连锁咖啡奶茶品牌饮品和门店数据，小程序版可打卡记录评分
+
+#### AngKernel - [Github](https://github.com/AngKernel)
+* :white_check_mark: [秒折立方](https://foldcube.cn/)：专治行测/公考图形推理里的立体空间题，平面展开图点一下就折成正方体，相对面、相邻面自动标注；截面切割、三视图联动、立体拼合全都能动手转着看，练的不是死记口诀，是真正把「在脑子里转动图形」的能力练出来 — 免费微信小程序，微信搜「秒折立方」即可使用
+
+### 2026 年 7 月 16 号添加
+
+#### zxcHolmes - [Github](https://github.com/zxcHolmes)
+* :white_check_mark: [IPTV Player](https://iptv.aibit.im/zh)：收看世界各地新闻、体育和娱乐节目（超过一万个频道），无需注册、下载或订阅
+
+#### liliBestCoder - [Github](https://github.com/liliBestCoder)
+* :white_check_mark: [ghost-proxifier-pro](https://ghostproxifier.com)：进程级透明代理引擎，专为 Windows 打造、免费使用，拖拽进程快捷方式即可完成注入，支持进程树自动递归注入 - [查看仓库](https://github.com/liliBestCoder/ghost-proxifier-pro)
+
+#### arcsin1 - [Github](https://github.com/arcsin1)
+* :white_check_mark: [oh-my-ppt](https://www.ohmyppt.cc/)：描述你的需求（演示、课程或故事），AI 为你生成简洁美观的 HTML 幻灯片，本地优先、离线可用 - [查看仓库](https://github.com/arcsin1/oh-my-ppt)
+
+#### XuZeyu(武汉) - [Github](https://github.com/xuzeyu91)
+* :white_check_mark: [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director)：AI 短剧 / AI 漫剧 / AI 导演平台，工业级一站式生产工具，面向创作者；采用 Script-to-Asset-to-Keyframe 工业化工作流替代传统“抽卡式”生成，一句话生成完整短剧、从剧本到成片全自动化，同时精准控制角色一致性、场景连续性与镜头运动
+* :white_check_mark: [WebCode](https://github.com/shuyu-labs/WebCode)：AI 编程平台，基于浏览器运行，支持远程运行 Claude Code 和 Codex 等 CLI 助手，打开浏览器即可随时随地编写代码；新增办公助理模式，支持规划、调研 / 总结、会议记录及文档 / 邮件草稿撰写，并可联动项目上下文
+
+#### VinsonGuo(成都) - [Github](https://github.com/VinsonGuo), [Blog](https://vinsonguo.github.io/)
+* :white_check_mark: [SmartRSS](https://vinsonguo.github.io/introducing-smartrss)：全平台 RSS 阅读器，无缝集成 FreshRSS 等服务，AI 自定义指令帮你高效处理信息，一站式内容订阅（Blog / Podcast / YouTube / Reddit 等），阅读体验出色
+
+#### Ivy(上海) - [Github](https://github.com/Goodfun-Studio), [工作室官网](https://goodfun.studio)
+* :white_check_mark: [记账tracker](https://claw.investtracker.ai)：投资记账与持仓复盘工具，分开呈现持仓浮盈亏和已实现盈亏，支持组合视图、微信小程序、开源本地桌面版及只读 MCP 分析
+
+#### Misaki-Akeno(杭州) - [Github](https://github.com/Misaki-Akeno)
+* :white_check_mark: [Synthesizer Flow](https://synthesizer-flow.misakif.uk/)：浏览器端模块化合成器，通过可视化节点和连线搭建音频工作流，支持实时声音合成、MIDI 音序及 AI Agent 辅助修改工程
+
+#### jaychouchannel - [Github](https://github.com/jaychouchannel)
+* :white_check_mark: [拼图编辑器 Puzzle Builder](https://github.com/jaychouchannel/Front-Pattern)：纯前端零依赖的可视化拼图低代码编辑器，在画布上拖拽矩形即可创建文本/图片/视频/按钮/卡片，支持多页面与按钮跳转、撤销重做、本地保存及一键导出可独立部署的 HTML 文件
+
 ### 2026 年 7 月 15 号添加
 
 #### zeplios(北京) - [Github](https://github.com/zeplios)
