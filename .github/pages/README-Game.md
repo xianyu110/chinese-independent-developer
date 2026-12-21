@@ -2,7 +2,30 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 21 号添加
+
+#### cpan42 - [GitHub](https://github.com/cpan42)
+* :white_check_mark: [末日之战：水滴](https://droplet2000.com/)：免费，打开浏览器就能玩，无需注册或安装。《三体Ⅱ：黑暗森林》同人即时策略游戏，可操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？ - [源码与玩法](https://github.com/cpan42/droplet2000/blob/main/README.zh-CN.md)
+
+#### goo-yyh - [GitHub](https://github.com/goo-yyh)
+* :white_check_mark: [水果盒子 · Fruit Box](https://www.lvyouyou.dev/games/fruit-box)：限时凑十小游戏，用鼠标或手指框选数字之和为 10 的苹果就能消除，手机和电脑免登录游玩
+
+#### borrrrring - [Github](https://github.com/borrrrring)
+* :white_check_mark: [迷你数独](https://appgallery.huawei.com/app/detail?id=com.j.minisudoku)：极简数独，打开就能玩、自动存档续玩，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#minisudoku)
+
+#### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
+* :white_check_mark: [命运军团 Fate Legion](https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7)：浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
+
 ### 2026 年 12 月 20 号添加
+
+#### JiYe(上海) - [Github](https://github.com/chenminjie24)
+* :white_check_mark: [Smartest Contry](http://smartest-country.com/)：全球在线答题竞技小测试
+
+#### 向上研究所 - [网站](https://www.amazingindex.com/)
+* :white_check_mark: [西湖飞车 · 多人联机](https://www.amazingindex.com/race/multiplayer)：浏览器 3D 卡通多人联机赛车游戏，按杭州西湖实景浓缩 4.2 公里环湖赛道（龙翔桥起步，过断桥、白堤、杨公堤六连跳、三台山发卡弯与雷峰塔），支持 2～4 人游客免登录实时联机漂移集气喷氮气，也可单人对抗 AI 冲击排行榜；基于 Three.js + Colyseus + WebAudio 程序化配乐，手机和桌面浏览器免费直玩 - [单人赛与排行榜](https://www.amazingindex.com/race)
+
+#### qcwang - [GitHub](https://github.com/qcwang)
+* :white_check_mark: [数字归零挑战](https://bee-reg-ab.imagency.cn/mr/202611/12/6af5c091f2e4a.jpg)：微信单机解谜游戏，移动相邻数字取差、同数相消，100 关均可挑战最少步数，另有每日挑战（免费，无广告，点击查看微信游戏码）
 
 #### 知悦游戏
 * :white_check_mark: [深圳模拟器 Online](https://shenzhen.seanyxie.com/)：3D 多人城市网页游戏，从深圳湾出发，沿深南大道开车接单，和朋友去蛇口海上世界看夜间喷泉 - [新手指南](https://shenzhen.seanyxie.com/guide)
@@ -19,7 +42,7 @@
 * :white_check_mark: [薯条建筑师 FriesCraft](https://yuzhang-zhong.github.io/mcd-fries-architect/)：浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)
 
 #### 卷死得了工作室 - [GitHub](https://github.com/Ryeblablabla)
-* :clock8: [口袋精灵·Click](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
+* :clock8: [精灵奇想物语](https://koudaiclick.com/)：像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发
 
 #### Anoxia Liu (Shanghai) - [GitHub](https://github.com/bobkingdom)
 * :white_check_mark: [NBA Krillion](https://nbakrillion.org/)：每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册

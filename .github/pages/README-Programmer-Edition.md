@@ -16,10 +16,38 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 21 号添加
+
+#### gemron - [GitHub](https://github.com/gemron)
+* :white_check_mark: [Termexo](https://github.com/gemron/Termexo)：开源 AI 编程终端工作台，让 Claude Code 查错、Codex 接手复核。配置邮件提醒和 HTTPS 工作台后，出门也能从手机回到原终端，确认“跨月订单算哪天”这样的业务规则。支持 Windows、macOS 和 Linux - [更多介绍](https://www.termexo.com/#orders)
+
+#### goo-yyh - [GitHub](https://github.com/goo-yyh)
+* :white_check_mark: [fede.day](https://fede.day/zh/)：每天一道前端题和一道 Rust 后端题，可分文件对照源码、运行前端预览或查看 Rust 示例的实测输出
+* :white_check_mark: [DeepSeek Harness Docs](https://www.deepseek-harness-docs.com/start)：非官方文档检索站，按任务整理 DeepSeek Harness 官方文档，支持全文搜索和同一主题的多语言对照
+
+#### RockDesk 磐石远控 - [GitHub](https://github.com/rockdesk-io)
+* :white_check_mark: [RockDesk 磐石远控](https://rockdesk.cn/)：给 AI agent 用的远程控制，每台电脑一个 9 位 ID，Claude Code、Codex 这类 agent 装上 skill，就能去你别的电脑上跑命令、传文件、挂目录、看屏幕点鼠标；给人用的远程桌面也有，支持 Windows / macOS / Linux / 安卓 / iOS
+
+#### Atomheart-Father - [Github](https://github.com/Atomheart-Father)
+* :white_check_mark: [BoxZ Office](https://boxzstudio.xyz/projects/boxz-office/)：AI 编程工具协作 Mac App，让 Claude Code、Codex、OpenCode、Pi、Antigravity、DeepSeek Harness 互相写信派活，一张图看谁在做什么、用了多少 token，额度用完时把岗位交给另一个工具接着干，窗口和账号都用原来的，免费开源 - [更多介绍](https://github.com/Atomheart-Father/BOXZ-Office)
+
+#### ByKite - [Github](https://github.com/ByKite)
+* :white_check_mark: [DataToll](https://datatoll.app/zh)：商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 `npx -y datatoll-mcp` 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录 - [开源仓库](https://github.com/ByKite/datatoll-mcp)
+
+#### Answer159 - [GitHub](https://github.com/Answer159)
+* :white_check_mark: [MixAI](https://imixai.xyz)：多模型 API 网关，开发者可以按分组比较同一模型的报价，再用 OpenAI 兼容客户端调用 DeepSeek、Qwen 或 Claude，按量付费
+
 ### 2026 年 12 月 20 号添加
+
+#### 一人工作室
+* :white_check_mark: [WorkLoop](https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821)：AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。
+
+#### Sepzok - [Github](https://github.com/Sepzok)
+* :white_check_mark: [随造社区版](https://github.com/Sepzok/sepzok)：开源的 App 开发工具。装上 Android 增强版，一部手机就能用自然语言开发 App，边试边改，打包成独立 APK 并安装使用。自己做的 App 还能内置端侧 AI，调用本机的语音识别模型和语言模型（实验功能，需另装引擎和模型） - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)
 
 #### Dekan Technologies (香港) - [GitHub](https://github.com/dekantechnologies)
 * :white_check_mark: [WebShield Pro](https://dekantechnologies.github.io/webshield-pro/)：面向 Python 与 Next.js/TypeScript 网站的白武士防 AI 黑客离线符号污点审计与全球隐私合规套件，在 OWASP BenchmarkPython (1,230 用例) 取得 #1 排名 (F1 91.3%)，纯本地零入侵检测 SQL/SSRF/RCE 漏洞、前端 Bundle 密钥泄露与裸奔 LLM 接口，一键生成 Cloudflare 防 AI WAF 规则、Nginx/Vercel 安全头与 GDPR/香港私隐条例合规报告（核心 MIT 开源，提供浏览器免费评级器） - [开源仓库](https://github.com/dekantechnologies/webshield-pro)
+* :white_check_mark: [ComplyGuard Pro](https://dekantechnologies.github.io/complyguard-pro/)：面向云端大模型与 RAG 应用的数学校验位可逆 PII 脱敏金库与欧盟 AI 法案 `OWASP CycloneDX v1.6 AI-BOM` 离线生成器，通过 `Luhn MOD-10` 银行卡、`MOD-11` 香港身份证/新加坡 NRIC 与 `ISO-7064 MOD-97` IBAN 精确同余校验，彻底消除传统正则脱敏对订单号、UUID 与毫秒时间戳高达 93.3% 的误杀损坏（600 用例基准测试 #1，`0.00%` 误报率），在本地将敏感字段替换为无损占位符发往云端 LLM 并在返回后本地 100% 还原（核心 MIT 开源，提供浏览器免费脱敏沙盒） - [开源仓库](https://github.com/dekantechnologies/complyguard-pro)
 * :white_check_mark: [AgentGuard Pro](https://dekantechnologies.github.io/agentguard-pro/)：AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)
 
 #### Fruit(长沙) - [Github](https://github.com/cscxigua)
