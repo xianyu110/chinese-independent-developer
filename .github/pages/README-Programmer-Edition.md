@@ -16,7 +16,39 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 24 号添加
+
+#### XFeedAPI - [GitHub](https://github.com/xfeedapi)
+* :white_check_mark: [XFeedAPI](https://xfeedapi.com/zh)：面向开发者与 AI Agent 的公开 X（Twitter）只读数据 API 与托管 MCP 服务，1 行修改 base_url 兼容 37 条 `/twitter/*` 路由，永不过期按量积分（标准推文 `$0.12/千条`、缓存 5 折、失败与公平空结果 `$0`），支持 REST、Streamable HTTP MCP、n8n/Dify 插件与免注册 x402 Base USDC 结算 - [更多介绍](https://xfeedapi.com/zh/docs/twitterapi-io-migration)
+
+#### Vooqi API Team - [GitHub](https://github.com/feng2026-3)
+* :white_check_mark: [Vooqi（伍六七API）](https://vooqi.xyz/)：面向开发者的多模型 API 服务，兼容 OpenAI 接口格式，提供 GPT、Claude、Gemini、Grok 等文本与图像模型访问；预付按量计费，最低充值 1 元
+
+#### yuzhang-zhong - [GitHub](https://github.com/yuzhang-zhong)
+* :white_check_mark: [Roblox Style Video Skill](https://github.com/yuzhang-zhong/roblox-style-video)：给 Claude Code、Codex、Cursor 用的 Skill，写一段剧本，它排角色、镜头和表演，在本地导出带声音和字幕的 9:16 MP4，不花钱；内置天空跑酷、恐怖走廊、咖啡店经营等 12 套题材，也能把可灵、Seedance 生成的片段剪成成片，开源 MIT - [45 秒成片](https://yuzhang-zhong.github.io/roblox-style-video/)
+
+#### Yindfeng - [GitHub](https://github.com/Yindfeng)
+* :white_check_mark: [Codex Cockpit](https://github.com/Yindfeng/codex-cockpit/releases/latest)：Windows 版 Codex 用量状态条，收起侧栏也能在输入框上方看到当前会话的上下文占用和账户已用额度，点开可查重置时间。需要 .NET 10 桌面运行时 - [源码与演示](https://github.com/Yindfeng/codex-cockpit)
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [riglint](https://github.com/tony-sha/riglint)：零依赖、本地只读的 AI 编程 Agent 配置与运行时轨迹审计工具，18 条静态规则 + 6 条运行时规则，支持 CLI / MCP / Agent Skill，MIT 开源 - [在线 Playground](https://tony-sha.github.io/riglint/)
+
+#### wxkingstar - [GitHub](https://github.com/wxkingstar)
+* :white_check_mark: [CoreMan](https://github.com/wxkingstar/CoreMan)：自托管的 AI 员工平台，把 Claude Code、Codex、OpenCode 接进飞书和企业微信，同事在群里 @ 一下就能让 AI 查数据、写文档、改代码开 PR；每次按提问人自己的权限办事，写操作先发卡片确认；扫码建机器人，不需要公网 IP，Docker Compose 部署，MIT 开源 - [更新记录](https://github.com/wxkingstar/CoreMan/releases)
+
+#### kuaifan - [GitHub](https://github.com/kuaifan)
+* :white_check_mark: [DooTask](https://www.dootask.com/)：开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)
+
 ### 2026 年 12 月 23 号添加
+
+#### tszones - [GitHub](https://github.com/tszones)
+* :white_check_mark: [heroui-editor](https://heroui-editor.tszones.com)：开源 React 富文本编辑器，工具栏和菜单由 HeroUI v3 组件构成，底层基于 Lexical，支持表格、评论、修改建议和 Markdown；MIT 协议，`npm install heroui-editor` 安装 - [源码](https://github.com/tszones/heroui-editor)
+
+#### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
+* :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
+
+#### Fruit(长沙) - [Github](https://github.com/cscxigua)
+* :white_check_mark: [水果 AI 中转站](https://www.cscxigua.com/pricing.html)：大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度
 
 #### yuzhang-zhong - [GitHub](https://github.com/yuzhang-zhong)
 * :white_check_mark: [每日 AI 安全教练](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor)：装进个人 Agent 的 Skill，每天提一件几分钟能做完的安全小事，比如先给主邮箱开两步验证、把银行真正的客服电话存进通讯录、写一封藏着指令的邮件试试 Agent 会不会上当；一共 100 条，记得你做到哪一条，开源 MIT

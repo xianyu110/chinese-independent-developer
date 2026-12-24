@@ -33,7 +33,120 @@
 
 ## 项目列表
 
+### 2026 年 12 月 24 号添加
+
+#### landy20xx-design - [GitHub](https://github.com/landy20xx-design)
+* :white_check_mark: [拾片](https://picksheet-raw.aliveeave512.chatgpt.site/?src=tools)：摄影师选片核对工具，粘贴客户报号，在本机匹配 RAW 和 JPG，双机重号手动选机位，漏号和重复号分开列出，免注册 - [离线版与使用说明](https://github.com/landy20xx-design/picksheet-lite)
+
+#### 剪辑师工具箱 - [GitHub](https://github.com/Tahoe0412)
+* :white_check_mark: [短视频报价台](https://clip-quote-studio.ztq20050412.chatgpt.site/)：剪辑报价计算器，按预算和目标时薪反推可用的改稿分钟数，生成可复制的客户沟通示例。网页免费免登录，另有 19.90 元的电脑离线版可导出正式报价单
+
+#### lizhengbio - [GitHub](https://github.com/lizhengbio)
+* :white_check_mark: [Adobe Alternatives](https://adobealternatives.com/)：开源创意软件目录，可按用途、支持平台和开发阶段对比 7 款工具，涵盖修图、矢量绘图、PDF 处理等工作，免费免登录浏览
+
+#### ll848388618-web - [GitHub](https://github.com/ll848388618-web)
+* :white_check_mark: [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO)：给摄影师用的离线工具，双人版免费合并两份数字片号，完整版 9.90 元买断，可核对最多 12 人的选片清单、标出重号和漏片、估算加选费并生成客户确认单（AI 辅助开发）
+
+#### Lyra Wang - [Github](https://github.com/Lyrapower)
+* :white_check_mark: [RELAE](https://lyrapower.github.io/bodymap/)：三维人体疼痛记录工具，转动人体点出疼的位置，逐层看皮肤、肌肉和骨骼，复诊时生成一页给医生看的摘要；免注册，记录只存在本机，断网可用，只做记录不做诊断 - [源码](https://github.com/Lyrapower/bodymap)
+* :white_check_mark: [地球Online 玩家指南](https://lyrapower.github.io/Lyrapower/earth-online-guide/)：七本古籍的手机阅读器，收《道德经》《孙子兵法》《山海经》《庄子》等原文，部分有英译对照和朗读，可配雨声定时关闭；免注册，可离线 - [源码](https://github.com/Lyrapower/earth-online-guide)
+* :white_check_mark: [Voice Garden](https://lyrapower.github.io/voice-garden/)：声音可视化网页，十万个粒子跟着你的声音或音乐流动，可以存成一张明信片；在浏览器里运行，声音不上传 - [源码](https://github.com/Lyrapower/voice-garden)
+
+#### Huangtao Drama - [GitHub](https://github.com/huangtaolive)
+* :white_check_mark: [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama/)：2026 中文 AI 短剧与入画动态漫开源导览站，按科幻末世、东方仙侠、都市逆袭整理百集片单并提供简/繁/英三语及 llms.txt 检索，打开即看免注册
+
+#### Xin - [Github](https://github.com/xinest)
+* :white_check_mark: [Partial Quote Approval](https://scope-change-decision-builder.pages.dev/partial-approval/?utm_source=cn_indie&utm_medium=referral&utm_campaign=freelance_tools&utm_content=cn_indie_approval)：客户只同意部分报价时，逐项标记已同意、已拒绝和待确认的工作，自动算出可以开工的金额并生成英文确认邮件，免费免注册
+
+#### 天正 - [GitHub](https://github.com/aitianzheng)
+* :white_check_mark: [AiMinecraftSkinGenerator](https://aiminecraftskingenerator.app/)：在线 Minecraft 皮肤生成与编辑工具，提供文字或照片 AI 生成、Classic/Slim 模型、3D 预览及 64×64 像素编辑；手绘编辑器免费免登录，AI 生成需 Google 登录。非官方工具，与 Mojang 或 Microsoft 无关联
+
+#### leontloveless - [GitHub](https://github.com/leontloveless)
+* :white_check_mark: [FunVideo](https://video.funsites.app/)：AI 视频人物替换和照片动作演绎工具，可使用一至两张照片体验内置短视频场景，生成前确认积分报价，按预付积分消耗
+* :white_check_mark: [We Used This](https://weusedthis.com/zh/)：AI 产品停服档案，按产品和时间浏览关闭或已公告停服的记录，保留公告来源和使用者的回忆
+
+#### liukaixuan1163523145-web - [GitHub](https://github.com/liukaixuan1163523145-web)
+* :white_check_mark: [算力灯塔](https://tokenbeacon.mapletrailnotes.com/calculator?utm_source=indiecn)：粘贴一段提示词，在浏览器里估算用量，按公开价比较一次请求和一个月的开支，无需注册或配置 API Key
+
+#### 席间 - [GitHub](https://github.com/qiudingqiuye)
+* :white_check_mark: [席间桌签](https://xijian-desk.energeticfacet16.chatgpt.site/)：免费会议桌牌制作工具，一张 A4 纸单面打印两张双面可读的桌牌，可保存为 PDF。无需登录，姓名和部门仅在浏览器本地处理 - [更多介绍](https://xijian-desk.energeticfacet16.chatgpt.site/guide/)
+
+#### 页序工具 - [GitHub](https://github.com/MicHrrrD)
+* :white_check_mark: [早市报单簿](https://zhuankuai.com/o/bread/uRgdyXvoB)：多店文字报单汇总工具，在本地浏览器区分“再加两袋”和“改成两袋”，把疑似重复的消息单列复核，导出 Excel 采购表。AI 辅助开发，1.0 离线版一次买断 9.90 元，本轮试售最迟于 2026 年 12 月 31 日结束
+
+#### CoderAha - [GitHub](https://github.com/CoderAha)
+* :white_check_mark: [字幕快照](https://shot.o9k.cn/)：在线视频字幕拼图工具，支持导入 B 站和抖音视频，按大意找台词，勾选几句对话，保留首帧画面并拼接后续字幕。公开播客可免登录试拼，导出需登录并使用积分
+* :white_check_mark: [KKB.ai](https://kkb.ai/zh)：中英日三语 AI 工具导航，按用途和价格筛选工具，登录后可收藏或免费提交作品供编辑审核，目前仅前端开源 - [更多介绍](https://github.com/CoderAha/kkb-ai)
+
+#### ryan129-dev - [GitHub](https://github.com/ryan129-dev)
+* :white_check_mark: [MixByPic 混搭](https://mixbypic.com/)：AI 写真提示词工具，能保留一张图里的动作，换上另一张图的衣服和场景，免登录复制中文提示词 - [更多介绍](https://mixbypic.com/examples/)
+
+#### Isabelle Chevalier - [GitHub](https://github.com/bghdhdjf-max)
+* :white_check_mark: [Nano Banana 3](https://nanobanana-3.io/)：浏览器端 AI 图像生成与照片编辑工具，基于 Google Nano Banana 3 模型；只修改指定对象而保留面部、光线和背景，可将平面图拆成 3–6 个可编辑图层或透明贴纸，支持带命名字体与精确 HEX 颜色的文字渲染与翻译，最多可上传 14 张参考图保持风格一致，导出最高 8K、14 种画幅比例且无水印；Google 登录即送 15 个免费额度
+
+#### EFANCY LLC - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化
+* :white_check_mark: [美国礼卡折扣计算器](https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh)：买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少
+
+#### Morrowind-Free - [GitHub](https://github.com/Morrowind-Free)
+* :white_check_mark: [肺境 PulmoStudio](https://morrowind-free.github.io/PulmoStudio/)：Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划 - [图解教程](https://github.com/Morrowind-Free/PulmoStudio/blob/main/lung-ct-guide.md)
+
+#### CraftLeaf & Stardust Studio - [GitHub](https://github.com/963239327)
+* :white_check_mark: [PasteShield](https://963239327.github.io/craftleaf-studio/extensions/pasteshield/?ref=1c7)：把代码、日志或 .env 发给 ChatGPT、Claude、DeepSeek、Cursor 之前，在本机把 API Key、令牌、数据库连接串换成 `<OPENAI_KEY_1>` 这样的占位符，AI 回复里再还原真实值；VS Code / Cursor 扩展、浏览器插件、CLI 和 MCP，开源（MIT）、纯本地处理、无遥测；核心功能免费，Pro 一次买断 $9 - [VS Code 市场](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer&utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/ffeejigoapcghpmgmenjmkgomhljignc?utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Chrome 应用商店](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde?utm_source=1c7&utm_medium=social&utm_campaign=launch)
+
+#### ivyduan - [GitHub](https://github.com/ivyduan)
+* :white_check_mark: [PrintColoringSheets](https://printcoloringsheets.com/)：可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿
+
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Map Poster Generator](https://mappostergenerator.com)：免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF
+
+#### Lynx - [GitHub](https://github.com/Lxcardoza993), [博客](https://blog.lynxflow.co)
+* :white_check_mark: [LynxFlow](https://www.lynxflow.co)：人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客
+
+#### langgoo5249-a11y - [GitHub](https://github.com/langgoo5249-a11y)
+* :white_check_mark: [号码通查](https://zangxixitech.cn)：输入手机号免费查是否被标记为骚扰、推销或诈骗电话，误标了有清除入口指引
+* :white_check_mark: [练学宝](https://skillxm.cn)：小学语文数学在线练习与出题组卷工具，老师家长打开就能给孩子布置练习，月卡 2.9 元起
+* :white_check_mark: [号通查](https://524900.xyz)：号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引（不做姓名与号码一致性核验结论）
+
 ### 2026 年 12 月 23 号添加
+
+#### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
+* :white_check_mark: [AI多多网](https://aiduoduo.cc)：ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)
+
+#### 2092372408-pixel - [GitHub](https://github.com/2092372408-pixel)
+* :white_check_mark: [Orikite 知鸢](https://edupilot.online/?lang=zh)：自学工具，把 PDF 讲义拆成小节，读完一节就能做题看解析。内置 13 门中英双语课，免登录试学 - [更多介绍](https://github.com/2092372408-pixel/Orikite)
+
+#### hantanyany - [GitHub](https://github.com/hantanyany)
+* :white_check_mark: [iYoo 心视界 Lab](https://www.iyoo.org/all)：汇总 18 项中文在线测评，涵盖人格、亲密关系、认知能力和天赋潜能等主题。付费报告支持支付宝，结果仅供自我探索参考
+
+#### 超级清单团队 - [GitHub](https://github.com/MILESMAKMAK/hyperlist-releases)
+* :white_check_mark: [超级清单](https://hyperlist.top/zh/)：Mac 和 Windows 上的 AI 待办清单，从飞书、企业微信、钉钉、邮件和会议里自动收进别人交代的事，报价、周报、回复邮件由 AI 先写好，你看过再发；数据存在自己电脑上，免费版手动新建不限条数 - [使用指南](https://hyperlist.top/zh/guides/)
+
+#### shiyue1250 - [GitHub](https://github.com/shiyue1250)
+* :white_check_mark: [囤囤鼠](https://tuntunshu.cn/)：个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话。支持 macOS 和 Windows，桌面端功能不用登录，开源 - [海外版 Nuttle](https://nuttle.dev/en/)
+
+#### kitesky - [GitHub](https://github.com/kitesky)
+* :white_check_mark: [帮个忙](https://www.19981.com/)：把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON
+* :white_check_mark: [ResumeB](https://www.resumeb.com/)：选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改
+* :white_check_mark: [Pixel Image](https://www.ppimage.com/)：不用注册就能给照片去背景、放大和裁剪，再按发布需要压缩图片或转换格式
+
+#### hhtower - [GitHub](https://github.com/hhtower)
+* :white_check_mark: [知途 · 拾价](https://price.yufu.pub/)：AI 订阅怎么买更划算？聚合 ChatGPT、Claude、Gemini、Cursor 等热门 AI 服务报价，支持全站比价、历史价格查询，还能让你的 AI 助手帮你货比三家 - [更多介绍](https://github.com/hhtower/price-comparison)
+
+#### Mereithhh - [Github](https://github.com/Mereithhh)
+* :white_check_mark: [SingBar](https://mereithhh.github.io/SingBar/)：开源 Mac 菜单栏代理客户端，按应用看实时网速，拖回下载峰值查连接，换线后核对新连接的实际出口 - [源码与安装说明](https://github.com/Mereithhh/SingBar)
+
+#### clzttt - [GitHub](https://github.com/clzttt)
+* :white_check_mark: [ThreadToPDF](https://threadtopdf.app/zh)：粘贴公开的 X 长文、Thread 链接或一段 Markdown，自动排成好读的 PDF、图片或 Markdown，文字可选中、链接可点击；免登录，A4 基础主题免费导出，Pro 版另有更多主题、适合在微信里读的整页手机版和中英对照 - [Chrome 插件](https://chromewebstore.google.com/detail/piamkmchcelneijpmpjmolpoggnemdeo)
+
+#### 轻画 AI 团队 - [GitHub](https://github.com/wanggeorge978-web)
+* :white_check_mark: [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/?utm_source=indiecn)：免费 AI 生图网站，免注册，15 个样例可改中文提示词、画风和比例，支持透明背景和无水印 PNG 下载
+
+#### Guolin Wan - [GitHub](https://github.com/wanguolin)
+* :white_check_mark: [AQ 时间岛](https://time.aqualiz.art/)：iPhone 手绘专注计时器，在咖啡小屋累计专注 5 分钟就能收集寻星罗盘，每满 1 分钟得到 1 颗星，提前结束也保留记录。免注册、无广告，支持离线使用 - [App Store](https://apps.apple.com/cn/app/aq-%E6%97%B6%E9%97%B4%E5%B2%9B/id6785180336)
+
+#### YoLens - [GitHub](https://github.com/shunFSKi)
+* :white_check_mark: [喔喔漫画（Wovum）](https://www.superwao.cn/apps/wowomanga)：跨 iOS 与 Android 的本地与 NAS/网盘漫画阅读器，原生直解 CBZ/RAR5/7Z/PDF/EPUB/MOBI/AZW3，支持 3D 实景书脊墙、五大网盘直连、100% 本机离线三档 AI 全彩上色与去中心化跨端进度同步；本地阅读与 1 个云存储源永久免费免登录，一次开通 iOS 与 Android 双平台权益通用（最多 3 台） - [更多介绍](https://zhuanlan.zhihu.com/p/2119079349878002526) · [公开手册](https://github.com/shunFSKi/wovum-handbook)
 
 #### 一卖 ERP 团队 - [GitHub](https://github.com/kevindeng1989)
 * :white_check_mark: [一卖 ERP（OneSell ERP）](https://onesellerp.com/?utm_source=chinese-independent-developer&utm_medium=directory&utm_campaign=tk-multishop-1223)：东南亚 TikTok Shop 卖家用一个后台管多家店，绑店免费且数量不限，手动上架、处理订单、管库存和打单发货也免费，可选 AI 另计
@@ -47,6 +160,7 @@
 
 #### MarcWHY - [GitHub](https://github.com/MarcWHY)
 * :white_check_mark: [棋课纸](https://qikezhi.yummy-tapir-5137.chatgpt.site/)：围棋复盘出题工具，选 SGF 手数，分开打印练习与讲解，棋谱留在本机
+* :white_check_mark: [Q4 纯弯曲实验台](https://q4-bending.yummy-tapir-5137.chatgpt.site/)：四节点有限元纯弯曲演示，换一组网格，对比三种积分的应变能，直接看见寄生剪切
 
 #### 可道书院 - [GitHub](https://github.com/batcatchina)
 * :white_check_mark: [《智》AI 给了答案，我怎么判断？](https://lianzi.zheng-he.top/zhi)：一分钟互动练习，从两张海报的报名人数出发，选一句追问，再翻开签到表判断 AI 的建议是否可靠，试题免费免登录，另有付费图文课
@@ -250,8 +364,8 @@
 #### Lucas67stark - [Github](https://github.com/Lucas67stark)
 * :white_check_mark: [LearnFlow AI](https://learn.sqzai.top)：面向大学生与考研党的交互式 AI 理科学习工作台，内置 2D 动态活板书、A4 考前速查册与 FSRS 复习 - [免登录理科微实验台](https://learn.sqzai.top/lab)
 
-#### youxingge（分类淘开发者） - [GitHub](https://github.com/youxingge)
-* :white_check_mark: [分类淘](https://apps.apple.com/cn/app/id1441423349)：购物优惠券与返利信息 App，供用户浏览商品及优惠信息
+#### 天明(上海) - [Github](https://github.com/youxingge)
+* :white_check_mark: [分类淘](https://chabijia.com/app.html?from=1c7)：网购前查隐藏优惠券、返利和外卖红包的工具，支持淘宝/天猫、京东、拼多多；免注册，淘宝账号一键授权；新人免单限首单、有金额上限和指定品类，规则以活动页为准，返利比例与到账规则以 App 内页面明示为准
 
 #### 轻量办公工具箱 - [GitHub](https://github.com/q352814890-stack)
 * :white_check_mark: [图文店报价单](https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/)：喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买
@@ -3662,152 +3776,6 @@
 
 #### Darren(深圳) - [Github](https://github.com/darren562)
 * :white_check_mark: [Froging AI](https://froging.ai)：AI 视频与图片生成平台，在同一工作台调用 Kling 3.0、Veo 3.1、MiniMax H3 等模型将文字或图片转为高清内容，支持免费开始与无水印导出
-
-### 2026 年 8 月 22 号添加
-
-#### Samuel-Kuang(广州) - [Github](https://github.com/Samuel-Kuang)
-* :white_check_mark: [SocialEcho](https://www.socialecho.cn/)：面向出海企业和跨境卖家的全社媒 AI 工作台，在一个工作区统一管理 11 个海外社交平台的内容创作与发布、评论私信、社交监听、数据分析和自动化
-
-#### woshiliyana - [Github](https://github.com/woshiliyana)
-* :white_check_mark: [SubtitleGenerator](https://subtitlegenerator.app/)：AI 字幕生成与校对工具，自动标出不确定的词并显示剩余检查数，在同一浏览器工作流里完成生成、校对、整轨翻译、字幕样式和视频导出；无需注册可免费处理最长 10 分钟视频
-
-#### 郑诚 - [Github](https://github.com/1c7)
-* :white_check_mark: [MaxUsage](https://github.com/1c7/max-usage/blob/main/README-zh-CN.md)：帮助同时订阅多个 AI 编程套餐的用户充分利用每个套餐的额度；根据剩余额度和重置时间推荐当前该用哪个，并在 macOS 菜单栏集中展示所有套餐的用量与重置日期
-
-#### Leochens(北京) - [Github](https://github.com/leochens)
-* :white_check_mark: [贴纸喵MewSticker](http://sticker.guantou.site)：AI 贴纸生成器，输入文字或上传参考图即可生成单张贴纸、角色三视图及统一风格贴纸合集，支持智能抠图、按主体自动切分、添加白边与涂鸦文字，自由排版并批量导出透明 PNG
-
-#### 33hodl - [Github](https://github.com/33hodl)
-* :white_check_mark: [Hermes Startup](https://hermesstartup.com)：用 Hermes Agent 赚取第一笔真实美元收入的免费实操路径——回答 10 个私人问题，免费获得全部 10 个与你匹配的商业想法（不承诺收入），可选一次性 US$10 由 Hermes Startup 帮你构建并运行；开源、无订阅、无需注册
-
-#### momochoog - [Github](https://github.com/momochoog)
-* :white_check_mark: [AIXiamo](https://www.aixiamo.com/?utm_source=cnindie&utm_medium=github)：ChatGPT Plus / Pro 国内充值与订阅代付服务，面向没有海外银行卡的用户，支持支付宝、USDT、订单查询与 7×24 小时客服入口；独立第三方，非 OpenAI 官方 - [公开教程与服务说明](https://github.com/momochoog/gpt-daichong)
-
-### 2026 年 8 月 21 号添加
-
-#### 863683348 - [Github](https://github.com/863683348)
-* :white_check_mark: [DSH Quality](https://dshquality.com)：DeepSeek Harness 插件的质量评分与安全检查平台——独立打分（维护/文档/npm/生态健康）、实时安全警告、A-D 等级，帮你找出值得装的插件，避开踩坑货
-* :white_check_mark: [HǎoWèi 好味](https://haoweirecipes.com)：家常中国菜英文食谱（面向英文世界）——从麻婆豆腐到番茄炒蛋，每道菜提供食材替代方案、中英双语术语与分步状态照片，让你在家也能做出地道中餐
-* :white_check_mark: [Codex Pet Generator](https://codexpetgenerator.com/?utm_source=cnindie&utm_medium=github)：上传一张照片，AI 生成专属动画像素宠物（spritesheet.webp + pet.json），一行命令装进 OpenAI Codex 终端，陪你写代码的像素伙伴
-* :white_check_mark: [Awesome Codex Skin](https://awesomecodexskin.com/?utm_source=cnindie&utm_medium=github)：汇集全网 OpenAI Codex 桌面端与 CLI 皮肤、主题引擎与画廊的中立索引站，按风格（暗夜/霓虹/动漫/复古等）、配色与平台筛选，复制一条命令即可安装，另收录宠物与工作区美化插件，支持 12 种语言
-
-#### 王冲 - [Github](https://github.com/androidwangchong)
-* :white_check_mark: [Dopastep](https://dopastep.com/zh/?utm_source=cnindie&utm_medium=github)：把你一直不想动的那件事拆成小到不用下决心就能开始的第一步，然后进实时专注房和别人按同一节奏做事（body doubling）；不用开摄像头、没有聊天、不用预约配对，专注段与休息段全房同步——Deep Work 房每天有固定场次（页面按你所在时区显示下一场几点），其余房间的 25/5 循环全天在跑，进去就能接上；不注册也能直接拆任务、直接进房坐下；支持 12 种语言（中文含简繁），任务拆解跟随任务本身的语言而非界面语言；免费每月 3 次拆解 + 公共专注房，Pro ¥25/月、¥198/年（中国大陆价，其他地区按当地货币结算）
-
-#### Sword - [Github](https://github.com/330132662/douyin)
-* :white_check_mark: [DouYin](https://gitee.com/jeffcat/douyin)：抖音 AI 获客助手，VLM 视觉大模型自动分析视频画面，按关键词条件自动点赞收藏，支持散步模式和评论区意向客户筛选，Android 无障碍服务免 Root 运行
-
-#### 863683348 - [Github](https://github.com/863683348)
-* :white_check_mark: [GetCreditWorth](https://getcreditworth.com)：帮你算清一张 Audible 积分到底值多少钱（$14.95），并按"每小时听书成本"给 300+ 有声书排名，告诉你换哪本最划算、哪本直接买更值；工具型（SaaS + 内容）
-
-### 2026 年 8 月 20 号添加
-
-#### Linky-AIinlink - [Github](https://github.com/Linky-AIinlink)
-* :white_check_mark: [MailMergeOnline](https://mailmergeonline.com/)：PDF 批量生成工具，内置证书、合同、工资单、发票等现成模板，导入 Excel/CSV 并映射字段即可批量生成个性化 PDF，数据不出浏览器 — 无需安装
-
-### 2026 年 8 月 19 号添加
-
-#### 超能刚哥(长沙) - [Github](https://github.com/margox)
-* :white_check_mark: [TempCanvas](https://tempcanvas.com/)：免费、无需注册的临时在线白板，打开即可快速画图、手写记录和导出 PNG，内容仅保存在浏览器本地
-
-### 2026 年 8 月 17 号添加
-
-#### ChihooZeng - [Github](https://github.com/ChihooZeng)
-* :white_check_mark: [沉淀记 Loamery](https://loamery.com/)：一键保存或提炼 ChatGPT、Claude、Gemini、DeepSeek、豆包、Kimi 中有价值的回答，通过搜索、收藏和项目整理，把零散的 AI 对话沉淀成可长期查找的个人知识库，数据本地优先保存 — 浏览器插件
-
-#### zhoujungis(深圳) - [Github](https://github.com/zhoujungis)
-* :white_check_mark: [命理手札](https://destiny-ai.pages.dev/)：AI 免费算命，问名、问时、问色、问运，知你想知，想你所想
-
-#### ximing - [Github](https://github.com/ximing)
-* :white_check_mark: [AIMO](https://aimo.plus/?utm_source=cnindie&utm_medium=github)：AI First 卡片笔记，随手记下想法，语义搜索、关联和复习由系统完成，Docker 一键自托管，支持 Web / macOS / Windows / Android - [源码](https://github.com/ximing/aimo)
-
-#### my19940202(上海) - [Github](https://github.com/my19940202)
-* :white_check_mark: [democue](https://democue.aizeten.me)：DemoCue 是一款录屏悬浮提纲引导工具，可AI生成讲解提纲，生成悬浮提纲帮你稳定完成教程、Demo 和 技术等偏知识类的分享。
-
-#### iam-tin - [Github](https://github.com/iam-tin)
-* :white_check_mark: [CareerAce](https://careerace.app)：AI 模拟视频面试与求职辅导工具，根据简历与实时回答进行对话提问，并在面试后提供评估报告 — 支持 Web、iOS、Android
-
-#### Imaginify - [Github](https://github.com/Imaginify-ai)
-* :white_check_mark: [Imaginify](https://imaginify.app/)：AI 图像生成与编辑工具，支持文字生图、参考图重绘、局部修改、背景处理和画质增强，提供多种图像模型与最高 4K 输出
-* :white_check_mark: [HomeDesign](https://homedesigns.app/)：AI 空间与家装设计工具，上传房间实拍、建筑外观或户型图，即可预览室内外装修改造效果，并生成 2D 布局、3D 效果图与 360° 全景
-
-### 2026 年 8 月 16 号添加
-
-#### Moresyl - [Github](https://github.com/Moresyl)
-* :white_check_mark: [MetaClean](https://github.com/Moresyl/metaclean)：跨平台本地文件元数据清理工具，支持图片、PDF、Office 和文本文件批量处理，文件不上传云端 - [项目与下载](https://github.com/Moresyl/metaclean/releases/latest)
-
-### 2026 年 8 月 15 号添加
-
-#### kugua233 - [Github](https://github.com/kugua233)
-* :white_check_mark: [AiMovieFinder](https://www.aimoviefinder.net)：通过剧情、场景、台词、截图、片段帧、演员或导演线索识别电影，并给出匹配结果
-* :white_check_mark: [SeatingChartGenerator](https://www.seatingchartgenerator.app)：免费在线座位表生成器，支持拖拽安排婚礼、派对、教室和活动宾客，完成后可导出 PNG 或 PDF
-#### linuxscreen - [Github](https://github.com/linuxscreen)
-* :white_check_mark: [Duo Translator](https://duotranslator.com/)：AI翻译和写作助手（浏览器插件），支持网页双语翻译、划词翻译、写作增强、YouTube双语字幕等功能 - [项目与下载](https://github.com/linuxscreen/duo-translator)
-#### the-beating-light-of-the-nail - [Github](https://github.com/the-beating-light-of-the-nail)
-* :white_check_mark: [DSH Meme Hub](https://dsh-meme-hub.cdqyfdbymn.me/)：DeepSeek Harness 社区插件导航站，收录 87 个插件、13 个分类，每日更新 star 排行榜，整活插件单独放进 Meme Zone，中英双语，开放投稿 - [GitHub 项目](https://github.com/the-beating-light-of-the-nail/dsh-meme-hub)
-
-### 2026 年 8 月 14 号添加
-
-#### ggb(深圳) - [Github](https://github.com/jiangyifeng96)
-* :white_check_mark: [Background Remover Video](https://backgroundremover.video/)：AI 视频背景移除工具，无需绿幕即可自动分离主体，导出透明 WebM 或纯色背景 MP4，并保留原始音频
-
-#### Eason-87 - [Github](https://github.com/Eason-87)
-* :white_check_mark: [Morse Code Translator](https://morsecodeinterpreters.com)：文本与摩尔斯电码双向转换工具，支持实时高亮、速度调节、手机振动和一键导出音频
-
-#### RSSH - [Github](https://github.com/shihuili1218/rssh)
-* :white_check_mark: [RSSH](https://rssh.ofcoder.com)：新一代的SSH客户端，命令块(定义命令输入输出)、AI分析(零服务器cli)、多平台数据同步(零服务器)、Cli-First(提供cli工具，在任意终端使用rssh数据)、动态发现(docker/k8s发现) - [项目与下载](https://github.com/shihuili1218/rssh/releases)
-
-### 2026 年 8 月 13 号添加
-
-#### TREAFREE - [Github](https://github.com/TREAFREE)
-* :white_check_mark: [Metrune](https://treafree.github.io/Metrune/)：原生 macOS 专注与开发活动工具，把任务计时、Codex 状态、GitHub 活动和周报收进 Mac 顶部界面，核心记录保存在本地 - [项目与下载](https://github.com/TREAFREE/Metrune)
-* :white_check_mark: [File Island](https://treafree.top/FileIsland/)：原生 macOS 本地媒体转换工具，驻留在 MacBook 刘海区域，支持图片、视频、音频与混合文件夹批量转换，结果可直接拖入访达或聊天应用，文件不上传云端 - [项目与下载](https://github.com/TREAFREE/FileIsland)
-
-#### JeremyGDM - [Github](https://github.com/JeremyGDM)
-* :white_check_mark: [Pixonara](https://pixonara.com)：AI 图片、视频与提示词工作台，集中浏览 GPT Image、Nano Banana、Midjourney、Seedance 等模型的免费提示词，并结合文字或参考图片制作商品视觉、营销素材和短视频
-
-#### YuuFish(广州) - [Github](https://github.com/YuuFish)
-* :white_check_mark: [Gamepad Tester Pro](https://gamepadtesterpro.org/)：手柄检测与故障排查工具，连接 USB 或蓝牙控制器即可测试按键、摇杆漂移、扳机、死区、轮询率、输入响应和震动
-* :white_check_mark: [Scroll Wheel Test](https://scrollwheeltest.org/)：鼠标滚轮测试工具，可检测上下滚动、滚动方向、响应情况和滚轮输入表现
-* :white_check_mark: [Online Protractor](https://protractoronline.org/)：角度测量工具，可通过屏幕量角器、图片上传和相机辅助测量角度，适合几何学习、物体角度检查和图片角度分析
-
-#### ClauBloom(北京) - [Github](https://github.com/ClauBloom)
-* :white_check_mark: [Kindly-Web](https://github.com/ClauBloom/Kindly-Web)：开源 Chrome 浏览器插件，自动扫描评论区（目前已适配 Bilibili），调用大语言模型将带有攻击性、阴阳怪气或负面情绪的评论实时重写为和谐、友善且理性的表达 - [更多介绍](https://www.bilibili.com/video/BV17ugj6qEx2)
-
-### 2026 年 8 月 12 号添加
-
-#### Jett Fu(深圳) - [Github](https://github.com/jianjettfu-oss)
-* :white_check_mark: [Global Solo](https://www.globalsolo.global/?utm_source=cnindie&utm_medium=github)：面向非美国居民创业者的美国 LLC 服务对比站，横向比较 43+ 家注册、银行、税务与合规服务商，提供 24 个「国家 × 维度」组合攻略、风险自查、合规日历和成本计算器；界面为英文
-
-### 2026 年 8 月 11 号添加
-
-#### dayphosphor(北京) - [Github](https://github.com/dayphosphor)
-* :white_check_mark: [Fate Mirror](https://fate-mirror.com)：AI 塔罗占卜与自我探索工具，通过抽牌、AI 个性化解读、引导式问题和私人日记，探索爱情、事业、人际关系与重要选择，相比一次性出结果的传统塔罗网站更注重持续反思与记录
-
-#### Albert - [Github](https://github.com/AlbertAZ1992)
-* :white_check_mark: [EveryCityMap](https://everycitymap.com)：风格化城市地图设计工具，覆盖全球 500+ 座城市，可切换多种主题，自定义图层、道路、水域、标签与配色，并导出多种尺寸的高清地图
-
-### 2026 年 8 月 10 号添加
-
-#### 花间魂梦 - [Github](https://github.com/hzy7003-bit)
-* :white_check_mark: [隐私中转站 Android](https://github.com/hzy7003-bit/PrivacyHub-Android-Preview)：本地离线的 Android 隐私分享中转工具，关闭购物和内容 App 的剪贴板读取权限后，仍可通过通知栏或系统分享保存、识别并打开链接与口令 — 无网络权限、无广告、无统计 SDK
-
-#### 想法开工(深圳)
-* :white_check_mark: [豆包超级助手](https://chromewebstore.google.com/detail/%E8%B1%86%E5%8C%85%E8%B6%85%E7%BA%A7%E5%8A%A9%E6%89%8B/ehjaeofaphienmmldokgaagbdmcjpaag)：对话文件夹、长对话导航、标记注释、提示词模板与多步队列、100+ 模板与划词快捷进入、本机读写文件 — 豆包对话增强 Chrome 插件 - [更多介绍](https://chromewebstore.google.com/detail/%E8%B1%86%E5%8C%85%E8%B6%85%E7%BA%A7%E5%8A%A9%E6%89%8B/ehjaeofaphienmmldokgaagbdmcjpaag/)
-
-#### ylv01(深圳) - [Github](https://github.com/ylv01)
-* :white_check_mark: [摸鱼助手](https://github.com/ylv01/WindowDockTool-Windows-Window-Docking-Picture-in-Picture-Helper)：把你想看的视频或小说嵌入工作软件摸鱼的小程序，可快速调整浏览器和桌面窗口的位置、尺寸、置顶与透明度，并自动识别浏览器画中画窗口停靠到屏幕指定位置
-
-### 2026 年 8 月 9 号添加
-
-#### nekocode(广州) - [Github](https://github.com/nekocode)
-* :white_check_mark: [SeqLog](https://seqlog.com)：macOS 原生大纲笔记，每条笔记就是磁盘上的一个 Markdown 文件，没有数据库也没有专有格式，ripgrep 和 git 读到的和你看到的是同一份字节；内置 Git 可展开逐行 diff、按单个文件回滚，也能直接打开已有的 Logseq 仓库。界面为英文
-
-#### jankarong - [Github](https://github.com/jankarong)
-* :white_check_mark: [FeedbackHi](https://feedbackhi.com)：可嵌入任意网站的用户反馈工具，两行代码即可收集功能建议、Bug 报告和投票，并提供公开反馈看板、状态管理与官方回复
-
-#### gna1280072(福建) - [Github](https://github.com/gna1280072)
-* :white_check_mark: [LeePanel](http://www.leepanel.com)：开源桌面端 Linux 服务器管理面板，所有操作通过本地 SSH 完成，服务器端零安装零残留，从根本上消除传统网页面板的安全风险 - [源码](https://github.com/gna1280072/LeePanel)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
