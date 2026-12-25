@@ -16,7 +16,27 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 25 号添加
+
+#### ZEVIN17 - [GitHub](https://github.com/ZEVIN17)
+* :white_check_mark: [洞见 · Insight](https://github.com/ZEVIN17/Insight-skill)：Codex / Claude Code 的开源只读项目复盘 Skill，结合设计记录、日志、数据和反馈，寻找被沿用的旧前提、被忽略的证据及值得深挖的新问题；提供 CI 排队和 SQL 学习两套可复算模拟示例，MIT 开源 - [使用说明](https://github.com/ZEVIN17/Insight-skill/blob/main/README.md)
+
+#### ayoporridge - [GitHub](https://github.com/ayoporridge)
+* :white_check_mark: [单号校对台](https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check)：按明细 ID 核对两版发货表，导出带原行号的 Excel 复核单。电脑浏览器版无需安装 Python，脚本版需 Python 3.9+。本地处理，AI 开发，9.90 元买断 - [免费试用](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#keys)
+
 ### 2026 年 12 月 24 号添加
+
+#### nativeidea-dev - [GitHub](https://github.com/nativeidea-dev)
+* :white_check_mark: [NativeIDEA](https://nativeidea-dev.github.io/zh/)：基于纯 Go 与 NSGo 构建的跨平台原生桌面 IDE（无 Electron、无 WebView、无 JVM，Apache-2.0），macOS ARM64 DMG 仅 51.6 MiB、Apple M3 Pro 实测冷启动 383.7 ms，支持 60+ 文件类型 Tree-sitter 高亮、多语言 LSP/DAP、Git 三方合并、SSH 远程开发及 Ed25519 签名原生插件，覆盖 macOS / Windows / Linux 六端 - [开源仓库](https://github.com/nativeidea-dev/nativeidea)
+
+#### 川行站长 - [GitHub](https://github.com/Bitcoinnewbee)
+* :white_check_mark: [川行 PicklePort](https://pickleportapi.com/)：面向成年人学习和工作的模型 API 中转站，可在编程助手和自建应用中按系列接入 GPT、Claude、Gemini，支付宝 5 元起充，按量计费，可逐笔核对用量和扣费 - [公开价目](https://pickleportapi.com/pricing)
+
+#### zhangglnuo-art(香港) - [Github](https://github.com/zhangglnuo-art)
+* :white_check_mark: [RDVCC 跨境支付虚拟卡](https://rdvcc.com/)：面向个人海外消费、AI 工具订阅、独立站与广告投放的 Visa/Mastercard 虚拟信用卡平台，支持 US BIN 一卡一用与 3DS 验证
+
+#### yinvoke - [GitHub](https://github.com/yinvoke)
+* :white_check_mark: [Foxlet Translate](https://github.com/yinvoke/foxlet-translate)：面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源。
 
 #### XFeedAPI - [GitHub](https://github.com/xfeedapi)
 * :white_check_mark: [XFeedAPI](https://xfeedapi.com/zh)：面向开发者与 AI Agent 的公开 X（Twitter）只读数据 API 与托管 MCP 服务，1 行修改 base_url 兼容 37 条 `/twitter/*` 路由，永不过期按量积分（标准推文 `$0.12/千条`、缓存 5 折、失败与公平空结果 `$0`），支持 REST、Streamable HTTP MCP、n8n/Dify 插件与免注册 x402 Base USDC 结算 - [更多介绍](https://xfeedapi.com/zh/docs/twitterapi-io-migration)

@@ -2,7 +2,26 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 25 号添加
+
+#### EFANCY Studio - [GitHub](https://github.com/efancyllc)
+* :white_check_mark: [同桌默契大考验 One or Two?](https://betterthanhtml.com/workshop/a6o19428)：3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）
+* :white_check_mark: [同桌默契大考验 One or Two? 婚宴打印版](https://betterthanhtml.com/workshop/x31ndln5)：婚宴同桌用的可打印题卡，一页纸三道题、3–10 位宾客围桌玩，一人默选其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，提供 A4 与美式信纸 PDF 下载，也可直接在浏览器按屏幕玩（免费打印，另有 US$29 的婚宴定制题卡）
+
+#### 本山德彪 - [X](https://x.com/benshandebiao)
+* :white_check_mark: [小游戏厅](https://littlegamehall.com/zh/)：免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接
+
+#### Avrinkong - [GitHub](https://github.com/Avrinkong)
+* :white_check_mark: [进化卡包 Card Evolution Game](https://cardevolutiongame.com/)：免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号
+
+#### FrameSprite - [GitHub](https://github.com/famattalundeen-netizen)
+* :clock8: [怪物商店 Monster Mart](https://www.taptap.io/tw/app/34358141)：怪物守店策略手游，开局用 20 枚金币招店员、买遗物，开战后点按指挥全队集火，双击让店员各自选敌。开发中，链接为 TapTap 国际站资料页 - [开发记与开局实机图](https://www.bilibili.com/opus/1285438021841190937)
+* :clock8: [魔王城 Dark Lord’s Castle](https://www.bilibili.com/opus/1285438021841190937)：像素守城手游，开战前给六个哨岗挑守卫，开战后不能换人，但可以按住拖动魔焰，在半空拦下飞箭。开发中，链接为 B 站开发记 - [双游实机，下半屏为魔王城](https://www.bilibili.com/video/BV1HdS4zWEqd/)
+
 ### 2026 年 12 月 24 号添加
+
+#### Marco - [GitHub](https://github.com/ACCSCI)
+* :white_check_mark: [VibeHub](https://gamesvibe.app)：AI 网页游戏与 Web 应用分发平台，所有作品浏览器点开即玩、免下载安装，支持联机房间、云存档、创意工坊 Mod 与 CLI/Agent 一键发布 - [开发文档](https://gamesvibe.app/docs)
 
 #### Lyra Wang - [Github](https://github.com/Lyrapower)
 * :white_check_mark: [蟒行记](https://lyrapower.github.io/Lyrapower/mangxingji/)：手机上练 Python 的小游戏，看一眼代码猜输出，327 张卡的答案都用真 Python 跑过；答错的过几张会再出现，免注册，可离线 - [源码](https://github.com/Lyrapower/mangxingji)
@@ -32,6 +51,7 @@
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
 * :white_check_mark: [命运军团 Fate Legion](https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7)：浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
 * :white_check_mark: [迷你超市大亨 Mini Mart Rush](https://playgama.ai/play/anchsudu7kz6hz?ref=1c7)：浏览器里玩的超市经营游戏，在 Playgama 上玩，国内可以打开；亲手上货、收银，再雇收银员、理货员、厨师等员工把活自动化，从小摊扩建到 6 个部门的大商场，再去新城市重开；冬日集市限时活动进行中（到 1 月 6 日）；手机电脑都能玩，不用注册；免费、含广告，游戏内中英等 6 种语言（Playgama 页面为英文）；画面由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
+* :white_check_mark: [回声档案 Echo Files](https://icodewoodsgames.github.io/echo-files/?ref=1c7)：靠听力破案的英语侦探网页游戏，国内可以打开；听证人的配音证词，抓住改变案情的那一个词（时间、否定词、改口），把录音钉到证据上结案；每句可重播、放慢，再用同一段声音听写、跟读、隔日回想；英文字幕，可开中英对照，手机电脑都能玩；第一章五个案件免费，无需注册、没有广告，进度只存在本机；第二至六章一次买断 2.99 美元，可用支付宝付款；画面和配音由 AI 生成，代码和文字由 AI 辅助编写
 
 ### 2026 年 12 月 20 号添加
 
